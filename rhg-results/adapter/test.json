@@ -1,0 +1,3502 @@
+[
+  {
+    "row": 9,
+    "source": "Tu*i no'tharode Jacob zitibo, tharo niki?",
+    "reference": "You don't think Jacob can win, do you?",
+    "original": "You don't think Jacob will win, do you?",
+    "tuned": "You don't think Jacob will be there, do you think?"
+  },
+  {
+    "row": 14,
+    "source": "Ek dine ugga ugga gori sair thaim haiba hana hai bade.",
+    "reference": "Take one four times a day, after meals.",
+    "original": "A couple of days later, eating out was a waste of time.",
+    "tuned": "One day, a special time is to drink water."
+  },
+  {
+    "row": 24,
+    "source": "Aa*ra tua*re in di faijjumde.",
+    "reference": "This is all we can give you.",
+    "original": "We were able to give you this.",
+    "tuned": "We'll be able to give you this."
+  },
+  {
+    "row": 26,
+    "source": "Hite kanun bhainge.",
+    "reference": "He broke the law.",
+    "original": "He broke the rules.",
+    "tuned": "He is the leader of the law."
+  },
+  {
+    "row": 29,
+    "source": "Aa*i dhaba khela foson gori.",
+    "reference": "I like chess.",
+    "original": "I really enjoy playing there.",
+    "tuned": "I'm interested in prostitution."
+  },
+  {
+    "row": 40,
+    "source": "\"George, tu*i ki aa*re aijjo muhabbot goro ne?\" \"Hamaka, gori.\"",
+    "reference": "\"George, do you still love me?\" \"Of course, I do.\"",
+    "original": "\"George, do you still love me?\" \"Of course, do.\"",
+    "tuned": "\"Do you still love me, George?\" \"That's right, do.\""
+  },
+  {
+    "row": 43,
+    "source": "Adam-e haas gori ki hoilde aa*ttu monot nai.",
+    "reference": "I don't remember exactly what Adam said.",
+    "original": "Adam specifically said that I don't remember.",
+    "tuned": "I didn't remember what Adam said suddenly."
+  },
+  {
+    "row": 55,
+    "source": "Aa*i ze kitabgwa kinni iiba thebilor owre ase.",
+    "reference": "The book I bought is on the table.",
+    "original": "The book I buy is on the table.",
+    "tuned": "The book I write is on the table."
+  },
+  {
+    "row": 85,
+    "source": "Tu*i ki hono gas-gusala foson no'goro?",
+    "reference": "Are you allergic to any plants?",
+    "original": "Don't you enjoy swimming?",
+    "tuned": "Do you don't like any foods?"
+  },
+  {
+    "row": 93,
+    "source": "Gari solibolla ful kula ase.",
+    "reference": "The bridge is open to traffic.",
+    "original": "There are roses for transportation.",
+    "tuned": "There's plenty of clothes to clean."
+  },
+  {
+    "row": 100,
+    "source": "Jami moshkilot forer.",
+    "reference": "Jami is being difficult.",
+    "original": "Jami is having a hard time.",
+    "tuned": "Jami is running hard."
+  },
+  {
+    "row": 110,
+    "source": "Harry'ttu tin shot dollar-ottuware beshi zoruri.",
+    "reference": "Harry needs much more than three hundred dollars.",
+    "original": "Harry needs three hundred dollars more than he needs.",
+    "tuned": "Harry needs more than three hundred dollars."
+  },
+  {
+    "row": 113,
+    "source": "Harry ekzon basa manush.",
+    "reference": "Harry is an extraordinary man.",
+    "original": "Harry is a human being.",
+    "tuned": "Harry is a gentleman."
+  },
+  {
+    "row": 142,
+    "source": "Tu*i ki u*Rot rong/lebeshthik dodde ne?",
+    "reference": "Are you wearing lipstick?",
+    "original": "Did you put the ink on the paper?",
+    "tuned": "Are you adding red/leaves on your mouth?"
+  },
+  {
+    "row": 148,
+    "source": "Hite tu*ar laikka no.",
+    "reference": "He's not worthy of you.",
+    "original": "He's not your man.",
+    "tuned": "He's not at your side."
+  },
+  {
+    "row": 150,
+    "source": "Adam-e hodde hite iiyanor babute hota hoibollah no'saar.",
+    "reference": "Adam says that he doesn't want to talk about it.",
+    "original": "Adam says he doesn't want to talk about it.",
+    "tuned": "Adam thinks he doesn't want to talk about that."
+  },
+  {
+    "row": 174,
+    "source": "Hite mori zailoi a*ttu beshi feth furibo.",
+    "reference": "I'll be deeply affected by his death.",
+    "original": "I'd like to have a huge belly if he died.",
+    "tuned": "He'll have a lot of fat if he dies."
+  },
+  {
+    "row": 177,
+    "source": "Hitara rasta ibattu zaar.",
+    "reference": "They're heading this way.",
+    "original": "They're going down the road.",
+    "tuned": "They're walking through the road."
+  },
+  {
+    "row": 189,
+    "source": "Sai na iiyan hondhilla ow?",
+    "reference": "Let's see how it plays out.",
+    "original": "What's the meaning of that instead?",
+    "tuned": "Do you know how it comes?"
+  },
+  {
+    "row": 190,
+    "source": "Tu*i kiyolla ha*indo de?",
+    "reference": "Why were you crying?",
+    "original": "Why are you laughing?",
+    "tuned": "Why are you crying?"
+  },
+  {
+    "row": 197,
+    "source": "Iiyan gori bade James-ottu besi fanir-tirash laibo.",
+    "reference": "James is going to be very thirsty after doing that.",
+    "original": "James will have to take a shower after doing that.",
+    "tuned": "That's what James will get to the wind after that."
+  },
+  {
+    "row": 203,
+    "source": "Adam-e gomgori nasi no-zane.",
+    "reference": "Adam is just not very good at dancing.",
+    "original": "Adam isn't very knowledgeable.",
+    "tuned": "Adam doesn't know good news."
+  },
+  {
+    "row": 209,
+    "source": "William-e aa*re zedun dibo hoyore wada goijje hedun no'de?",
+    "reference": "William didn't pay me as much as he promised that he would.",
+    "original": "Didn't William promise to give me everything he had to say?",
+    "tuned": "Will William tell me if he didn't demand?"
+  },
+  {
+    "row": 216,
+    "source": "Tu*attu kissu shomot aa foribo.",
+    "reference": "You should come by sometime.",
+    "original": "You'll have to leave sometime.",
+    "tuned": "You'll have to get me some time."
+  },
+  {
+    "row": 219,
+    "source": "Tommy aar Valentina-ye hoyede hitara ayedde goromhalot Bostonot taibolla felain gorat aish'shil.",
+    "reference": "Tommy and Valentina said they were planning on staying in Boston next summer.",
+    "original": "Tommy and Valentina said they were planning to stay in Boston for the summer.",
+    "tuned": "Tommy and Valentina said they were planning to leave Boston last summer."
+  },
+  {
+    "row": 226,
+    "source": "Tommy-e iiyan gorok aa*i sai.",
+    "reference": "I'd like to see Tommy do that.",
+    "original": "I want Tommy to do that.",
+    "tuned": "I want Tommy to do that."
+  },
+  {
+    "row": 229,
+    "source": "Tu*i saile ze hono ugga kitab loi fariba.",
+    "reference": "You can pick out any book you like.",
+    "original": "You can take any book if you want.",
+    "tuned": "You know who can use a book."
+  },
+  {
+    "row": 233,
+    "source": "Tu*i howan faiyo?",
+    "reference": "How many did you get?",
+    "original": "How did you get?",
+    "tuned": "What do you get?"
+  },
+  {
+    "row": 245,
+    "source": "Tu*i ra*dorde hinor kushbo fair.",
+    "reference": "What you're cooking smells good.",
+    "original": "You're just trying to escape.",
+    "tuned": "You're loving the wicked."
+  },
+  {
+    "row": 249,
+    "source": "Aa*rar shuthkir dinor felan ehono ase.",
+    "reference": "Our holiday plans are still in the air.",
+    "original": "Our holiday plan is still in place.",
+    "tuned": "Our holiday holiday is still in place."
+  },
+  {
+    "row": 271,
+    "source": "Tua*ttu iyan kushish gora foribo.",
+    "reference": "You've got to try this.",
+    "original": "You have to try doing this.",
+    "tuned": "You have to try it."
+  },
+  {
+    "row": 294,
+    "source": "Jacob-ottu Susie-re ugga zormo dinor hadiya diya foitto.",
+    "reference": "Jacob should have given Susie a birthday present.",
+    "original": "Jacob had to give Susie a birthday present.",
+    "tuned": "Jacob should give Susie a special birthday."
+  },
+  {
+    "row": 308,
+    "source": "James-e Juliar ful-tuli diyede shundor a*nthi-wa kiyal gojjil.",
+    "reference": "James noticed Julia's beautiful engagement ring.",
+    "original": "James noticed Julia's beautiful eyes.",
+    "tuned": "James made Julia's famous shooter."
+  },
+  {
+    "row": 312,
+    "source": "Oliver aar Laur-e hoyede hitara iiyan goijje-de iiyanorlla beshi kushi oye.",
+    "reference": "Oliver and Laur said that they were really glad they did that.",
+    "original": "Oliver and Laur said they're thrilled to have done that.",
+    "tuned": "Oliver and Laur said they were very happy to have done that."
+  },
+  {
+    "row": 317,
+    "source": "Hiba-ye endhilla bekuf ham goribolla hibar rastattu lami gil goi.",
+    "reference": "She went out of her way to do such a foolish thing.",
+    "original": "She went down the road to do that kind of stupid thing.",
+    "tuned": "She left her road to do such a check."
+  },
+  {
+    "row": 326,
+    "source": "Gesor thanki-wa furaibolla beshi thaim aar beshi thiya* lage.",
+    "reference": "It takes a long time, and a lot of money, to fill that tank with gas.",
+    "original": "It takes a great deal of time and money to get rid of gas.",
+    "tuned": "It takes a lot of time and a lot of time to get rid of the damage."
+  },
+  {
+    "row": 338,
+    "source": "Hite entanor rezolorla sinta gorer.",
+    "reference": "He is concerned about the result of the exam.",
+    "original": "He's thinking about auditioning.",
+    "tuned": "He is thinking about entrance."
+  },
+  {
+    "row": 351,
+    "source": "Iyan aziya binna tua*rla aish'she.",
+    "reference": "This came for you this morning.",
+    "original": "It's free for you.",
+    "tuned": "It came for you today."
+  },
+  {
+    "row": 363,
+    "source": "Aa*i tharir tua*ttu heRe haliga no'za foitto.",
+    "reference": "I think that you shouldn't gone there by yourself.",
+    "original": "I don't think you should go there alone.",
+    "tuned": "I think you don't have to go there."
+  },
+  {
+    "row": 364,
+    "source": "Hite hoyede hite hefazot no'aish'shil.",
+    "reference": "He said that he didn't feel safe.",
+    "original": "He said he wasn't safe.",
+    "tuned": "He said he wasn't safe."
+  },
+  {
+    "row": 381,
+    "source": "Hite iiyan faisala gori no'fare.",
+    "reference": "He can't have solved it.",
+    "original": "He couldn't decide that.",
+    "tuned": "He couldn't decide that."
+  },
+  {
+    "row": 428,
+    "source": "Kiyolla tu*i ek fiyala kofi haito butore no'ayor?",
+    "reference": "Why don't you come in and have a cup of coffee?",
+    "original": "Why don't you pour a cup of coffee into your mouth?",
+    "tuned": "Why don't you want to eat a final coffee?"
+  },
+  {
+    "row": 431,
+    "source": "Aa*i bafir George-e hitar fisottu kiyolla luwai taikke.",
+    "reference": "I wonder what George is hiding behind his back.",
+    "original": "I wonder why George is hiding behind him.",
+    "tuned": "I wonder why George lies with him."
+  },
+  {
+    "row": 446,
+    "source": "Onottu Germenor zuban shikite hodin lagibo?",
+    "reference": "How long do you need to learn German?",
+    "original": "How long does it take to learn German?",
+    "tuned": "Do you listen to German language?"
+  },
+  {
+    "row": 454,
+    "source": "Aa*r rel lot no'fai.",
+    "reference": "I've missed my train.",
+    "original": "I didn't catch the train.",
+    "tuned": "I didn't get into my train."
+  },
+  {
+    "row": 469,
+    "source": "Arekkan gariye ki tua*re doro gori duk fai diye niki?",
+    "reference": "Did the other car hit you hard?",
+    "original": "Did the other car hit you hard?",
+    "tuned": "Did the other car hit you?"
+  },
+  {
+    "row": 493,
+    "source": "Manush-gwa endhilla boli aish'shil hite nize-baze lori no'farito.",
+    "reference": "The man was too fat to move by himself.",
+    "original": "The man was convinced that he couldn't carry himself.",
+    "tuned": "The man would have been like that he couldn't do himself."
+  },
+  {
+    "row": 512,
+    "source": "Ek Pound'orla ek foisha.",
+    "reference": "In for a penny, in for a pound.",
+    "original": "A pound of rice.",
+    "tuned": "A pound is a pound."
+  },
+  {
+    "row": 517,
+    "source": "Aa*i tharir Jacob-e golot kissu goijje.",
+    "reference": "I think that Jacob did something wrong.",
+    "original": "I think Jacob did something wrong.",
+    "tuned": "I think Jacob has done something wrong."
+  },
+  {
+    "row": 542,
+    "source": "Tommy iiyanor babute hota no'hoibo.",
+    "reference": "Tommy wouldn't talk about it.",
+    "original": "Tommy won't talk about it.",
+    "tuned": "Tommy won't talk about that."
+  },
+  {
+    "row": 568,
+    "source": "Hiba gari tiya-gorade zagat haliga tiyai taikkil.",
+    "reference": "She was standing alone in the parking lot.",
+    "original": "She was standing in the parking lot.",
+    "tuned": "She was standing in the parking lot."
+  },
+  {
+    "row": 573,
+    "source": "Oscar-e hoilde hitattun lagerde Laur ziti no'faribo.",
+    "reference": "Oscar said he thinks that Laur can't win.",
+    "original": "Oscar said he thinks Laur won't win.",
+    "tuned": "Oscar said that Laur won't be able to do what he thought."
+  },
+  {
+    "row": 590,
+    "source": "Aa*ra iyan arekbar no'gojjumde iiyan aa*ttun Charlie-re honsa neki?",
+    "reference": "Should I tell Charlie that we won't do that again?",
+    "original": "Did I mention Charlie was the one we weren't going to do this again?",
+    "tuned": "Did I ever tell Charlie that we didn't do that again?"
+  },
+  {
+    "row": 597,
+    "source": "Charlie edde Catherineore hora mainshordhoil no'fan lager aa*ttun.",
+    "reference": "I don't think Charlie and Catherine are strict.",
+    "original": "I don't think Charlie and Catherine are like that anymore.",
+    "tuned": "I don't think Charlie and Catherine are good people."
+  },
+  {
+    "row": 619,
+    "source": "Aa*ra bana hoek minith takiyum de.",
+    "reference": "We'll just be a few minutes.",
+    "original": "We'll just have to wait a few minutes.",
+    "tuned": "We're going to stay for a few minutes."
+  },
+  {
+    "row": 620,
+    "source": "Jamiye zo*lot sairo-mikka saiye.",
+    "reference": "Jami looked around the forest.",
+    "original": "Jami looked around the clock.",
+    "tuned": "Jami looked out of the ground and looked out of the ground."
+  },
+  {
+    "row": 626,
+    "source": "Oscar-e Annare time hibat foson no'gore.",
+    "reference": "Oscar didn't like Anna at that time.",
+    "original": "Oscar didn't like Anna during her stay.",
+    "tuned": "Oscar didn't like Anna about time."
+  },
+  {
+    "row": 659,
+    "source": "Joe-e aa*re hoiyede hite endhilla ganar talore foson gojjil.",
+    "reference": "Joe told me that he liked this kind of music.",
+    "original": "Joe told me that he liked to sing that kind of song.",
+    "tuned": "Joe told me that he liked these kind of games."
+  },
+  {
+    "row": 661,
+    "source": "William zodi Bostonot taito behetor oito.",
+    "reference": "It would've been better if William had stayed in Boston.",
+    "original": "William would've been better off in Boston if he had been in Boston.",
+    "tuned": "William would be better to be in Boston."
+  },
+  {
+    "row": 665,
+    "source": "Nizottu ziyan ase iiyanottuare ziyan beshi zoruri.",
+    "reference": "What one is is more important than what one has.",
+    "original": "Self-esteem is more important than self-esteem.",
+    "tuned": "Nothing is more important than what exists."
+  },
+  {
+    "row": 670,
+    "source": "Thiya*r baRar zoriya hite torokki goredde deshot takongan beshi foson gore.",
+    "reference": "He would prefer to live in a developing country because of the exchange rate.",
+    "original": "Thanks to his financial support, he enjoys visiting foreign countries very much.",
+    "tuned": "As a result of the wreck, he likes to live in a state of emergency."
+  },
+  {
+    "row": 681,
+    "source": "Tua*ttun zendhilla goribar ash'shil tu*i hendhilla no'goror kiya?",
+    "reference": "Why aren't you doing what you're supposed to be doing?",
+    "original": "What were you doing that you weren't doing?",
+    "tuned": "Why didn't you do that you wanted to do?"
+  },
+  {
+    "row": 689,
+    "source": "Hite wafes aiye fojjonto aa*i eRe entezar goijjum.",
+    "reference": "I'll wait here till he comes back.",
+    "original": "I'll be waiting here until he gets back.",
+    "tuned": "I'll wait here until he comes back."
+  },
+  {
+    "row": 699,
+    "source": "Aa*i tua*r holomwa udar loi faijjum ne?",
+    "reference": "Can I borrow your pen?",
+    "original": "May I borrow your card?",
+    "tuned": "Can I take your cloth out of the cloth?"
+  },
+  {
+    "row": 708,
+    "source": "Fuaingin-e bodh'dha gori ha*sh'shil.",
+    "reference": "The boys laughed loudly.",
+    "original": "The children were crying loudly.",
+    "tuned": "The boy was hungry."
+  },
+  {
+    "row": 710,
+    "source": "Laur ehon Bostonot, no'niki?",
+    "reference": "Laur is in Boston right now, isn't she?",
+    "original": "Laur is in Boston now, isn't he?",
+    "tuned": "Laur is now in Boston, isn't he?"
+  },
+  {
+    "row": 711,
+    "source": "Gorom hale andha hara horaf oi zagoi.",
+    "reference": "In summer, eggs soon go bad.",
+    "original": "The hot springs are starting to get rough.",
+    "tuned": "The heat of the clothes appears to be horrible."
+  },
+  {
+    "row": 736,
+    "source": "George-e aa*rare modot goribo boli tu*i tharone?",
+    "reference": "Do you think George would have helped us?",
+    "original": "Do you think George will help us?",
+    "tuned": "Do you think George will help us?"
+  },
+  {
+    "row": 738,
+    "source": "Jack-e honodin Aliceor ha*sha no'deke.",
+    "reference": "Jack has never seen Alice smile.",
+    "original": "Jack had never seen Alice again.",
+    "tuned": "Jack never cried Alice."
+  },
+  {
+    "row": 754,
+    "source": "Aa*i zanide Tommy ekzon behetor daba kheloiya no, mogor aa*i thari hite Emma'ttuare behetor.",
+    "reference": "I know that Tommy isn't a very good chess player, but I think he's better than Emma.",
+    "original": "I know Tommy isn't a better drug addict, but I think he's better than Emma.",
+    "tuned": "I know Tommy isn't the best player, but I think he's better than Emma."
+  },
+  {
+    "row": 757,
+    "source": "Jack-e iiyaanor babute misa hota hoil.",
+    "reference": "Jack was lying about that.",
+    "original": "Jack lied about it.",
+    "tuned": "Jack talked about it."
+  },
+  {
+    "row": 760,
+    "source": "Iyaan aa*r maye banaiyede hendhilla kissu jinish.",
+    "reference": "It is something my mother made.",
+    "original": "It's something my mother made.",
+    "tuned": "It's something like my mother's made."
+  },
+  {
+    "row": 775,
+    "source": "Aa*r zamair halot arekdhilla.",
+    "reference": "My husband's situation is different.",
+    "original": "The situation in my village is different.",
+    "tuned": "My father's condition is different."
+  },
+  {
+    "row": 778,
+    "source": "Aa*ra kissu no'gorir.",
+    "reference": "We're not doing anything.",
+    "original": "We're not doing anything.",
+    "tuned": "We're doing nothing."
+  },
+  {
+    "row": 805,
+    "source": "Tu*are saite ekka ekka Muhammador dhoilla lage.",
+    "reference": "You look a bit like Muhammad.",
+    "original": "You look a little bit like Muhammad.",
+    "tuned": "You look like a Muhammad."
+  },
+  {
+    "row": 811,
+    "source": "Aa*r hota funiyo.",
+    "reference": "Just follow my lead.",
+    "original": "Listen to me.",
+    "tuned": "Let's hear my words."
+  },
+  {
+    "row": 820,
+    "source": "Tu*i iiyan kengori gore no-zanode iiyan bafede hota.",
+    "reference": "It's a pity you don't know how to do that.",
+    "original": "It's funny how you don't know how to do that.",
+    "tuned": "You don't know how to do that."
+  },
+  {
+    "row": 843,
+    "source": "Tu*i Jami-re buzai no'fariba.",
+    "reference": "You won't be able to convince Jami.",
+    "original": "You can't explain to Jami.",
+    "tuned": "You can't explain Jami."
+  },
+  {
+    "row": 845,
+    "source": "Adam-e gomgori thenning dil.",
+    "reference": "Adam trained very hard.",
+    "original": "Adam was good at training.",
+    "tuned": "Adam tried well."
+  },
+  {
+    "row": 849,
+    "source": "Adam-e hoyede Alice-ottu iiyan honodin no'gora foitto.",
+    "reference": "Adam said Alice should never have done that.",
+    "original": "Adam said Alice would never have done that.",
+    "tuned": "Adam said Alice shouldn't ever do that."
+  },
+  {
+    "row": 854,
+    "source": "Aa*i tharjilamde tu*i hoyode fura binna ham goijjo.",
+    "reference": "I thought you said that you worked all morning.",
+    "original": "I thought you'd done the talking.",
+    "tuned": "I thought that you said you'd do the full work."
+  },
+  {
+    "row": 872,
+    "source": "Jami-ye hoyede hite baffil-de aa*re saite no'buzifan lager.",
+    "reference": "Jami said he thought I seemed confused.",
+    "original": "Jami said that he doesn't seem to be worried about me.",
+    "tuned": "Jami said that he thought that he didn't seem to see me."
+  },
+  {
+    "row": 877,
+    "source": "Iiyan thiya*r babute no.",
+    "reference": "It isn't about money.",
+    "original": "That's not about the money.",
+    "tuned": "That's not about theater."
+  },
+  {
+    "row": 878,
+    "source": "Iba tua*re taan-fai dibar kol.",
+    "reference": "This is your wake-up call.",
+    "original": "This is a call for assistance.",
+    "tuned": "That's the phone call for you."
+  },
+  {
+    "row": 883,
+    "source": "Laur Tommyr-loi wada gojjilde hiba hitar mozlishot aibo.",
+    "reference": "Laur promised Tommy she'd come to his party.",
+    "original": "Laur promised Tommy she'd come to his party.",
+    "tuned": "Laur promised that Tom will come to his house."
+  },
+  {
+    "row": 896,
+    "source": "Aa*i bout din dori ugga rong lagoiya oito sair.",
+    "reference": "I've wanted to be a painter for a long time.",
+    "original": "I spend a lot of days in a row.",
+    "tuned": "I want to be a red player for several days."
+  },
+  {
+    "row": 917,
+    "source": "Aa*i thajjilam William shormida oye.",
+    "reference": "I thought William was embarrassed.",
+    "original": "I thought William was upset.",
+    "tuned": "I thought William was happy."
+  },
+  {
+    "row": 932,
+    "source": "Oscar-e gu*Ra din kissu no'gori Thibi saat take.",
+    "reference": "Oscar does nothing but watch TV all day.",
+    "original": "Oscar never does anything but sit tight.",
+    "tuned": "Oscar doesn't make anything during the day."
+  },
+  {
+    "row": 947,
+    "source": "Jacob-ore iiyan goraito zaiyore aa*ttu moshkil oiye.",
+    "reference": "I had trouble getting Jacob to do that.",
+    "original": "It's hard for me to let Jacob do that.",
+    "tuned": "I was hard to get Jacob to do that."
+  },
+  {
+    "row": 953,
+    "source": "Aa*ttu tua*rlla beshi feth furer.",
+    "reference": "I missed you so much.",
+    "original": "I'm giving you a big hug.",
+    "tuned": "I have a lot of pain for you."
+  },
+  {
+    "row": 959,
+    "source": "Aa*i tharir sirif iiyan oilde okto mozin ham gan gorar rasta.",
+    "reference": "I assume that was the only way to get the job done in time.",
+    "original": "I think that's the only way to do that.",
+    "tuned": "I think that it's the only way to work hard."
+  },
+  {
+    "row": 962,
+    "source": "Ken-e Muhammador femikare appa dil.",
+    "reference": "Ken kissed Muhammad's girlfriend.",
+    "original": "Ken kissed Muhammad's girlfriend.",
+    "tuned": "Ken applauded Muhammad's wife."
+  },
+  {
+    "row": 978,
+    "source": "Aa*i zani aa*i iiyan gori faittam, mogor aa*i no'gori.",
+    "reference": "I know I could've done that, but I didn't.",
+    "original": "I know I could do that, but I didn't.",
+    "tuned": "I know I could do that, but I didn't."
+  },
+  {
+    "row": 979,
+    "source": "Aa*i zaf maijjum.",
+    "reference": "I'll jump in.",
+    "original": "I'll get lost.",
+    "tuned": "I'm going to go."
+  },
+  {
+    "row": 981,
+    "source": "Aa*i zani Charlie-ye iiyan goitto no'sail, mogor aa*i sailam hite iiyan zendhilla gori fare hendhilla gori gorok.",
+    "reference": "I knew Charlie didn't want to do that, but I wanted him to do it anyway.",
+    "original": "I know Charlie didn't want to do that, but I wanted him to do that the way he could.",
+    "tuned": "I know that Charlie didn't want to do that, but I thought he did the way he could do that."
+  },
+  {
+    "row": 983,
+    "source": "Gora foittode iin beggun goribolla aa*i shomoi no'fai.",
+    "reference": "I didn't have time to do everything had to be done.",
+    "original": "I didn't have time to do everything in my power.",
+    "tuned": "I didn't have the opportunity to do everything before going."
+  },
+  {
+    "row": 992,
+    "source": "Oliver-e bar doijjar abas fuinnil.",
+    "reference": "Oliver listened to the sound of the ocean.",
+    "original": "Oliver heard a loud noise in the distance.",
+    "tuned": "Oliver knew the blood pressure."
+  },
+  {
+    "row": 1002,
+    "source": "Alex kamarar butore ha*ith'thil.",
+    "reference": "Alex walked across the room.",
+    "original": "Alex locked himself in his room.",
+    "tuned": "Alex was in the room."
+  },
+  {
+    "row": 1019,
+    "source": "Iiyanorla aa*i soyi biaramot foijjilam.",
+    "reference": "I got really sick of it.",
+    "original": "I really felt sick about it.",
+    "tuned": "I had the right war for that."
+  },
+  {
+    "row": 1030,
+    "source": "Tommy 2013 (dui hazar tero shalor) October mashot Bostonottu gil goi.",
+    "reference": "Tommy left Boston in October of 2013.",
+    "original": "Tommy left Boston in October 2013 (twice).",
+    "tuned": "Tommy visited Boston in October 2013."
+  },
+  {
+    "row": 1036,
+    "source": "Harry ki tua*r kelasot ne?",
+    "reference": "Is Harry in your class?",
+    "original": "Harry is in your class?",
+    "tuned": "Is Harry in your class?"
+  },
+  {
+    "row": 1065,
+    "source": "Aa*ra eshkul shuthki oibaade dola oile ken oibo.",
+    "reference": "How about we meet up after school?",
+    "original": "How would it be if we had all gone to school together?",
+    "tuned": "What's going to happen if we get to school."
+  },
+  {
+    "row": 1075,
+    "source": "Iiyan ki dami aish'shil ne?",
+    "reference": "Was it worth it?",
+    "original": "Was that valuable?",
+    "tuned": "Was that damn?"
+  },
+  {
+    "row": 1084,
+    "source": "Tu*i beshi shormida.",
+    "reference": "You're very shy.",
+    "original": "You're very shy.",
+    "tuned": "You're very shy."
+  },
+  {
+    "row": 1085,
+    "source": "Jami Lucy-re hoyede John kiyolla giyoi.",
+    "reference": "Jami told Lucy why John left.",
+    "original": "Jami told Lucy why John had left.",
+    "tuned": "Jami told Lucy why John went away."
+  },
+  {
+    "row": 1099,
+    "source": "Aa*re ze*tte findhik haibola bair oilam, aa*rar ghoror thalawa sure bha*i felail.",
+    "reference": "While we were out for a picnic, our house's lock was picked by a thief.",
+    "original": "When I was about to get out of jail for eating junk food, my family pulled out of bed.",
+    "tuned": "When I was asked to take the tickets, our house's floor broke."
+  },
+  {
+    "row": 1105,
+    "source": "Tua*ttu hotokkun duijjar hana ha fore?",
+    "reference": "How long do you have to eat lunch?",
+    "original": "Do you really want lunch?",
+    "tuned": "Have you ever eaten a honeymoon?"
+  },
+  {
+    "row": 1111,
+    "source": "Tu*i hitara-re honodin kol no'maro niki?",
+    "reference": "Don't you ever call them?",
+    "original": "Have you never called them?",
+    "tuned": "Did you never call them?"
+  },
+  {
+    "row": 1161,
+    "source": "Jacob-e hoyede hite bodola loibolla sail.",
+    "reference": "Jacob said he wanted revenge.",
+    "original": "Jacob said that he wanted to change.",
+    "tuned": "Jacob said he wanted to get rid of."
+  },
+  {
+    "row": 1173,
+    "source": "Hite fi*arattu basibolla kushish gorer.",
+    "reference": "He's trying to get rid of the ants.",
+    "original": "He's trying to keep the lights on.",
+    "tuned": "He's trying to get out of the floor."
+  },
+  {
+    "row": 1193,
+    "source": "Hite aa*r Right shab.",
+    "reference": "He's my Mr. Right.",
+    "original": "He is my brother-in-law.",
+    "tuned": "He's my Right Lord."
+  },
+  {
+    "row": 1200,
+    "source": "Tommy-re Shombare ziyolottu eri dibo.",
+    "reference": "Tommy will be released from prison on Monday.",
+    "original": "Tommy will be fired on Saturday.",
+    "tuned": "Tommy will be sentenced to court on Saturday."
+  },
+  {
+    "row": 1201,
+    "source": "Aa*i eRe beshi fereshanit.",
+    "reference": "I'm quite unhappy here.",
+    "original": "I'm really sorry about this.",
+    "tuned": "I am very happy here."
+  },
+  {
+    "row": 1214,
+    "source": "Fusar loyode iiyanolla tua*re gom laigge.",
+    "reference": "It was nice of you to ask.",
+    "original": "You're welcome to ask.",
+    "tuned": "It's good for you to come to a trip."
+  },
+  {
+    "row": 1215,
+    "source": "He zubanor hota hoyar fua*ti aa*i tin bosor feransor zuban shikkilam.",
+    "reference": "I studied French for three years with a native speaker.",
+    "original": "With that in mind, I studied French for three years.",
+    "tuned": "I learned French for three years when I spoke this language."
+  },
+  {
+    "row": 1222,
+    "source": "Hite aa*re hoyede, \"gomgori fonna foro, noile tu*i entanot faas no'goriba.'",
+    "reference": "He said to me, 'Study hard, or you won't pass the test.'",
+    "original": "He told me, \"Take a deep breath, or you won't pass the exam.\"",
+    "tuned": "He told me, \"Take some kind of knowledge, or you won't miss the entrance.\""
+  },
+  {
+    "row": 1241,
+    "source": "George-e Emmattun nosiyot maigge.",
+    "reference": "George asked Emma for advice.",
+    "original": "George followed Emma on the lead.",
+    "tuned": "George missed Emma's news."
+  },
+  {
+    "row": 1244,
+    "source": "Tu*i hitare iiyan goribolla hoi no'fariba.",
+    "reference": "You can't ask him to do that.",
+    "original": "You can't tell him to do that.",
+    "tuned": "You can't tell him to do that."
+  },
+  {
+    "row": 1256,
+    "source": "Aa*r sairkelgan sur goijjede hiba honnuwa oit fare tua*ttun hono antas ase ne?",
+    "reference": "Do you have any idea who might have stolen my bicycle?",
+    "original": "Is there any chance that my career was stolen from you?",
+    "tuned": "Do you have any interest in who was the one who broke my order?"
+  },
+  {
+    "row": 1270,
+    "source": "Aa*rattun aro gomgori gora foribo.",
+    "reference": "We've all got to do better.",
+    "original": "We need to do better.",
+    "tuned": "We need to do better."
+  },
+  {
+    "row": 1283,
+    "source": "Jamiye uggwa leth-holom bair goijje.",
+    "reference": "Jami pulled out a pencil.",
+    "original": "Jami took out a pen.",
+    "tuned": "Jami made a breakdown."
+  },
+  {
+    "row": 1288,
+    "source": "Muhammad-e saadde Laurore John-e hitar ghorttu gori ana forede fonna hameka gore fan.",
+    "reference": "Muhammad wants Laur to make sure John does his homework.",
+    "original": "Muhammad suggested that Laur should have John take care of his family.",
+    "tuned": "Muhammad believes that Laur seems to be able to find out what John wants to do with his house."
+  },
+  {
+    "row": 1296,
+    "source": "ERe kissu sobut ase.",
+    "reference": "Here's some evidence.",
+    "original": "There's some evidence here.",
+    "tuned": "There's a bit of trouble here."
+  },
+  {
+    "row": 1316,
+    "source": "Joe-ye hoiyede hitattun hitar gharigan Emmar ghoror muntu no'tiyagoron ash'shil.",
+    "reference": "Joe said that he wished that he hadn't parked his car in front of Emma's house.",
+    "original": "Joe said he wasn't planning to build his car for Emma's house.",
+    "tuned": "Joe said he didn't want his wife to stay in Emma's house."
+  },
+  {
+    "row": 1317,
+    "source": "Aa*re Harryr thikanagan dow.",
+    "reference": "Give me Harry's address.",
+    "original": "Give me Harry's keys.",
+    "tuned": "Give me Harry's gift."
+  },
+  {
+    "row": 1337,
+    "source": "Charlie-e Australiat maze ekkan ham tuwaito giye.",
+    "reference": "Charlie went to Australia to find a job.",
+    "original": "Charlie went to Australia to do a job.",
+    "tuned": "Charlie went to find a job in Australia."
+  },
+  {
+    "row": 1348,
+    "source": "Americat maze maa-baf okkole hitarar fuaindor tarif kiyolla gore de?",
+    "reference": "Why do American parents praise their children?",
+    "original": "Why do parents impose tariffs on their children in the United States?",
+    "tuned": "Why do parents in the United States pay for their children?"
+  },
+  {
+    "row": 1353,
+    "source": "Tommy-ye hoiyede hite zainto hitattun iiyan ayedde hailla gora forit fare.",
+    "reference": "Tommy said he knew he might have to do that tomorrow.",
+    "original": "Tommy said he knew he might have to do that tomorrow.",
+    "tuned": "Tommy said he knew he might have to do that tomorrow."
+  },
+  {
+    "row": 1363,
+    "source": "Aa*rar thim tin e aar ek e zitte.",
+    "reference": "Our team won 3 to 1.",
+    "original": "Our team has three wins and one win.",
+    "tuned": "Our team is three and one."
+  },
+  {
+    "row": 1367,
+    "source": "Aa*ra kiyolla butotre no'goiltam?",
+    "reference": "Why don't we duck back inside?",
+    "original": "Why didn't we go inside?",
+    "tuned": "Why didn't we go into the ground?"
+  },
+  {
+    "row": 1368,
+    "source": "Tu*i ki hitare hoiyone ki gora foribo?",
+    "reference": "Have you told him what to do?",
+    "original": "What did you tell him to do?",
+    "tuned": "Did you tell him what to do?"
+  },
+  {
+    "row": 1386,
+    "source": "Mary sara Jami ki goribo?",
+    "reference": "What'll Jami do without Mary?",
+    "original": "What's Mary going to do, Jami?",
+    "tuned": "What will Mary and Jami do?"
+  },
+  {
+    "row": 1390,
+    "source": "Tu*i hoilade iiyan beshi zoruri aish'shil.",
+    "reference": "You said that it was urgent.",
+    "original": "It was important that you said that.",
+    "tuned": "It was very important that you said."
+  },
+  {
+    "row": 1400,
+    "source": "Iyan ekkan beshi zoruri mamela.",
+    "reference": "This is an urgent matter.",
+    "original": "This is a very important issue.",
+    "tuned": "It's a very important issue."
+  },
+  {
+    "row": 1401,
+    "source": "Nunnin ekkanagori ikka dibane merbanigori?",
+    "reference": "Will you pass me the salt, please?",
+    "original": "How do things get done differently?",
+    "tuned": "Are the nurses just like the nurses?"
+  },
+  {
+    "row": 1417,
+    "source": "Aa*ra nizore nize bekuf banat taki no'faijjum.",
+    "reference": "We can't keep on fooling ourselves.",
+    "original": "We can't fool ourselves.",
+    "tuned": "We're not going to get ourselves into a battle."
+  },
+  {
+    "row": 1420,
+    "source": "Aa*i tua*rdhoilla juan aar beshi asha-ola takitam.",
+    "reference": "I used to be young and ambitious, just like you.",
+    "original": "I'd like to meet you, young and old.",
+    "tuned": "I'd look like you and I'm very happy."
+  },
+  {
+    "row": 1436,
+    "source": "Williamore tokka barai menezar banai dil.",
+    "reference": "William was promoted to manager.",
+    "original": "William was appointed director of the department.",
+    "tuned": "William was established as a senior manager."
+  },
+  {
+    "row": 1437,
+    "source": "O baazi, toastgan furiyore hala oigiyoi.",
+    "reference": "Oh, the toast is burned black.",
+    "original": "Alas, the toast has been roasted.",
+    "tuned": "Oh yeah, the tool has been cleaned."
+  },
+  {
+    "row": 1446,
+    "source": "Jacob-e sebgulawa haRi dui bhag goijjil.",
+    "reference": "Jacob cut the apple in half.",
+    "original": "Jacob packed the apple and gave it two blocks.",
+    "tuned": "Jacob made the bullet twice."
+  },
+  {
+    "row": 1475,
+    "source": "Aa*ra asha goijjilamde mozar kissu oibo.",
+    "reference": "We were hoping something interesting would happen.",
+    "original": "It's going to be fun we had planned.",
+    "tuned": "We hope that there will be something interesting."
+  },
+  {
+    "row": 1501,
+    "source": "Haazgori Goerge aar Emma aa*re raham no'goitto.",
+    "reference": "George and Emma weren't particularly kind to me.",
+    "original": "Geez, Emma and I weren't going to say goodbye anyway.",
+    "tuned": "Goerge and Emma't complain of me."
+  },
+  {
+    "row": 1507,
+    "source": "Aa*rar torika mozin aa*ra iiyan faisala goriyum.",
+    "reference": "We'll settle it our own way.",
+    "original": "We're going to make that decision according to our plan.",
+    "tuned": "We'll decide to do that in our opinion."
+  },
+  {
+    "row": 1512,
+    "source": "Aa*rare Muhammad-e hoyede eRe entezar goribolla.",
+    "reference": "Muhammad asked us to wait here.",
+    "original": "Muhammad told us to wait here.",
+    "tuned": "Muhammad told us to wait here."
+  },
+  {
+    "row": 1530,
+    "source": "Tu*i raitbor seton aish'shila, no'niki?",
+    "reference": "You've been up all night, haven't you?",
+    "original": "You were at the party tonight, weren't you?",
+    "tuned": "You'd been on the street, didn't you?"
+  },
+  {
+    "row": 1537,
+    "source": "William-loi Austrlia za ki sari diyo niki?",
+    "reference": "Did you end up going to Australia with William?",
+    "original": "Will William and Australia leave?",
+    "tuned": "Will William go to Australia?"
+  },
+  {
+    "row": 1539,
+    "source": "Aa*i Bostonot beraito zaibolla felan no'gorir.",
+    "reference": "I don't plan to visit Boston.",
+    "original": "I'm not planning to visit Boston.",
+    "tuned": "I don't plan to visit Boston."
+  },
+  {
+    "row": 1548,
+    "source": "Kofir kushboye aa*i gumottu tan faiyi.",
+    "reference": "The smell of coffee woke me up.",
+    "original": "Attempting to escape, I discovered treasure.",
+    "tuned": "I heard the cup of coffee."
+  },
+  {
+    "row": 1554,
+    "source": "Aa*i no'zanitam Jami ekzon maishthor aish'shilde.",
+    "reference": "I didn't know Jami was a teacher.",
+    "original": "I didn't know Jami was a teacher.",
+    "tuned": "I didn't know Jami was a teacher."
+  },
+  {
+    "row": 1555,
+    "source": "Hotora kissu oye.",
+    "reference": "Something horrible has happened.",
+    "original": "Something terrible has happened.",
+    "tuned": "Something terrible has happened."
+  },
+  {
+    "row": 1557,
+    "source": "Iyan hendhilla no. Aa*ra sirif fua*jja.",
+    "reference": "It's not like that. We're just friends.",
+    "original": "It's not like that. We're just friends.",
+    "tuned": "That's not that. We're just friends."
+  },
+  {
+    "row": 1566,
+    "source": "Tua*re doo*k diye fan laigge niki?",
+    "reference": "Did you feel threatened?",
+    "original": "Are you sure of this?",
+    "tuned": "Did you seem to be shocked?"
+  },
+  {
+    "row": 1567,
+    "source": "Aa*i eRe gom goijji.",
+    "reference": "I've done well here.",
+    "original": "I did well here.",
+    "tuned": "I've done well here."
+  },
+  {
+    "row": 1574,
+    "source": "Hibaye iiyan goitto boli duk faito.",
+    "reference": "She could get hurt if she did that.",
+    "original": "She may have trouble doing that.",
+    "tuned": "She might be afraid to do that."
+  },
+  {
+    "row": 1578,
+    "source": "Harry aa*r dhilla uzu no.",
+    "reference": "Harry isn't as direct as I am.",
+    "original": "Harry isn't as straight as me.",
+    "tuned": "Harry isn't like me."
+  },
+  {
+    "row": 1587,
+    "source": "Aa*i battiwa nifai diyore kamarattu neli gilamboi.",
+    "reference": "I turned out the light and left the room.",
+    "original": "I slipped the candle into the room with a sigh.",
+    "tuned": "I'm going to go from the room with the clothes."
+  },
+  {
+    "row": 1602,
+    "source": "Aa*ttu iyan hoRe raka foribo aa*i gomgori no'zani.",
+    "reference": "I'm not sure where I should put this.",
+    "original": "I'm not sure where to put this.",
+    "tuned": "I don't know where I need to buy it."
+  },
+  {
+    "row": 1606,
+    "source": "Aa*ttu ehon iiyan gora foribo, mogor aa*ttu thaim nai.",
+    "reference": "I should do that now, but I don't have the time.",
+    "original": "I have to do that now, but I don't have the time.",
+    "tuned": "I have to do that right now, but I have no time."
+  },
+  {
+    "row": 1607,
+    "source": "Hibare aa*r solam zanaiyo.",
+    "reference": "Send her my regards.",
+    "original": "Bring her to my rescue.",
+    "tuned": "I'm sorry for her."
+  },
+  {
+    "row": 1622,
+    "source": "Hitara hoyede hitara duka hail.",
+    "reference": "They said that they were betrayed.",
+    "original": "They said they were disappointed.",
+    "tuned": "They said they were eating food."
+  },
+  {
+    "row": 1641,
+    "source": "Hendhilla kushir zagat hendhilla ferashanir ham kengori oi fare?",
+    "reference": "How could such a sad thing happen in such a happy place?",
+    "original": "How can such tragic events happen at such a place of happiness?",
+    "tuned": "How can such a facility work in such a district?"
+  },
+  {
+    "row": 1647,
+    "source": "Aa*rattu shormaibar hono owaja nai.",
+    "reference": "We have no reason to be ashamed.",
+    "original": "We have no reason to be ashamed.",
+    "tuned": "We don't have any reason to change."
+  },
+  {
+    "row": 1652,
+    "source": "Iiba Tatoebar NGO'r dhatabesot asede hetolla, iiyan hota no.",
+    "reference": "Just because it's in Tatoeba.org's database, doesn't mean it's a sentence.",
+    "original": "It's because Tatoeba's official name is NGO, that's not true.",
+    "tuned": "It's not because it's in the papers of the Father's NGO, it's not the case."
+  },
+  {
+    "row": 1667,
+    "source": "Tu*i shuworor gusto kiyolla no'ho?",
+    "reference": "Why don't you eat pork?",
+    "original": "Why didn't you say you were jealous?",
+    "tuned": "Why didn't you say the taste of the summer?"
+  },
+  {
+    "row": 1672,
+    "source": "O maare! Iba beshi shundor!",
+    "reference": "Oh! This is so cute!",
+    "original": "Oh, my God! It's so beautiful!",
+    "tuned": "Oh my mom! It's pretty!"
+  },
+  {
+    "row": 1696,
+    "source": "Tommy aar Eva duni zon Park rastat take.",
+    "reference": "Both Tommy and Eva live on Park Street.",
+    "original": "Tommy and Eva are both parked in the street.",
+    "tuned": "Tommy and Eva are all in the park."
+  },
+  {
+    "row": 1703,
+    "source": "Aa*ra Oliver-ore dori no'fariyum.",
+    "reference": "We won't be able to capture Oliver.",
+    "original": "We can't beat Oliver.",
+    "tuned": "We can't kill Oliver."
+  },
+  {
+    "row": 1707,
+    "source": "Aa*ra thajjilam iiyan goronnan aa*rar zimma.",
+    "reference": "We thought it was our duty to do that.",
+    "original": "It was our responsibility to do that.",
+    "tuned": "We thought it was our job to do that."
+  },
+  {
+    "row": 1714,
+    "source": "Tua*ra heRe takiba, oi ne?",
+    "reference": "You guys will be there, right?",
+    "original": "You keep an eye on them, don't you?",
+    "tuned": "You're going to be there, don't you?"
+  },
+  {
+    "row": 1717,
+    "source": "Aa*ttu gola-gola ham.",
+    "reference": "I'm up to my neck in work.",
+    "original": "I'm busy.",
+    "tuned": "I'm a cowboy."
+  },
+  {
+    "row": 1726,
+    "source": "Alex-e Emmar ha*dor ottu hombolgwa berai diye.",
+    "reference": "Alex wrapped the blanket around Emma's shoulders.",
+    "original": "Alex slapped Emma on the forehead.",
+    "tuned": "Alex picked the shoulder from Emma's head."
+  },
+  {
+    "row": 1740,
+    "source": "Dam baijje.",
+    "reference": "The price has gone up.",
+    "original": "Damaging.",
+    "tuned": "damed."
+  },
+  {
+    "row": 1753,
+    "source": "Tua*r fua*ti aa*i Boston zai iiyan tu*i sow ne?",
+    "reference": "Do you want me to go to Boston with you?",
+    "original": "Would you mind if I moved to Boston with you?",
+    "tuned": "Did you like I go to Boston with you?"
+  },
+  {
+    "row": 1786,
+    "source": "Muhammador babute hougga maya-fuaye howa-hui goredde aa*i fuinni.",
+    "reference": "I heard a couple girls talking about Muhammad.",
+    "original": "I heard some gossip about Muhammad.",
+    "tuned": "I learned to talk about Muhammad."
+  },
+  {
+    "row": 1787,
+    "source": "Ek din tu*i buziba.",
+    "reference": "One day you'll understand.",
+    "original": "Someday you'll understand.",
+    "tuned": "One day you'll see."
+  },
+  {
+    "row": 1802,
+    "source": "Beshi horaf fua*jja aar duishmon mout sara kissu no.",
+    "reference": "The worst friend and enemy is but Death.",
+    "original": "More evil friends and enemies are nothing but dead bodies.",
+    "tuned": "There's nothing to kill a bad friend and a bad friend."
+  },
+  {
+    "row": 1805,
+    "source": "Maya-fuain gari soloiya lagatar hotora.",
+    "reference": "Female drivers are a constant danger.",
+    "original": "Girls are dangerous in cars.",
+    "tuned": "The girls are dangerous in driving."
+  },
+  {
+    "row": 1812,
+    "source": "\"Aa*i tua*re gelde-haliya khuafot dekkilam.\" \"Oi niki? Aar aa*i ki gorat aish'shilam?''",
+    "reference": "\"I dreamed of you yesterday.\" \"Seriously? And what was I doing?\"",
+    "original": "\"I saw you yesterday at the beach.\" \"Yeah, that's right? And what did I do?\"",
+    "tuned": "\"I've given you the gift of yesterday.\" \"Yes? And what was I doing?\""
+  },
+  {
+    "row": 1819,
+    "source": "Tu*i iiyan foson goriba.",
+    "reference": "You'd like it.",
+    "original": "You'll love it.",
+    "tuned": "You'll like it."
+  },
+  {
+    "row": 1821,
+    "source": "Arek zone tua*r loi ziyan gorok no'so iiyan tu*i arekzonre no'goriyo.",
+    "reference": "Do not do unto others what you do not want others do unto you.",
+    "original": "Don't make others do what you don't want them to do.",
+    "tuned": "You don't do to others what you don't want to do."
+  },
+  {
+    "row": 1831,
+    "source": "Hibaye hoyede hiba hamaka zitibo.",
+    "reference": "She said that she'd definitely win.",
+    "original": "She said she'd definitely win.",
+    "tuned": "She said she'd be sure."
+  },
+  {
+    "row": 1840,
+    "source": "Aa*i thajjilam tua*re age-bare giyogoi.",
+    "reference": "I thought you guys had already left.",
+    "original": "I thought you'd been gone before.",
+    "tuned": "I thought you had gone before."
+  },
+  {
+    "row": 1841,
+    "source": "Hafta ibar shuthkir dinot tu*i hoRe zor?",
+    "reference": "Where are you going this weekend?",
+    "original": "Where do you spend weekends this week?",
+    "tuned": "Where do you go on the weekend?"
+  },
+  {
+    "row": 1846,
+    "source": "Iyar butor dam bari zargoi.",
+    "reference": "Prices are high these days.",
+    "original": "The tide is starting to rise in the future.",
+    "tuned": "It's up to the end of the day."
+  },
+  {
+    "row": 1847,
+    "source": "Tu*i mubaile iiba ho*tte kinno?",
+    "reference": "When did you buy that phone?",
+    "original": "When did you buy that phone?",
+    "tuned": "When do you buy that phone?"
+  },
+  {
+    "row": 1892,
+    "source": "Iiyan ek dilla mikka dhoror chiz.",
+    "reference": "It's kind of scary.",
+    "original": "It's kind of scary.",
+    "tuned": "It's a terrible thing."
+  },
+  {
+    "row": 1895,
+    "source": "Hite estemal goijja gari besoiya manush.",
+    "reference": "He's a used car salesman.",
+    "original": "He's a used car salesman.",
+    "tuned": "He used the car for a big man."
+  },
+  {
+    "row": 1903,
+    "source": "Hazar mailor sofor uggwa ha*i loi shuru o.",
+    "reference": "A journey of a thousand miles begins with a single step.",
+    "original": "A journey of a thousand miles begins with us.",
+    "tuned": "The journey to the month of May begins with a hole."
+  },
+  {
+    "row": 1913,
+    "source": "Iiba beshi moshkilor shitor mousom ash'shil, aar fanir owre agagura dha*Ro borok boi giye goi. Faik edde murailla januwar okkolottun hana tuwaite beshi moshkil oil.",
+    "reference": "It was a very hard winter, and all the water had thick ice over it. The birds and wild creatures had great difficulty in finding food.",
+    "original": "It had been a tough winter, and the mountains had turned to snow during the winter. It was tough to find food for birds and birds in the mountains.",
+    "tuned": "It was a very difficult season, and the rainfall was broken up. It was very difficult to find water in the area of the mountains and mountains."
+  },
+  {
+    "row": 1916,
+    "source": "Zindegir sebok: mainshore andashar faida loito donnan iiyane tua*r fesha aar tua*r nizor tallukatore aro torokki gorit fare!",
+    "reference": "The life lesson: giving people the benefit of the doubt can further your career and personal relationships!",
+    "original": "Life test: It may help you to gain insight into your career and personal relationships!",
+    "tuned": "Life's Sage: To help people benefit from suspicion, it can make your life and your own mind worse!"
+  },
+  {
+    "row": 1926,
+    "source": "Aa*i deikki murobbi manushgwa rasta farai baade kunot maze ekkan duwanot goille.",
+    "reference": "I saw the old gentleman cross the street and enter a store on the corner.",
+    "original": "I saw the gentleman cross the street and went to a shop in the yard.",
+    "tuned": "I saw that the young man was able to go through the road and went into a room."
+  },
+  {
+    "row": 1929,
+    "source": "St Peter Rome'ot maze aar St Paul London'ot maze.",
+    "reference": "St Peter's is in Rome and St Paul is in London.",
+    "original": "St Peter is in Rome and St Paul is in London.",
+    "tuned": "St Peter is in Rome and St Paul is in London."
+  },
+  {
+    "row": 1943,
+    "source": "Tua*ttu aa*rar ezazot ase aa*rar software-gwa golaibolla e shorotor owre ze tu*i aa*rare aherit bonibode e jinishganor ekkan futhu kofi fathaiba.",
+    "reference": "You have our permission to include our software on condition that you send us a copy of the final product.",
+    "original": "You have our permission to access our software on this site where you would like us to receive a final copy of this article.",
+    "tuned": "You have our authority to install our software in this city where you'll finally send us a copy of this item."
+  },
+  {
+    "row": 1948,
+    "source": "Aa*ra suke sai, hane funi; Sam diyore aa*ra dori, nak diyore fu*i, aar zil diyore aa*ra moza buzi.",
+    "reference": "With the eyes, we see; with the ears, we hear; with the skin, we touch; with the nose, we smell; and with the tongue, we taste.",
+    "original": "We suck, we suck; we suck, we suck, we suck, we taste the poison.",
+    "tuned": "We're eating, we're eating; we're eating, we're eating, we're eating, we're eating, we're eating, we're eating."
+  },
+  {
+    "row": 1952,
+    "source": "Aa*rla , aa*i haas gori hoyore honikka beraito no'zai. Aa*i beraibar niyote beraide. Asol hota oilde lora sora goron.",
+    "reference": "For my part, I don't travel to go somewhere in particular. I travel for travel's sake. The main thing is to move.",
+    "original": "For me, I really don't have to go anywhere near here. I'm going to go with the idea of going there. The main thing is to get moving.",
+    "tuned": "For me, I guess I don't want to see anything. I'm looking for why. The real thing is to make a mistake."
+  },
+  {
+    "row": 1955,
+    "source": "\"Aa*ra zodi kamiyab no'oidde oile, aa*ra endhilla shundor zatgware harai felaiyum beshi hom thaimor butore,\" hibaiye hor.",
+    "reference": "“If we are not successful we’re going to lose this amazing species in a very short period of time,” she says.",
+    "original": "\"If we don't succeed, we'll lose that beautiful object in a very short period of time,\" she says.",
+    "tuned": "\"If we didn't succeed, we'd be able to get rid of such a beautiful place for a long time,\" she said."
+  },
+  {
+    "row": 1974,
+    "source": "Ehon, aa*i ze honodhoilla banaiya kahinit no'bazi. Beshi hom honnan gura-fuaindor hotar dhoilla aar bezar lagede hendhilla.",
+    "reference": "As of now, I refuse to get involved with any sort of drama. It's very childish and annoying to say the least.",
+    "original": "Now, I don't even know what kind of imagination that I am. Much less so in terms of kids and anger.",
+    "tuned": "Now, I don't think of what kind of creator is. Most of them are as dangerous as men and women."
+  },
+  {
+    "row": 1990,
+    "source": "Baire zaibaish'shot aa*i aa*r hana doinnare hoiyide, \"hushiyar ow, Sue. Tu*i aa*re diyode goloshginor babute mozar hota ase- iin owre furaiya, aar nise hana.",
+    "reference": "On the way out I said to my waitress, \"Be careful, Sue. There's something funny about the glasses you gave me - they're filled in on the top, and there's a hole on the bottom!\"",
+    "original": "I told my neighbors, \"Hang on, Sue. You're full of fun about the tricks I've been given, and you're down to the ground.\"",
+    "tuned": "As soon as I went, I said to my wife, \"Happy, Sue. You tell me that there's a funny story about the story - that's above, and below."
+  },
+  {
+    "row": 2005,
+    "source": "Thiya*r ovabor thaimot lak-lak Americar manush hitara ghor-duar harai felail.",
+    "reference": "Millions of Americans lost their homes during the financial crisis.",
+    "original": "At the age of twenty-one, Americans lost their homes.",
+    "tuned": "During the day's opening, the poor Americans lost their houses."
+  },
+  {
+    "row": 2007,
+    "source": "Tua*r deshor milithirir gufoniya hota okkol dushmon okkolore besonnan ekkan desh loi beimani gora.",
+    "reference": "It is an act of treason to sell military secrets to your country's enemies.",
+    "original": "Your country's secret service agents betray a country that sold its enemies.",
+    "tuned": "Your country's military forces are committed to the destruction of foreign forces by a state."
+  },
+  {
+    "row": 2037,
+    "source": "Jacob ashanok hibare basaibolla zolzoilla luwar ha*s gaddiya ugga netar dhoilla-gori aish'shil.",
+    "reference": "Jacob suddenly appeared like a knight in shining armor riding to her rescue.",
+    "original": "Jacob once had a net worth of drawers in order to protect it.",
+    "tuned": "Jacob probably was like an arrow of a hole to hole her."
+  },
+  {
+    "row": 2046,
+    "source": "Dabai sara low homaibar hodun torika ki ki?",
+    "reference": "What are some ways you can lower your blood pressure without medication?",
+    "original": "What is the average daily wage?",
+    "tuned": "What's the rule of the low-cost ratio?"
+  },
+  {
+    "row": 2047,
+    "source": "Indiat goru fak januar.",
+    "reference": "In India, the cow is a sacred animal.",
+    "original": "India is next January.",
+    "tuned": "In India, it's famous for January."
+  },
+  {
+    "row": 2057,
+    "source": "Aziya biyenna aa*r sul shiyak oil gil goi. Homse-hom aa*re ekkan hator aina udar do - iiyan thebilor bash'shur butore taibo.",
+    "reference": "My hair's messed up this morning. At least lend me a hand mirror - it should be shut in the drawer there.",
+    "original": "This morning my hair started to fall out. Please lend me a hand - it will hang in the palm of your hand.",
+    "tuned": "This morning, my hair came up. Give me a piece of water all the time - that's going to be in the table's chest."
+  },
+  {
+    "row": 2073,
+    "source": "Tarar desh aar sanor desh loi sair hazar bosor dure.",
+    "reference": "The average distance between stars within our galaxy is about 4 light years.",
+    "original": "The Tartar and the Sun are separated by a thousand years.",
+    "tuned": "The land and the land have lasted more than a thousand years."
+  },
+  {
+    "row": 2080,
+    "source": "E Dh*or therak gane fo*soish thon mosollar hongkor boi fare.",
+    "reference": "This huge truck can carry twenty five tons of liquid concrete.",
+    "original": "This Dracula has probably got to be on top of everything else.",
+    "tuned": "This hundred hundred hundred hundred hundred hundred hundred hundred hundred hundred hundred hundred hundred hundred hundred."
+  },
+  {
+    "row": 2090,
+    "source": "Fesidhen-e uzir-nazir okkolor ugga guruf gori no'fare.",
+    "reference": "The Prime Minister was unable to form a Cabinet.",
+    "original": "The president couldn't make a group of ministers.",
+    "tuned": "The president couldn't make a scam of a narcissist."
+  },
+  {
+    "row": 2099,
+    "source": "Asha gori e Punch & Judy'r tamoshawa hotom oibar okto oye.",
+    "reference": "Hopefully this Punch & Judy show is nearly over.",
+    "original": "Hopefully this Punch & Judy show is over.",
+    "tuned": "Hopefully this Punch & Judy's relationship is over."
+  },
+  {
+    "row": 2133,
+    "source": "Kui*rgwaye aa*re dekiyore durottu tai gagguail.",
+    "reference": "The dog, seeing me beyond his reach, began barking.",
+    "original": "The dog dragged me from the distance.",
+    "tuned": "The knight found me and threw me on the door."
+  },
+  {
+    "row": 2135,
+    "source": "Ugga kitabe sobut der insaan okkolottu zadur ham gori farede heddur shotti ase.",
+    "reference": "A book is proof that humans are capable of working magic.",
+    "original": "A book proving the worth of mankind has been found to be very useful to mankind.",
+    "tuned": "A person who loves a book has the opportunity to do a crime."
+  },
+  {
+    "row": 2139,
+    "source": "Sirif aa*i manushor dilore mafi faride no, mogor dhebal aro hendhilla jinishe dori taikkede oshanti-o buzi fari.",
+    "reference": "I can feel not only people's souls, but also the faint spirit held by buildings, walls and such.",
+    "original": "It is not only that I can sympathize with the people, but also that the wall is capable of detecting other forms of violence.",
+    "tuned": "Surely I can't understand people's mind, but more kinds of disciples can feel as painful as they are."
+  },
+  {
+    "row": 2155,
+    "source": "Ze*tte ugga manush loi foilar shurur barot dola oiba, kiyal raiba tua*r aar manush hibar maza-mazi dure taibolla forai no'felaiyo.",
+    "reference": "When meeting a person for the first time, be sure to pay attention to the distance placed between yourself and your partner.",
+    "original": "When a man is gathered together for a feast, beware lest you and the people with him be too careful to stay away from him.",
+    "tuned": "When a man is in the first place, don't have to make sure you and a man are in a relationship."
+  },
+  {
+    "row": 2156,
+    "source": "Ais kirim haile aa*ttu hamisha kushi lage.",
+    "reference": "Eating ice cream always puts me in a happy mood.",
+    "original": "Eating ice cream is always a pleasure to me.",
+    "tuned": "I always enjoy eating ice cream."
+  },
+  {
+    "row": 2166,
+    "source": "Kissu dini manush okkole moshkilore Allah'r torfottu ek dhilla mikka entaan boli hoiyore mani lo.",
+    "reference": "Some religious men regard pain as a sort of trial from God.",
+    "original": "Some people assume that the problem is the only way God can solve the problem.",
+    "tuned": "Some religious persons believe the problem is to be a different part of God's mind."
+  },
+  {
+    "row": 2175,
+    "source": "Aa*r hatottu beth minton kelade bethgan ze*tte aa*i sabin maijjilam iiya kuth ghorot ba*i gilgoi.",
+    "reference": "The racket slipped from my hands and broke itself on the court when I made the serve.",
+    "original": "The ball on my right hand took me to the cottage when I signed up for a bet.",
+    "tuned": "The bathroom that was playing the bathroom at my head drove down in the kitchen when I washed the sand."
+  },
+  {
+    "row": 2176,
+    "source": "Aa*i soyi soyi tharide sorotor musomot gasgin goromor musomor dhoilla taza take. Hin endhilla dola aar nizamde hin gum zat aish'shilfan aar shundor khuaf deikkilfan.",
+    "reference": "I really think the woods are just as lovely in winter as in summer. They're so white and still, as if they were asleep and dreaming pretty dreams.",
+    "original": "I honestly think that summer is just as fresh as summer. These things were sort of dark and quiet and they were really pretty and they were really nice.",
+    "tuned": "I honestly think that during the summer, the trees are as cold as during the summer. Those trees were as cold and as cold as well as beautiful."
+  },
+  {
+    "row": 2183,
+    "source": "Dho*r kui*r gwa toratori zaf mariyore hibar biza nakgwa aa*r u*Rot bolazuri bazai diye.",
+    "reference": "The large dog jumped up quickly and forced his wet nose on my lips.",
+    "original": "Her dirty nose burst open at the speed of light into my mouth.",
+    "tuned": "By sending the finger to the back of the dog, her big nose turned my finger into a bullshit."
+  },
+  {
+    "row": 2190,
+    "source": "Kuth-e hitare hara-hara halas no'don sara a*Raro bosor shaza di ziyol maijje.",
+    "reference": "The court sentenced him to 18 years of labor, with no possibility of early release.",
+    "original": "Kut was sentenced to life without bail from the court.",
+    "tuned": "The boyfriend ordered him to give him the gifts of a long time."
+  },
+  {
+    "row": 2194,
+    "source": "Aa*i gura-gara hodi no, mogor desh iyanor raza. Aa*re erido aar mago tu*i ki bokshish so.",
+    "reference": "I am no common prisoner, but the king of this country. Let me go free and ask what you will as your reward.",
+    "original": "I am not a child, but a king of this land. Tell me, please, what shall I do for you?",
+    "tuned": "I'm not a woman, but a king of this country. Give me and see what you're looking for."
+  },
+  {
+    "row": 2202,
+    "source": "\"FiRottun sinar butottun sokot\" - toi tu*i hitarar tor-torika boyan gori fariba, kiyolla-boli-hoile uggwa program lekibolla ekkan moshkil rasta bafonnan mumkin no.",
+    "reference": "\"From the back through the chest in the eye\" - so you can describe their procedure, because it is not possible to imagine a more complicated way to write a program.",
+    "original": "\"There's a hole in the brain\" - so you can explain their process, because there's no hard way to write a program.",
+    "tuned": "\"The fifth is in control of the sights\" - you know you can write their words, because opening a difficult way to read a program isn't important."
+  },
+  {
+    "row": 2218,
+    "source": "Ma fuar dormiyanor kimoti talukatore tu*i hotom gori no'fariba.",
+    "reference": "You can't destroy the precious bond between mother and child.",
+    "original": "You can't limit the size of your mother's penis.",
+    "tuned": "You won't be able to end the relationship with the mother's wife."
+  },
+  {
+    "row": 2224,
+    "source": "Hibaye Kobba-kulasammagattun shunar meRol faiye shantilla ham gorede iiyanolla.",
+    "reference": "She received the United Nations Gold Medal of Peace.",
+    "original": "She received the Golden Rule from the Kabbalah because she worked with the devil.",
+    "tuned": "She received a column medal from the college for the purposes of doing a good job."
+  },
+  {
+    "row": 2227,
+    "source": "Zara ainar ghorot take hitarattun oinna zonor ghorot fattor bilkul no'maronsa.",
+    "reference": "Those who live in houses made of glass mustn't throw stones at the houses of other people.",
+    "original": "Those who live in houses on the street don't like to live in houses built by others.",
+    "tuned": "A woman is in the house of a woman who doesn't want to build a house of another woman."
+  },
+  {
+    "row": 2235,
+    "source": "Charlie-ye Susie-re hite agey ugga ga*t kuijjilde hibat felaiye.",
+    "reference": "Charlie dumped Susie's body into the hole he had dug previously.",
+    "original": "Charlie told Susie that he had seen a hole before.",
+    "tuned": "Charlie killed Susie in a hole he saw yesterday."
+  },
+  {
+    "row": 2240,
+    "source": "Mesal, Faikottun uggwa hefazot gorede mishin ase.",
+    "reference": "Birds, for instance, have a special protective device.",
+    "original": "For example, the child has a safety mechanism.",
+    "tuned": "For example, the ship has a security tool."
+  },
+  {
+    "row": 2247,
+    "source": "Ehon ekkan himmotor entaan isabe, tu*i ey hali kuthar ghor iiyanot no'goliba neki? Zaga iiyan bhut takede zaga hoiyore moshur.",
+    "reference": "Now, as a test of courage, won't you go into that abandoned building over there? It's famous as a place haunted by spirits.",
+    "original": "For now, according to an emotional experiment, you're not going to enter that sanctuary yet? Well, that place is famous for its ghost site.",
+    "tuned": "Now that you're a woman, do you don't have this kind of building? It's hard to say that it's in the house."
+  },
+  {
+    "row": 2263,
+    "source": "Konthrul tawaror dahai diya mozin jeth pelingan zominot laimme.",
+    "reference": "The jet plane landed following the instructions of the control tower.",
+    "original": "The command prompts the pilot to board the jet.",
+    "tuned": "The aircraft launched by the Controversy tournament."
+  },
+  {
+    "row": 2265,
+    "source": "Jasusi fulishe o*lor thip ase ne shek goribolla nishar goloshgware laithor hikka tuli dori raikkil.",
+    "reference": "The detective held the wine glass up to the light checking for fingerprints.",
+    "original": "Jesse was held in a drawer beside the bar to check whether the pin was on the fingernails.",
+    "tuned": "For the check of whether the police had a fingerprint, the lawyer was sent to the lights."
+  },
+  {
+    "row": 2275,
+    "source": "Iiyan aif no'doijjo. Beggunor bade-o ehon foijjonto hite hamisha beshi dam loiyore hono dam sara jinish fati besi beshi laaf faiye. Ehon oite hite hitar bebeshat behetor oibolla kushish gorit fare.",
+    "reference": "Never mind that. After all up till now he's stuffed himself on huge profit selling high brand-name goods of no real worth. From now on he can just try his best at honest trade.",
+    "original": "It's not like it hurts. Everyone except him now has always gotten a lot of money with lots of money and lots of money. Soon he may try to get better at his business.",
+    "tuned": "Don't stop doing that. He has always received a lot of money from all over the time. Now he can try to be better in his life."
+  },
+  {
+    "row": 2276,
+    "source": "Gondha bazi giyoi. Mashtor-e eshkulor fuaindore habosgin hatot loito hoiye.",
+    "reference": "The bell rang. The teacher told the students to hand in the papers.",
+    "original": "The clock ticked. The teacher told the students to take the papers into their hands.",
+    "tuned": "The teacher asked the students to take the newspapers in hand."
+  },
+  {
+    "row": 2279,
+    "source": "Ekthar gwaye faa*s dhoilla gori kahani gori dahaibo ada gonthar butore.",
+    "reference": "The actor will play five characters in less than half an hour.",
+    "original": "The actor will appear five times in a row and will appear five times in a row.",
+    "tuned": "The woman will be able to make the same as the fifth in the shore of the island."
+  },
+  {
+    "row": 2288,
+    "source": "Shut foille shomazor ekzon zimmadar manush no.",
+    "reference": "Wearing a suit doesn't turn you into a mature, responsible member of society.",
+    "original": "Shut up is not a social worker.",
+    "tuned": "The poor society isn't a poor man."
+  },
+  {
+    "row": 2303,
+    "source": "Hite hitar thaim foranor babute fonna forat aar duniyar taazjubi okkolor babute fonna forat felai diye.",
+    "reference": "He spent his time studying the soul and the mysterious relation between the spiritual and the material world.",
+    "original": "He dedicated his time to studying the world and his time to studying the wonders of the world.",
+    "tuned": "He spent his time in learning and learning about the world's peace."
+  },
+  {
+    "row": 2312,
+    "source": "E hefazotor torika gane aa*rare ham goroiya okkolore hoRe za no'za tuwa ba.",
+    "reference": "This security system allows us to trace employees movements anywhere they go.",
+    "original": "This security system does not allow us to identify the workers.",
+    "tuned": "This security policy is looking at us where we can't see the workers."
+  },
+  {
+    "row": 2318,
+    "source": "Shuwor gine makeup goijjil science-or mutaliyar ekkan hissa isabe.",
+    "reference": "The pigs wore makeup as part of a scientific study.",
+    "original": "These makeup brushes are part of the science fiction collection.",
+    "tuned": "The hair made makeup is a part of science."
+  },
+  {
+    "row": 2319,
+    "source": "Mr. Jackson-e iyar butore Tokyottu Los Angelesot lori giyoi.",
+    "reference": "Mr Jackson has recently transferred to Tokyo from Los Angeles.",
+    "original": "Mr Jackson recently moved to Los Angeles in Tokyo.",
+    "tuned": "Mr Jackson recently moved from Tokyo to Los Angeles."
+  },
+  {
+    "row": 2325,
+    "source": "Hitar theknik gan beshi shundor aar taajuippa aish'shil.",
+    "reference": "His technique was unique and absolutely amazing.",
+    "original": "His technique was very clever and amazing.",
+    "tuned": "His technique was very beautiful and exciting."
+  },
+  {
+    "row": 2326,
+    "source": "Catholic Church aar ihudirloi hatilor tuarik hamisha khushi aar aasan no'aish'shil. Hamisha iyan hadar leka aish'shil.",
+    "reference": "The history of the relationship between the Catholic Church and the Jews was not always a happy or an easy one. Too often it was written in tears.",
+    "original": "The history of ties between the Catholic Church and Judaism was not always pleasant and simple. It was always hard to write down.",
+    "tuned": "The tradition of Catholic Church and religion was not always easy or easy. It was always a literature."
+  },
+  {
+    "row": 2334,
+    "source": "Europe'ot kelas shuru ode Septhumbor mashot.",
+    "reference": "In Europe, classes begin in September.",
+    "original": "Classes begin in Europe in September.",
+    "tuned": "Classes begin in Europe in September."
+  },
+  {
+    "row": 2344,
+    "source": "Agottuare duniya beshi jolti bodoli zar goi. Aa*rar agor baf-dada okkole aasan zindegi goijjede iiyanottu aa*ra fotti haftaye haftaye dur oi zair goi.",
+    "reference": "Our world changes as fast as never before. Every week we get further from the plain living of our ancestors.",
+    "original": "The world is changing a lot more than usual. Our ancestors have been making life easier for us every week.",
+    "tuned": "The world has been worsening more than ever before. We've been waiting every week for the best life of our old people."
+  },
+  {
+    "row": 2350,
+    "source": "Muhammador moshora oilde Britain aar European Union duni dhai kushi oibo zodi hitara talak di fela.",
+    "reference": "Muhammad's opinion is that both Britain and the European Union would be happier if they got divorced.",
+    "original": "Muhammad's suggestion was that Britain and the European Union would be happy if they delayed.",
+    "tuned": "Muhammad's problem is that Britain and the European Union will be happy if they fail to agree."
+  },
+  {
+    "row": 2358,
+    "source": "Aa*ttu aa*r ghurare guli mara fojjil kiyolla-boli-hoile iiba beshi hoshthot aish'shil.",
+    "reference": "I had to shoot my horse because he was in a lot of pain.",
+    "original": "I had to shoot my horse because it was in terrible pain.",
+    "tuned": "I was shot in my house because it was very bad."
+  },
+  {
+    "row": 2368,
+    "source": "Bus gan gomgori tiya fojjonto maherbanigori boi tako.",
+    "reference": "Please remain seated until the bus stops completely.",
+    "original": "The bus stops at full stop until after midnight.",
+    "tuned": "The bus stops as quickly as possible."
+  },
+  {
+    "row": 2375,
+    "source": "Hadiyar kaathganot leka asede: \"Aa*r adoijja bowore, biyar mubarokbad zanair! Jack, tua*re ador gori.",
+    "reference": "The gift card read: \"To my darling wife, Happy Anniversary! Love, Jack.\"",
+    "original": "The gift card reads: \"Dear lady, good morning! Jack, you are welcome.",
+    "tuned": "The message contains a letter: \"My friend, you know the truth! Jack, love you."
+  },
+  {
+    "row": 2385,
+    "source": "\"Tu*i soyi hoiyo, tua*re soyi gori saite iiyan aziya goijjo fan no'lager.\" \"Eh! Tu*i hendhilla hota hoi farode?\"",
+    "reference": "\"You're right, certainly you don't seem to have been into it today.\" \"Eh! You can tell that sort of thing?\"",
+    "original": "\"You're right, it doesn't look like you really are.\" \"Hah! Can you speak like that?\"",
+    "tuned": "\"You're sure, you're sure you don't have to think you've done it today.\" \"Ah! Can you tell that?\""
+  },
+  {
+    "row": 2397,
+    "source": "Mum mikka tua*r thengin loi lati maro.",
+    "reference": "Kick with your legs straight to go forward.",
+    "original": "Hit the ball with your feet.",
+    "tuned": "Just let your mom go with your teeth."
+  },
+  {
+    "row": 2431,
+    "source": "For faRibar age milithirigin murar nise laimmil gai.",
+    "reference": "The soldiers got to the foot of the hill before dawn.",
+    "original": "The soldiers landed on the ground floor before landing.",
+    "tuned": "The military drove down the wall before the flood."
+  },
+  {
+    "row": 2447,
+    "source": "Adam ekzon fulishor zimmadar.",
+    "reference": "Adam is a police sergeant.",
+    "original": "Adam is a police officer.",
+    "tuned": "Adam is a police officer."
+  },
+  {
+    "row": 2456,
+    "source": "Dhoraiyede fuar abasgwa dhore hafat aish'shil.",
+    "reference": "The frightened boy's voice was shaking with terror.",
+    "original": "The alarm sounded louder than usual.",
+    "tuned": "The wreck of the wreck was terrified."
+  },
+  {
+    "row": 2461,
+    "source": "Hitare ha*hashani ayede siyara dekiyore, beggune no'ha*shi taki no'fare.",
+    "reference": "Upon seeing how ridiculous he looked, everyone could not help but laughing.",
+    "original": "Seeing him coming safely, no one was able to stop him.",
+    "tuned": "Having seen him as a fool, he couldn't find everyone fool."
+  },
+  {
+    "row": 2491,
+    "source": "Hiba duk fayede iiyanor babute hibar mainshe sinta gori no'fare.",
+    "reference": "Her folks cannot help worrying about her wound.",
+    "original": "Her people couldn't stop thinking about the cause of her suffering.",
+    "tuned": "Her people couldn't understand her death."
+  },
+  {
+    "row": 2508,
+    "source": "Zoruri oile haas thiya* dibolla aa*rtun hono kissu uzan hoibar nai.",
+    "reference": "I have no objection to paying a special fee if it is necessary.",
+    "original": "There's nothing I have to do to make special expenses.",
+    "tuned": "We don't have anything to say if it's necessary."
+  },
+  {
+    "row": 2538,
+    "source": "Hibaye ziyan faiye hiyan oilde hiba kobzit ugga suar haiye.",
+    "reference": "All she received was a slap on the wrist.",
+    "original": "What she received was that she ate a goat cheese.",
+    "tuned": "What she found was that she had a spoon in her house."
+  },
+  {
+    "row": 2542,
+    "source": "Amy-e gelde shonibar din uRanot ham goijjil.",
+    "reference": "Amy worked in the yard last Saturday.",
+    "original": "Amy worked at the gym last Saturday.",
+    "tuned": "Amy worked in the garden last week."
+  },
+  {
+    "row": 2544,
+    "source": "Aa*i aa*r bhaiyor fua*ti hair.",
+    "reference": "I am eating with my bro.",
+    "original": "I'm hanging out with my brother.",
+    "tuned": "I'm with my brother."
+  },
+  {
+    "row": 2558,
+    "source": "E filimgwa oilde ugga gorib maya-fuar babute, ze ekkan rel gari eksidhen oi baade golot gori tuangor mainshor maya-fualla golti oizagoi.",
+    "reference": "This movie is about a poor girl who gets mistaken for the daughter of a rich man in the confusion following a train crash.",
+    "original": "This film is about a poor girl, who was killed by a train accident and was mistaken for a wealthy girl.",
+    "tuned": "This movie is about a girl who is driving a train and then becomes wrong with the girl's girl."
+  },
+  {
+    "row": 2564,
+    "source": "Unit salai baish'shot, ugga gom gori for-ola kamarat salo aar forodattu hefazot takede heddur dure rako.",
+    "reference": "When operating the unit, play in a well-lit room and keep a safe distance from the screen.",
+    "original": "During the retreat, a well-kept sailor must reach the room and keep the ship as far away from safety as possible.",
+    "tuned": "During the installation of the unit, place a well-established room and place it on a safe place."
+  },
+  {
+    "row": 2603,
+    "source": "Aa*r sa*sato bhaiye Allah torfottun dhag faiye baade faduri boni giye goi.",
+    "reference": "My cousin received the call of God and became a priest.",
+    "original": "My uncle was stabbed to death by a bear and was injured in the leg.",
+    "tuned": "My conscience was that God was able to reach the ground and then came to the end of the war."
+  },
+  {
+    "row": 2608,
+    "source": "Sobse beshi moshur shuna tuwa-tui oilde hiba California'r shuna tuwa-tui ziba 1848'ot maze shuru oil.",
+    "reference": "The most famous gold rush was the California Gold Rush that began in 1848.",
+    "original": "The most famous gold coin is the gold coin of California which began in 1848.",
+    "tuned": "The most famous star is the California star, which began in 1848."
+  },
+  {
+    "row": 2615,
+    "source": "Hono mainshottun kamiyab fokkor bonibolla zeddur zehen-hafeza lage heddur no'take.",
+    "reference": "No man has a good enough memory to be a successful liar.",
+    "original": "Some people don't seem to have enough energy to achieve success.",
+    "tuned": "Some people don't have the opportunity to get success."
+  },
+  {
+    "row": 2628,
+    "source": "William'e oin doijjede kuthar ghorot athki giyoide gura-fuain ginore basaibolla hitar takote zeddur fare heddur goijjil.",
+    "reference": "William did everything within his power to save the children that were trapped in the burning building.",
+    "original": "William did everything in his power to rescue the little boys who had gone to the burning cottages.",
+    "tuned": "William tried to meet him as much as he could to remove the children who were waiting in the living house."
+  },
+  {
+    "row": 2631,
+    "source": "Hite sobse beshi besa giyede hendhilla ugga kahanir kitab leki baade hitar baiggo oye.",
+    "reference": "He made a fortune by writing a best selling novel.",
+    "original": "He wrote such a rich and powerful book after his success.",
+    "tuned": "After reading a very interesting book, he's lost."
+  },
+  {
+    "row": 2638,
+    "source": "Patty endhilla baRi ash'shilde hibaye dhe*ilawa lot no'fa.",
+    "reference": "Patty was so short that she couldn't reach the branch.",
+    "original": "Patty was so old that she couldn't fall over the cliff.",
+    "tuned": "Patty wasn't able to wear the glass as she was."
+  },
+  {
+    "row": 2642,
+    "source": "Gendha bage shokol bodolibo, mogor kura hat taibo.",
+    "reference": "The wolf will change shape, but will continue to eat chicken.",
+    "original": "The property will change in size, but the chicken will stay in shape.",
+    "tuned": "The wheat will be hard, but the wheat will be hard."
+  },
+  {
+    "row": 2646,
+    "source": "Navy ofisar okkole dhola haa*s fi*de.",
+    "reference": "Officers of the navy wear white uniforms.",
+    "original": "The officers wore white suits.",
+    "tuned": "The officers of the Navy ran on gold."
+  },
+  {
+    "row": 2715,
+    "source": "Ze*tte ziyan hite boi ainnil, hite hoilde: aa*r baf? Mogor hite juab dilde: Aa*i funir. Tu*i hon, o fut?",
+    "reference": "Which when he had carried in, he said: My father? But he answered: I hear. Who art thou, my son?",
+    "original": "When he was about to leave, he said: My father? But he answered: I hear. Who are you, boy?",
+    "tuned": "When he came to death, he said: \"My father?\" But he answered: \"I hear.\" Who are you, yeah?"
+  },
+  {
+    "row": 2718,
+    "source": "Fred-e Jane'ore foson gore aar hitara ekzone arekzonore saa shuru goijje.",
+    "reference": "Fred took a liking to Jane and they started seeing each other.",
+    "original": "Fred likes Jane and they started looking at each other.",
+    "tuned": "Fred likes Jane and they've started to love each other."
+  },
+  {
+    "row": 2729,
+    "source": "Hom ghum giyede iiyane gana-goiyar hamot hoti goijje.",
+    "reference": "A lack of sleep affected the singer's performance.",
+    "original": "The incident marked a turning point in the singer's performance.",
+    "tuned": "The sleeping woman was told in the hospital."
+  },
+  {
+    "row": 2762,
+    "source": "Torikar babute aro hoborahobor fanshanor faathot ase.",
+    "reference": "More information on the system structure is available in the Features section.",
+    "original": "Further information on the route is available in the form of brochures.",
+    "tuned": "There are more news facilities on the street."
+  },
+  {
+    "row": 2785,
+    "source": "Hono kiyo theng duniyan loi hal hoddur mur iiyan sek no'gore.",
+    "reference": "No one tests the depth of a river with both feet.",
+    "original": "No one has checked the exact size of the planet.",
+    "tuned": "Whoever does not check the wall of the foot with the world."
+  },
+  {
+    "row": 2797,
+    "source": "Gom din.",
+    "reference": "G'day.",
+    "original": "Daylight Savings Time",
+    "tuned": "summer."
+  },
+  {
+    "row": 2801,
+    "source": "Hobori habosor hota mozin, hibaye nizor foran nize diye.",
+    "reference": "According to the newspaper, she committed suicide.",
+    "original": "According to the newspaper, she committed suicide.",
+    "tuned": "As a news release, she asked herself to speak."
+  },
+  {
+    "row": 2807,
+    "source": "Aa*r nozor zettor dho*r aish'shil ehon hettor no'ofan lager.",
+    "reference": "It seems my field of vision is not as wide as it used to be.",
+    "original": "My eyes were heavy, so it doesn't look like it's hot right now.",
+    "tuned": "My supervisor was old, and it seems that he doesn't feel so much now."
+  },
+  {
+    "row": 2809,
+    "source": "Zanwaror saba aar vidhiu sai-sai besha-beshi manush okkole thaim haRail.",
+    "reference": "A huge number of people spend a lot of time enjoying animal photos and videos.",
+    "original": "More and more people were beginning to notice the difference between the image and the video.",
+    "tuned": "A large number of people spent time on the wind and the wind."
+  },
+  {
+    "row": 2815,
+    "source": "Julia-ye hibar zerfuare ugga appa de.",
+    "reference": "Julia gives a kiss to her daughter.",
+    "original": "Julia gave her daughter a kiss.",
+    "tuned": "Julia gives an apple to her daughter."
+  },
+  {
+    "row": 2818,
+    "source": "E manushgwa ugga Fulish ofisar hosuri bon goroyar dhayot, ekzon hosuri-goroyar dhayot no.",
+    "reference": "This man is a police officer in the crime squad, not a criminal.",
+    "original": "This man is a police officer in charge of crime and not a criminal in charge.",
+    "tuned": "This man is a police officer in a criminal service, not a criminal service."
+  },
+  {
+    "row": 2830,
+    "source": "Thibi esthetion ibat aa*r mamu elan-goroiya hisabe ham gore.",
+    "reference": "This is the TV station where my uncle works as an announcer.",
+    "original": "My grandmother works as an advertising agent at this station.",
+    "tuned": "My mother's advertiser is working on this special station."
+  },
+  {
+    "row": 2846,
+    "source": "Hibar maare dhakibash'shot, hibattu atikka kissu monot fojjil.",
+    "reference": "While calling her mother, she suddenly remembered something.",
+    "original": "Upon reaching her mother's house, she suddenly had a memory of something.",
+    "tuned": "When her mother was arrested, she suddenly had some memory."
+  },
+  {
+    "row": 2880,
+    "source": "Aa*rattu fak hom, mogor aa*rattu aijjo beshi shotti ase foribolla.",
+    "reference": "We lack wings, but we still have enough strength to fall.",
+    "original": "We've got to get back to normal, but we still have to wait a little bit longer.",
+    "tuned": "We're hungry, but we still have a lot of trouble."
+  },
+  {
+    "row": 2881,
+    "source": "Hitara cinema hol hibat P raker.",
+    "reference": "They are putting P on at that theater.",
+    "original": "They are acting in the theater as P.",
+    "tuned": "They play P at the cinema."
+  },
+  {
+    "row": 2884,
+    "source": "Hibaye ekkan gulafi rongor duali fi*dito ziyan federa aar monga aish'shil.",
+    "reference": "She wore a pink belt that was as ugly as it was expensive.",
+    "original": "She was a red rose with two golden roses, which were pink and purple.",
+    "tuned": "She'd like to have a beautiful red duel that was famous and famous."
+  },
+  {
+    "row": 2897,
+    "source": "Hitara shomazor hortalot shamil no'ow.",
+    "reference": "They took no part in the social revolution.",
+    "original": "They aren't part of the social network.",
+    "tuned": "They don't participate in the community."
+  },
+  {
+    "row": 2906,
+    "source": "Mummikka 50 (Fonzaish) mail rasta uzu.",
+    "reference": "The road stays straight for the next 50 miles.",
+    "original": "The station is 50 miles north of here.",
+    "tuned": "The road is about 50 miles long."
+  },
+  {
+    "row": 2943,
+    "source": "Italit maze goromor musmot, nowa baze foijjonto andar no.",
+    "reference": "In Italy, during summer, it doesn't get dark until about nine o'clock.",
+    "original": "It's summer in Italy, not late at night.",
+    "tuned": "In Italy, during the winter season, it doesn't fall until nine."
+  },
+  {
+    "row": 2945,
+    "source": "Hite Germonolla ekzon nayok, mogor Americat hono kiyo no'sine.",
+    "reference": "He's a star in Germany, but completely unknown in America.",
+    "original": "He is not a native of Germany, but nobody in the United States knows.",
+    "tuned": "He's the only one in Germany, but no one in the United States."
+  },
+  {
+    "row": 2946,
+    "source": "Ranir tazgwa shunar banaiya.",
+    "reference": "The Queen's crown was made of gold.",
+    "original": "The crown is made of gold.",
+    "tuned": "The railroad is made of mountains."
+  },
+  {
+    "row": 2953,
+    "source": "Guli marede fingwa loi felaiye.",
+    "reference": "The firing pin's been removed.",
+    "original": "The gunman grabbed the pin.",
+    "tuned": "The shooter was killed by a gunshot."
+  },
+  {
+    "row": 2959,
+    "source": "Betty'r abas miRa.",
+    "reference": "Betty has a sweet voice.",
+    "original": "Betty's voice is sweet.",
+    "tuned": "Betty's father's father's father's father's father."
+  },
+  {
+    "row": 2966,
+    "source": "Tu*i ki aa*rare ek segen maf gori fariba ne?",
+    "reference": "Could you excuse us a sec?",
+    "original": "Can you excuse us for a second?",
+    "tuned": "Can you leave us for a second?"
+  },
+  {
+    "row": 2968,
+    "source": "Shiyari bhuth fi*da hoish'sha fuaindor butore beshi fosonor oi gilgoi.",
+    "reference": "It became popular among young people to wear hunting boots.",
+    "original": "The lion's paw became very popular amongst the young.",
+    "tuned": "The shoes were very popular among the young people."
+  },
+  {
+    "row": 2971,
+    "source": "Jordan Shab asimbit toratori gumottu uRi gil goi.",
+    "reference": "Mr Jordan woke up suddenly.",
+    "original": "Mr Jordan rose early in the morning.",
+    "tuned": "Mr Jordan has been killed in a crash at a time."
+  },
+  {
+    "row": 2976,
+    "source": "Hamaka zodi honikka heto shundor oile, tu*i hibar ha*se zattuare fissa firi aiba. \"Thaijjilam tu*i razi oiba.\"",
+    "reference": "\"Certainly if someone is _that_ beautiful you'd draw back from approaching her.\" \"Thought you'd agree.\"",
+    "original": "If someone is truly beautiful, you'll have to turn around and say, \"I thought you'd consent.\"",
+    "tuned": "If someone is beautiful, you'll get more money than she's. \"I thought you'd be happy.\""
+  },
+  {
+    "row": 2977,
+    "source": "Tow, aa*i thari thiya*-fushar lenden salu goribolla endhilla shomazot endhilla bebesha zoruri ase.",
+    "reference": "Nevertheless, I think such a kind of society needs this sort of business to set the economy in motion.",
+    "original": "Wow, I think that this kind of society needs to have some sort of financial system.",
+    "tuned": "This kind of work is needed in such a society, I'm going to prepare for a new state-of-the-art economy."
+  },
+  {
+    "row": 2978,
+    "source": "Muk gan giyarot dibar age demag laigga asene iiyan age hathi gori saiba.",
+    "reference": "Make sure the brain is engaged before putting the mouth in gear.",
+    "original": "Please note that there is a link to the brain prior to giving birth.",
+    "tuned": "It's easy to find out before giving the mouth to the house."
+  },
+  {
+    "row": 2989,
+    "source": "Hey duanot e haftat beRaindor shuth dhiskond di beser.",
+    "reference": "Men's suits are on sale this week at that department store.",
+    "original": "That store is selling men's shoes this week.",
+    "tuned": "This week, the airport has increased the amount of money paid to the airport."
+  },
+  {
+    "row": 3002,
+    "source": "Leka asede hetolla, faik okkole aa*rar hota hoibash'shot aa*rar owre ugga hamala goribolla toiyari lor.",
+    "reference": "As it is written, the birds are preparing to launch an attack on us as we speak!",
+    "original": "Due to the location of the article, viewers are getting ready to attack us while we speak.",
+    "tuned": "For the reason of the existence of the language, the speakers are waiting to make a act above us when we speak."
+  },
+  {
+    "row": 3024,
+    "source": "Aa*r feth ebbe mithingot gu* gu* gora shuru goijjil. Iiyan hoskos mikka aish'shil.",
+    "reference": "My stomach started growling right there in the meeting. It was embarrassing.",
+    "original": "My stomach started to swell at this meeting. It was kind of creepy.",
+    "tuned": "My stomach was just starting to run on the meeting. It was terrible."
+  },
+  {
+    "row": 3026,
+    "source": "Terapy'r zoriya aa*ttu ki hono bish oibone?",
+    "reference": "Will the therapy cause me any pain?",
+    "original": "What poison can I get by therapy?",
+    "tuned": "Will I have any problems with therapy?"
+  },
+  {
+    "row": 3050,
+    "source": "Ekdhilla o*lor thif-ola dui zon manush nai.",
+    "reference": "There are no two people with the same finger prints.",
+    "original": "There aren't two people with identical teeth.",
+    "tuned": "There's no one with two kinds of stars."
+  },
+  {
+    "row": 3056,
+    "source": "Bat hai baade haibolla aiskirim oottun mithair raf diya ken oibo?",
+    "reference": "How about ice cream with chocolate sauce for dessert?",
+    "original": "How long does it take from here to the top of the mountain for dessert?",
+    "tuned": "What's better than ice cream to eat after bathing?"
+  },
+  {
+    "row": 3057,
+    "source": "Gura fuain gine dat dholer fan gorer.",
+    "reference": "The children are pretending to brush their teeth.",
+    "original": "Babies are giving way to tears.",
+    "tuned": "The kids seem to be angry."
+  },
+  {
+    "row": 3063,
+    "source": "Aa*i thari shundor gori kembaz goille mal besa zon sa malor hikka mainshor diyan no'thaniyore.",
+    "reference": "I think that good advertising should sell a product without drawing attention to itself.",
+    "original": "I think that the beauty of camping is that it doesn't belong to any sort of people who sell goods without giving them away.",
+    "tuned": "I think that goods that I bought in a beautiful way are not so good as to give people a lot of goods."
+  },
+  {
+    "row": 3103,
+    "source": "Dhath'thori sainse beshi torki goijje.",
+    "reference": "Medical science has made a dramatic advance.",
+    "original": "The science of the doctor is highly advanced.",
+    "tuned": "The doctor's health has been very worried."
+  },
+  {
+    "row": 3109,
+    "source": "Ekkan deshe zedun habos toyari gore, iiyan he deshor salsolonor tobka loiyore talluk ase.",
+    "reference": "The amount of paper produced by a country is closely related to its cultural standards.",
+    "original": "A country based on documents, it depends on the culture of that country.",
+    "tuned": "A state in which the newspaper is published, has a national status."
+  },
+  {
+    "row": 3135,
+    "source": "Karun borbad nodibolla hite laithgin bon gori diye.",
+    "reference": "He turns off the lights so as not to waste electricity.",
+    "original": "He switched off the lights so that the car wouldn't break.",
+    "tuned": "He turned off the lights to use the car."
+  },
+  {
+    "row": 3137,
+    "source": "Hite sufar kurisittun uRiyore hoiyede, \"Aa*i tua*r thaim borbad no'diyum.\"",
+    "reference": "\"I won't waste your time,\" said he, raising himself upon the sofa.",
+    "original": "He stepped up from the chair and said, \"I won't waste your time.\"",
+    "tuned": "\"He said to the supper, 'I won't waste your time.'\""
+  },
+  {
+    "row": 3161,
+    "source": "Aa*rar bhaiggo horaf de uddo, ekka gori bhaiggo bhala aish'shil: Aa*ra agordin ugga fura din agori ham goijjilam.",
+    "reference": "Despite our bad luck, we had one bit of good luck: we had performed a full backup the day before.",
+    "original": "Our boat was wrecked, and a little boat wrecked: We had a full day's work done before.",
+    "tuned": "Let's say that all of us were evil, but all of us was evil: We had done a whole day before."
+  },
+  {
+    "row": 3179,
+    "source": "President Lincoln'e fa*ssan habos in beggun leikkil.",
+    "reference": "President Lincoln wrote all five of these documents.",
+    "original": "President Lincoln wrote down all five papers.",
+    "tuned": "President Lincoln wrote all these five newspapers."
+  },
+  {
+    "row": 3180,
+    "source": "Hokumote asol dhaiyor hasharbargin hushiyaror sate sail",
+    "reference": "The government watched the activities of radical groups carefully.",
+    "original": "The government looked closely at the real culprits.",
+    "tuned": "The main government's assets were placed on the sidelines of the government."
+  },
+  {
+    "row": 3182,
+    "source": "Hitara duan iiyanot kombuthar okkol bese ebbe odode dame.",
+    "reference": "They sell computers at very reasonable prices at that store.",
+    "original": "They sell computers at that store for the same price as usual.",
+    "tuned": "They're the only woman who can use the computer on the site."
+  },
+  {
+    "row": 3183,
+    "source": "Raitta ugga appa sara aa*i gom khuaf no'dekiyum.",
+    "reference": "Without a goodnight kiss I won't have sweet dreams.",
+    "original": "I can't sleep without a kiss tonight.",
+    "tuned": "I won't give good luck if I've got an apple on the street."
+  },
+  {
+    "row": 3195,
+    "source": "Zodi beggune oinnodhoilla aar haas kissu oibolla khushish gore, shadaran oi taile haas oi za goi.",
+    "reference": "If everyone tries anyway to be different and something special, it becomes something special being normal.",
+    "original": "If everyone wants to be unique and special, then the standard is still special.",
+    "tuned": "If everybody tries to be something of nature and nature, it's clear that there's a difference."
+  },
+  {
+    "row": 3224,
+    "source": "Aa*r dilor halotore miyulat urai diyi.",
+    "reference": "I let my emotions cloud my judgment.",
+    "original": "My feelings are based on my feelings.",
+    "tuned": "My heart was destroyed."
+  },
+  {
+    "row": 3226,
+    "source": "HaRattu low zadde iiyanor babute kissu goro.",
+    "reference": "Do something about the flow of blood from the wound.",
+    "original": "Let's talk about low blood pressure.",
+    "tuned": "Make something about the low cost of the oil."
+  },
+  {
+    "row": 3227,
+    "source": "Gelde haftar English entanot hibar makottuaro aa*r mak horaf aish'shil.",
+    "reference": "On last week's English test, my score was worse than hers.",
+    "original": "My mother was worse off than she was at the English exam last week.",
+    "tuned": "My mother was worse than her in English last week."
+  },
+  {
+    "row": 3230,
+    "source": "Boiyar-e ze*tte aa*rar saal oddok urai loigil goi, aa*ra sinta gora shuru goijjilam.",
+    "reference": "When the wind blew part of our roof off, we started worrying.",
+    "original": "When the wind began blowing against our roof, we began to think about it.",
+    "tuned": "When the boy dropped up our halls, we began to think."
+  },
+  {
+    "row": 3235,
+    "source": "Goribi halotot basibolla sinta goron iiyaan ekkan fow*l beRir khuaf.",
+    "reference": "This fantasy of wanting to live in poverty is a silly woman's dream.",
+    "original": "The thought of staying in a state of emergency is a waste of energy.",
+    "tuned": "Thinking about the situation is a couple of people."
+  },
+  {
+    "row": 3256,
+    "source": "Memandari goroiyaye gorbarla turkir kurawa zogorail.",
+    "reference": "The host cut the turkey for the guests.",
+    "original": "The mayor held a Turkish cow for cattle.",
+    "tuned": "The security officer sent the Turkish police to act."
+  },
+  {
+    "row": 3282,
+    "source": "Hokumote mainshottu asol ghothonagin luai felar.",
+    "reference": "The authorities have been hiding the facts from the public.",
+    "original": "The government takes away the basic human rights.",
+    "tuned": "The government lacks people the real rights."
+  },
+  {
+    "row": 3292,
+    "source": "Duan iiyanot siyar-thebil baade-o bout jinish bese.",
+    "reference": "That store sells many things besides furniture.",
+    "original": "Several items are still sold at that store.",
+    "tuned": "There's a lot of things to buy after a check-up."
+  },
+  {
+    "row": 3300,
+    "source": "Fotti dho*r dho*r duwan okkolot besa bon oi giyoi.",
+    "reference": "Sales have dropped off at every big department store.",
+    "original": "Each store has been closed for sale in its entirety.",
+    "tuned": "There's a huge number of crashes in every big district."
+  },
+  {
+    "row": 3321,
+    "source": "Caroline, aa*ra aziya ratiya fatol dil loyore gum zaiyum!",
+    "reference": "We may sleep tonight with light hearts, Caroline!",
+    "original": "We're going to sleep on the beach tonight, Caroline!",
+    "tuned": "Caroline, we're going to go to the hole tonight!"
+  },
+  {
+    "row": 3328,
+    "source": "Bebosha iiyane beshi mon harer - haasgori gane. Iyan tua*r matat take.",
+    "reference": "That commercial makes a strong impression - especially the music. It stays in your head.",
+    "original": "That business is deeply troubled - especially with music. It's on your head.",
+    "tuned": "It's hard to say that thing - it's hard to say. It's in your mind."
+  },
+  {
+    "row": 3373,
+    "source": "Bisarhare foryadittu fusar loye hite ki hasa hota aar misa hotar maze forok asede jane ne.",
+    "reference": "The judge asked the defendant if he knew the difference between telling the truth and telling a lie.",
+    "original": "The judge asked the judge whether he really understood the difference between a sentence and a lie.",
+    "tuned": "The executive asked whether he was in the middle of truth and truth."
+  },
+  {
+    "row": 3398,
+    "source": "Rong bodolibolla aa*rattu kirisor dar rong laga foribo.",
+    "reference": "We'd have to paint the blade of the sword in order to change the color.",
+    "original": "To change colors, we have to color the color of the wax.",
+    "tuned": "We need to make the rice red in order to get the root."
+  },
+  {
+    "row": 3403,
+    "source": "Jacob-e sef-gular maza gan thoinor hosorar ga*ddat felai diye.",
+    "reference": "Jacob threw the apple core into the garbage can.",
+    "original": "Jacob put the apple juice in the pot and put it in the pot.",
+    "tuned": "Jacob drove the shoulder into the hole of the hour."
+  },
+  {
+    "row": 3428,
+    "source": "Aa*i hamisha bafitam de esthuke oilde ekkan Allah'r diya oshuk ziyane moribar shomoi hoide.",
+    "reference": "I always thought that a stroke was one of nature's ways to tell you that it's time to die.",
+    "original": "I always thought that the stakes were a sign of the existence of God.",
+    "tuned": "I always think that the truth is a God's promise that calls the time of death."
+  },
+  {
+    "row": 3431,
+    "source": "Gaas loiyore toiyar goijja ekkan ghor fattoror toiyari ekkan ghorottuare beshi aasane furi za goi.",
+    "reference": "A house built of wood is more easily burnt than a house of stone.",
+    "original": "The gas was designed to burn a building block with more ease than a building block.",
+    "tuned": "A building that was built by the gas was filled with more facility than a building."
+  },
+  {
+    "row": 3432,
+    "source": "Foilar shurut buth oi baador buthor torikat, beshi buth okkol borbat oi gil goi.",
+    "reference": "In a first-past-the-post voting system, many votes are wasted.",
+    "original": "At the beginning of the year, many boats were wrecked.",
+    "tuned": "In the first cent of the year, when a boat was killed, a lot of boats were destroyed."
+  },
+  {
+    "row": 3443,
+    "source": "Jacob'e filor sairo dhakottu ugga zitar fak dil.",
+    "reference": "Jacob did a victory lap around the field.",
+    "original": "Jacob placed a guitar on the back of the piano.",
+    "tuned": "Jacob bought a piece of water from the screen."
+  },
+  {
+    "row": 3452,
+    "source": "James-e ku*ir aar bilair fothu loiyore hitar fuar ghum zade kamaragan rongail.",
+    "reference": "James painted his son's bedroom with images of dogs and cats.",
+    "original": "James took pictures of the dog and the cat and searched the living room for him.",
+    "tuned": "James took pictures of dogs and bears and went to his bedroom."
+  },
+  {
+    "row": 3462,
+    "source": "Raza John'e hitar bafore ugga bodh'dha zonaza dil.",
+    "reference": "King John gave his father a magnificent funeral.",
+    "original": "King John married a great-grandfather.",
+    "tuned": "Prince John gave his father a big kiss."
+  },
+  {
+    "row": 3497,
+    "source": "Hoish'sha maya-fuawa mouti biaram loi larai goijjil, hibar dil asha loi furaiya.",
+    "reference": "The young woman was fighting the deadly illness, her heart full of hope.",
+    "original": "The young lady fought back against the virus, full of her heart.",
+    "tuned": "The young girl walked with the mouth of the woman, whom she looked asleep."
+  },
+  {
+    "row": 3499,
+    "source": "Zibon oiyede shadaran manushor dilor halotor beshi hora gori howa.",
+    "reference": "Life is just the extreme expression of common chemistry.",
+    "original": "The atmosphere of ordinary people's hearts is deeply troubled.",
+    "tuned": "The situation of the poor living is very serious."
+  },
+  {
+    "row": 3507,
+    "source": "Gura edde bhurar dormiyanot maze zuhazukor homi ase.",
+    "reference": "There is a lack of communication between the young and the old.",
+    "original": "There is an intimate relationship between the child and the child.",
+    "tuned": "There's a peaceful relationship between mountains and bears."
+  },
+  {
+    "row": 3510,
+    "source": "Ze mainshe kemotar azzu gore hitara horaf lidhar bana.",
+    "reference": "People who desire power make bad leaders.",
+    "original": "Those who want power make themselves a bad leader.",
+    "tuned": "Those who use the power are the ones who use horrible relationships."
+  },
+  {
+    "row": 3522,
+    "source": "Ekkan tojurba goro scratch'ottun ekkan desh ken gori banai bo.",
+    "reference": "Perform an experiment in creating a country from scratch.",
+    "original": "A civilization must be built out of scratches.",
+    "tuned": "Make sure that the scratch will create a state."
+  },
+  {
+    "row": 3523,
+    "source": "Aijja fura binna aa*rga aa*i tal iiba gungunaiyi.",
+    "reference": "I've been humming that tune to myself all morning.",
+    "original": "I've had it all together this morning.",
+    "tuned": "I've lost my entire house tonight."
+  },
+  {
+    "row": 3528,
+    "source": "Hokkota zahir oite oite misa hota duniyar oddok folai za goi.",
+    "reference": "A lie can travel halfway around the world while the truth is putting on its shoes.",
+    "original": "Post-truth lies spread all over the world.",
+    "tuned": "The reality is that the world has been destroyed."
+  },
+  {
+    "row": 3542,
+    "source": "Thif horaf hor-duwede mishin ugga aa*i estemal no'goijjum.",
+    "reference": "I wouldn't use a washing machine whose switch isn't completely in order.",
+    "original": "I won't use a push-up machine.",
+    "tuned": "I won't use a hard-wrapped machine."
+  },
+  {
+    "row": 3551,
+    "source": "Shuna oilde bash'sha okkolor bash'sha.",
+    "reference": "Gold is the king of kings.",
+    "original": "Gold is the king's kingdom.",
+    "tuned": "The sun is the base of the bread."
+  },
+  {
+    "row": 3555,
+    "source": "Happwa gari gane kuri thon hongkor tuli fare.",
+    "reference": "The crane can lift twenty tons of concrete.",
+    "original": "Happy cars can pick up thousands of dollars.",
+    "tuned": "A couple of cars can be dirty."
+  },
+  {
+    "row": 3557,
+    "source": "Zodi shingo Januwar okkolor raza odde oile, sil faik okkolor raza.",
+    "reference": "If the lion is the king of beasts, the eagle is the king of birds.",
+    "original": "If the lion is the king of the beasts, the eagle is the king of the fowlers.",
+    "tuned": "If singing is the king of Jan's land, silk is the king of the land."
+  },
+  {
+    "row": 3565,
+    "source": "Obaazi sowa!",
+    "reference": "Lo and behold!",
+    "original": "Consecrate!",
+    "tuned": "Good luck!"
+  },
+  {
+    "row": 3575,
+    "source": "George'e ugga sur gale bashi mata shuru goijjil.",
+    "reference": "George began whistling a tune.",
+    "original": "George began to write a poem.",
+    "tuned": "George began to play the game with a shot."
+  },
+  {
+    "row": 3578,
+    "source": "Allah'r shukuriya, guish'shar baire atikka-utikka himmot aiye.",
+    "reference": "Out of rage, thank God, sometimes comes courage.",
+    "original": "Thank God, the courage sometimes comes out of the ashes.",
+    "tuned": "God's grace, the wreck has always come up."
+  },
+  {
+    "row": 3600,
+    "source": "Aijja binna, aa*i ekkan maas besedde duanot gilam aar urede maasgwa beshi tortoza aar besa aish'shil.",
+    "reference": "This morning, I went to a fish selling counter and the flying fish was very fresh and also on sale.",
+    "original": "Today, I went to the auction shop for a month and the auction was very honest and honest.",
+    "tuned": "Today, I went to a long-term tour, and there was a lot of trouble and a lot of trouble."
+  },
+  {
+    "row": 3608,
+    "source": "Tu*i ugga kitab iibar dhal loiyore hondhilla mafi no'fariba, mogor mainshe fua*jja rakede iiyan loiyore tu*i hitarare mafi fariba.",
+    "reference": "You can't necessarily judge a book by its cover, but you can judge people by the company they keep.",
+    "original": "What a load of crap you can't get with a book on it, but you can give it to a friend on the other hand.",
+    "tuned": "You can't understand how to write a book, but you can't understand how people make it with you."
+  },
+  {
+    "row": 3626,
+    "source": "Japan'or bodh'dha dud Russia'r torzot gura hoi dore.",
+    "reference": "Big breasts in Japan are considered small by Russian standards.",
+    "original": "The capital of Japan is located in the center of Russia.",
+    "tuned": "Japan's largest country is in the middle of Russia."
+  },
+  {
+    "row": 3644,
+    "source": "Gana goyar dhai loi zuk dibolla tua*ttu entan diya foribo.",
+    "reference": "You have to audition to join the choir.",
+    "original": "You need to experiment in order to get a grip on music.",
+    "tuned": "You'll have to give an entrance to identify the animal."
+  },
+  {
+    "row": 3676,
+    "source": "Tu*i ze moshoragan dor iiyan ha*shede hota.",
+    "reference": "What you are suggesting is simply ridiculous.",
+    "original": "It's disgusting what you're suggesting.",
+    "tuned": "You're the one who laughed on the news."
+  },
+  {
+    "row": 3693,
+    "source": "Furan girzagan shoror uttor hissar ikka ase.",
+    "reference": "The old church is located in the northern part of the city.",
+    "original": "The old church is located in the north part of town.",
+    "tuned": "The old garden is located on the bottom of the city."
+  },
+  {
+    "row": 3722,
+    "source": "Biyar kissu minithor age dulattu thengot thanda laigge.",
+    "reference": "The groom was getting cold feet just minutes before the wedding.",
+    "original": "A few minutes ago, the twins lay their eggs in the sand.",
+    "tuned": "The bear fell on the mouth for a few minutes."
+  },
+  {
+    "row": 3728,
+    "source": "Shuk-shanti hode iin sinta-bafana sara ene hono wajaye noo.",
+    "reference": "Happiness is not an ideal of reason but of imagination.",
+    "original": "Happiness is without thought and without reason.",
+    "tuned": "There's no one who understands the reality of sadness."
+  },
+  {
+    "row": 3737,
+    "source": "Faik gine guri-guri fuk-zuk gin hail.",
+    "reference": "The birds ate the bugs taking turns.",
+    "original": "The birds ate up all the food they gathered.",
+    "tuned": "The frogs ate the frog's clothes."
+  },
+  {
+    "row": 3750,
+    "source": "Hite aa*r telegeramor tora-tori zuab diye.",
+    "reference": "He sent an immediate reply to my telegram.",
+    "original": "He answered my telegram right away.",
+    "tuned": "He answered my telephone in advance."
+  },
+  {
+    "row": 3752,
+    "source": "Jack-e nogod thiya*r hatattu sur no'gore. Hite nogod thiya*r hatawa gu*Ra sur gori felaiye.",
+    "reference": "Jack didn't steal from the cash register. He stole the whole cash register.",
+    "original": "Jack didn't steal the stolen money from the bank. He stole all the stolen money from the bank.",
+    "tuned": "Jack didn't turn out any mistakes. He put out the mistakes of any mistakes."
+  },
+  {
+    "row": 3800,
+    "source": "Filimgwa ekdhilla namor ugga baith'tha kissar kitab loi milai banaiye.",
+    "reference": "The film was inspired by the novel of the same title.",
+    "original": "The film was based on a novel of the same name.",
+    "tuned": "The film was composed of some of the same-name books."
+  },
+  {
+    "row": 3805,
+    "source": "Ze*tte ekzon dhath'thahanar dhath'thore ugga biaraimmar bakshur fise fise za, asolot atikka-utikka iiyan notizar fise fise zaade hetolla.",
+    "reference": "When a medical doctor follows the coffin of a patient, it is in fact sometimes the cause that follows the effect.",
+    "original": "When a doctor visits a patient's box, it is usually because the notice is on the back of the box.",
+    "tuned": "When a physician receives a medical clinic, it's usually due to the fact that it's noted."
+  },
+  {
+    "row": 3806,
+    "source": "Hitara ai*shtho dinot maze Vietnam'or lamba zeddur ase heddur beraibolla ereda gojjil.",
+    "reference": "They were determined to travel the length of Vietnam in just eight days.",
+    "original": "They decided to spend the longest time in Vietnam on eight days.",
+    "tuned": "They stopped building Vietnam's beautiful landscape on Monday."
+  },
+  {
+    "row": 3816,
+    "source": "Harry-e hitar high eshkulor ugga maya-fuare bekub banaiye aar hibattu hamil oil.",
+    "reference": "Harry fooled around with one of his high school students and got her pregnant.",
+    "original": "Harry kissed his high school sweetheart and got pregnant.",
+    "tuned": "Harry captured a student from his high school and took care of him."
+  },
+  {
+    "row": 3817,
+    "source": "Lucy-e tharer kerathi kela oilde behar ham.",
+    "reference": "Lucy thinks martial arts are silly.",
+    "original": "Lucy thinks that sports are important.",
+    "tuned": "Lucy thinks that poker is the main job."
+  },
+  {
+    "row": 3831,
+    "source": "Jack, Jill aar Alice murat uith'thil.",
+    "reference": "Jack, Jill and Alice went up the hill.",
+    "original": "Jack, Jill, and Alice got up on the mountain.",
+    "tuned": "Jack, Jill and Alice were standing on the wall."
+  },
+  {
+    "row": 3837,
+    "source": "Iyan ekkan dho*r wada.",
+    "reference": "It's a huge commitment.",
+    "original": "It's a big promise.",
+    "tuned": "It's a big wave."
+  },
+  {
+    "row": 3846,
+    "source": "Nobboi farsen kushi asar-bebar aar zindegi so*la aar talukator jinishottu aye.",
+    "reference": "As much as 90 percent of happiness comes from elements such as attitude, life control and relationships.",
+    "original": "Nothing gives rise to happiness in itself, but to life in itself and beyond.",
+    "tuned": "Noble farce belongs to happiness and happiness, and life, and relationships."
+  },
+  {
+    "row": 3849,
+    "source": "Aa*i ekzon kudurotir jinishor futhu tuloiya oito sai.",
+    "reference": "I want to be a nature photographer.",
+    "original": "I'd like to be a photographer.",
+    "tuned": "I want to be the leader of a good thing."
+  },
+  {
+    "row": 3850,
+    "source": "Aar hitara duniyare hafaibo elom, filim aar ganar shotti loi.",
+    "reference": "And they will continue to influence the world through the excitement of their literature, movies and music.",
+    "original": "And they will have access to the world by science, film and song.",
+    "tuned": "And they're going to learn the world by learning, filming and playing."
+  },
+  {
+    "row": 3851,
+    "source": "Charlie elakar ebbere zanuwar falede farongor ekzon malik.",
+    "reference": "Charlie is the owner of the largest ranch in the area.",
+    "original": "Charlie is the owner of every animal that belongs to the family.",
+    "tuned": "Charlie is the owner of a living facility."
+  },
+  {
+    "row": 3852,
+    "source": "E atiyargwa bilkul estemal gora no'zaibo.",
+    "reference": "This tool is completely useless.",
+    "original": "This item will not be used in any case.",
+    "tuned": "This latter won't want to use the software."
+  },
+  {
+    "row": 3862,
+    "source": "Tu*i Jimsor hotar owre tuakkol gori no'fariba hite beggunore kushi goribolla kushish gorede hetolla.",
+    "reference": "You cannot rely upon Jim's words since he tries to please everybody.",
+    "original": "You can't depend on James for an interview because he's trying to impress everybody.",
+    "tuned": "You won't be able to stop Jims' minds because he's trying to make everyone happy."
+  },
+  {
+    "row": 3869,
+    "source": "Aa*i no'zani hon horgwa basi loiyum; lalgwa naki ailgwa loiyum buzi no'farir.",
+    "reference": "I don't know which dress to choose; it's a toss up between the red one and the green one.",
+    "original": "I don't know what to wear; I can't figure out which one to wear.",
+    "tuned": "I don't know who's going to pick up; it's not possible to pick up either the right or the wrong."
+  },
+  {
+    "row": 3873,
+    "source": "Tu*i zodi biasana gorat maze endhilla gom no'oita, toile aa*i mata-bula gorar e niyomor babute no'fuintam.",
+    "reference": "If you were not so good in counsel, I should not have heard these rules for my conduct.",
+    "original": "If you weren't as good at making a habit, then I wouldn't have heard about making a habit of doing that this sort of thing.",
+    "tuned": "If you't have been so good in business, then I't have learned about this kind of business."
+  },
+  {
+    "row": 3897,
+    "source": "E esidh iin harhanalla edde Laboratory'lla beshi zoruri.",
+    "reference": "This acid is extremely important in the industry and the laboratory.",
+    "original": "This is very important for both industry and laboratory.",
+    "tuned": "These methods are very important for the maintenance and laboratory."
+  },
+  {
+    "row": 3898,
+    "source": "Andrea ghorottun zar goide aa*i deikki.",
+    "reference": "I saw Andrea leaving home.",
+    "original": "I saw Andrea go home.",
+    "tuned": "I saw Andrea staying out of the house."
+  },
+  {
+    "row": 3908,
+    "source": "Rosa'ye ek goloish nisha haiyede iiyan hokkota.",
+    "reference": "It is true that Rosa had a glass of wine.",
+    "original": "It is true that Rosa ate a raw beverage.",
+    "tuned": "It's true that Rosa saw a drop of water."
+  },
+  {
+    "row": 3909,
+    "source": "Sorot maze goir marat ash'shil, iin saite shundor laiggil.",
+    "reference": "The waves were crashing on the shore; it was a lovely sight.",
+    "original": "The door was locked, and they looked pretty pretty.",
+    "tuned": "In the middle of the street, it looked beautiful."
+  },
+  {
+    "row": 3911,
+    "source": "Clara're iyan saf gori elan gori do.",
+    "reference": "Declare it clearly to Clara.",
+    "original": "Clara is being cleared of this.",
+    "tuned": "Let Clara clearly declare that."
+  },
+  {
+    "row": 3926,
+    "source": "Sainbuthot maze ghondhaye 55 (fonzaish-faa*s) mail solai faribo hoi leki dileyo, Jack'e aro beshi rahai solat ash'shil.",
+    "reference": "Even though the posted speed limit was 55 miles per hour, Jack was driving much faster.",
+    "original": "Writing in science fiction can take an average of 55 emails, Jack was more likely to sleep than he was to.",
+    "tuned": "With the text that the sun could be able to reach the saint at 55 miles, Jack was more comfortable."
+  },
+  {
+    "row": 3946,
+    "source": "Laanot!",
+    "reference": "Darn!",
+    "original": "Lana!",
+    "tuned": "on the ground!"
+  },
+  {
+    "row": 3962,
+    "source": "Peling geithot fo*se fan merbani gori sithot boi taikko.",
+    "reference": "Please remain seated until the aircraft arrives at the gate.",
+    "original": "The pilot's arrival at the gate was delayed.",
+    "tuned": "Please stay at the airport with the aircraft reaching the airport."
+  },
+  {
+    "row": 3995,
+    "source": "No, merbanigori agey no (9) sibo.",
+    "reference": "No, please dial nine first.",
+    "original": "No, please move forward rather than nine.",
+    "tuned": "No, please, it's not nine."
+  },
+  {
+    "row": 3998,
+    "source": "Iba Miss Curtis.",
+    "reference": "This is Miss Curtis.",
+    "original": "This is Miss Curtis.",
+    "tuned": "She's Miss Curtis."
+  },
+  {
+    "row": 4009,
+    "source": "Tu*i rufa edde thoinor dormiyanot maze besh-kom ki zano ne?",
+    "reference": "Do you know the difference between silver and tin?",
+    "original": "Do you know the difference between silver and gold?",
+    "tuned": "Do you know the most about the relationship between the bread and the bread?"
+  },
+  {
+    "row": 4017,
+    "source": "Atikka heRe guli mara mari oiye.",
+    "reference": "Suddenly, there were gunshots.",
+    "original": "Suddenly there was a gunshot wound.",
+    "tuned": "Suddenly they were shot dead."
+  },
+  {
+    "row": 4025,
+    "source": "Kumfanir maze tua*r kamiyabi tua*r kushishor owre darmadar gore.",
+    "reference": "Your success in the enterprise depends on your effort.",
+    "original": "Your success at this company depends on your passion.",
+    "tuned": "Your success in the company depends on your efforts."
+  },
+  {
+    "row": 4029,
+    "source": "Nasoiya ginore dhola fushakot saite komzuroddhoil lage, mogor hitara ghurad dhoil doro.",
+    "reference": "The dancers look delicate in their white dresses, but they are really as strong as horses.",
+    "original": "The dancers look like they're drunk, but they're loud enough.",
+    "tuned": "People who are in the state of foreign affairs are not allowed to enter the state of foreign affairs, but they are in the state of foreign affairs."
+  },
+  {
+    "row": 4035,
+    "source": "Tua*ttun buth di faribar agey eRiyar bashinda bona foribo.",
+    "reference": "You'll have to establish residence here before you can vote.",
+    "original": "You'll have to make the rules here before you can cast a vote.",
+    "tuned": "You'll have to take the next session before you can get a boat."
+  },
+  {
+    "row": 4039,
+    "source": "Hitara beraito zaibolla diyan moshur zagar nam hoiye ze diniyanot aa*ra aijjo beraito no'zai.",
+    "reference": "They mentioned two famous tourist spots neither of which we have visited as yet.",
+    "original": "They named the famous place that we haven't visited in a long time.",
+    "tuned": "They named the popular place to visit which we haven't seen in the religion yet."
+  },
+  {
+    "row": 4048,
+    "source": "Sandra'ye binnar nastat ek fiyala kofi loi ek handha ruthi loi haiye.",
+    "reference": "For breakfast, Sandra had a slice of bread and a cup of coffee.",
+    "original": "Sandra took a cup of coffee with a fork in her hand.",
+    "tuned": "Sandra bought a cup of coffee on the bowl."
+  },
+  {
+    "row": 4049,
+    "source": "Hiba halot okkolore so*libar layek.",
+    "reference": "She is capable of handling the circumstances.",
+    "original": "She wants to handle the situation.",
+    "tuned": "She is responsible for the situation."
+  },
+  {
+    "row": 4057,
+    "source": "Gurufot maze 30 (tirish) zon manush ase.",
+    "reference": "The association counts thirty members.",
+    "original": "The group has a population of 30 people.",
+    "tuned": "There are 30 people in the group."
+  },
+  {
+    "row": 4060,
+    "source": "Pedro'ttun ekkan mothosairkol ase aar hite iiyan sola beshi foson gore.",
+    "reference": "Pedro has a motorcycle and loves to ride it.",
+    "original": "Pedro has a hobby and he really likes it very much.",
+    "tuned": "Pedro has a motorcycle and he likes it very much."
+  },
+  {
+    "row": 4071,
+    "source": "Eshkuilla-fuainde maishthore gorom bazu uldha findede deikke bar muk gali ha*ish'she.",
+    "reference": "The students laughed under their breath when they saw that the teacher had put on his sweater backwards.",
+    "original": "The students turned to look at the tables and turned off the heat.",
+    "tuned": "The schoolchildren wore the master's head to a hot beard."
+  },
+  {
+    "row": 4083,
+    "source": "Baganor ghor gan doijjar sorottu a*Ri gile bana fa*s milithor fo*t.",
+    "reference": "The villa is only a five minutes walk from the beach.",
+    "original": "The whole family lived on the shores of the lake for five soldiers.",
+    "tuned": "The building has been destroyed by a firearm and has reached five miles."
+  },
+  {
+    "row": 4084,
+    "source": "Catherine-e ekdine tirish minith shomoi hibar mukot mekaf gorat aar sul thik gorat felai de.",
+    "reference": "Catherine spends about thirty minutes a day putting on makeup and fixing her hair.",
+    "original": "Catherine put on makeup and brushing her hair for thirty minutes.",
+    "tuned": "Catherine spent three minutes working and hardening her mouth."
+  },
+  {
+    "row": 4089,
+    "source": "Aa*r zidegit beRaindor homir zoriya, aa*i hizara oizaibolla sinta gorir.",
+    "reference": "With the lack of men in my life, I'm considering turning lesbian.",
+    "original": "With my wife's help in life, I plan to leave her.",
+    "tuned": "As long as I have been in the middle of the earth, I think to be separated."
+  },
+  {
+    "row": 4091,
+    "source": "Bana guronnan beraibar ekkan gom torika oit fare.",
+    "reference": "Just wandering around can be a good way to travel.",
+    "original": "Simply putting it together can be a good idea.",
+    "tuned": "It may be a good way to build a new building."
+  },
+  {
+    "row": 4098,
+    "source": "Hono kumfanir rosom ki iiyan aro gomgori buzito saile tua*ttu nisor jinishgin sinta goron aar kumfaniye hin kengori estemal gore sonnan zoruri.",
+    "reference": "To better understand what a company’s culture is you should consider the following points and see how the company deals with them.",
+    "original": "If you really want to understand the essence of a company, you need to think about the following and figure out how to apply it to a company.",
+    "tuned": "If a company wants to make it better, it is important that you understand the real things and know how the company uses them."
+  },
+  {
+    "row": 4099,
+    "source": "\"Iin ki hono dhoilla uniforom ne?\" \"Aish'sha thik ase, aa*i filot hockey kelaide hetolla.\"",
+    "reference": "\"Is that some sort of uniform?\" \"Oh right, it's because I play field hockey.\"",
+    "original": "\"It's uniform in any way?\" \"It's just that I'm playing hockey in the fleet.\"",
+    "tuned": "\"Is this any sort of uniform?\" \"It's hard, because I'm playing hockey in the movie.\""
+  },
+  {
+    "row": 4113,
+    "source": "Vaiggo bhala, a*da okkolorla lekar haas torika ase.",
+    "reference": "Fortunately, there's a special writing system for the blind.",
+    "original": "Fortunately, I have special methods of writing for the sake of writing.",
+    "tuned": "Look, there's a lookout for the breasts."
+  },
+  {
+    "row": 4127,
+    "source": "Aa*i ugga fu*tar mishin kengori sola no'zani!",
+    "reference": "I don't know how to operate a spinning wheel.",
+    "original": "I'm not the only one who knows how to operate a machine!",
+    "tuned": "I don't know how to use a foot machine!"
+  },
+  {
+    "row": 4132,
+    "source": "Shiyar sara shiyaijja tai no'fare.",
+    "reference": "The hunter can not exist without the prey.",
+    "original": "She couldn't sleep without a shower.",
+    "tuned": "The wreck can't come out."
+  },
+  {
+    "row": 4137,
+    "source": "Boxing kela hamisha ugga horaf kela no.",
+    "reference": "Boxing is not always a rough sport.",
+    "original": "Boxing isn't always a bad thing.",
+    "tuned": "Boxing isn't always a bad game."
+  },
+  {
+    "row": 4145,
+    "source": "So ghondha uRi baade, aa*ra akherittu faaror owre uRi fo*si faijjilam.",
+    "reference": "After six hours' climbing, we finally succeeded in reaching the top of the mountain.",
+    "original": "After six hours, we finally got to the top of the mountain.",
+    "tuned": "After six hours of climbing, we finally got to reach the mountain."
+  },
+  {
+    "row": 4152,
+    "source": "Hendhilla gori Atarafor Uziri-hanaye aro zoruri ham goribo.",
+    "reference": "The Ministry of Environment would play a more important role that way.",
+    "original": "That's how the environment will react quickly.",
+    "tuned": "Thus, our neighbor will do the most important work."
+  },
+  {
+    "row": 4165,
+    "source": "Bulter-e Smith aar Smithor bour babute elan goijje.",
+    "reference": "The butler announced Mr. and Mrs. Smith.",
+    "original": "Bulter announced the marriage of Smith and Smith.",
+    "tuned": "Butter announced the relationship between Smith and Smith."
+  },
+  {
+    "row": 4166,
+    "source": "Aa*ttu hana basa asede udda, aa*i ek thukra udda mithai kek hai no'fari.",
+    "reference": "In spite of my diet, I couldn't help taking a slice of chocolate cake.",
+    "original": "Even though I'm hungry, I can't even have a chocolate chip cookie.",
+    "tuned": "If I have a food bread, I can't eat a little bit of cake."
+  },
+  {
+    "row": 4175,
+    "source": "Alex-e hitar akheri ratiyar hanat mozar-mozar hota hoye aar hitar kissu fua*jja okkolottu gom no'lage.",
+    "reference": "Alex told a number of off-colour jokes at his farewell dinner, and some of his colleagues were offended.",
+    "original": "Alex spoke funny at his final supper and some of his friends weren't happy.",
+    "tuned": "Alex spoke fun in his final session and didn't like some of his friends."
+  },
+  {
+    "row": 4182,
+    "source": "Ekzon zaa*s soloiya hitar zaa*s aar mainshore so*le.",
+    "reference": "A captain controls his ship and its crew.",
+    "original": "A sailor is responsible for his ship and its crew.",
+    "tuned": "A shipwreck follows his ship and his people."
+  },
+  {
+    "row": 4185,
+    "source": "Tu*i zodi nosiyotgin monot rako tu*i endhilla moshkilottu basi fariba.",
+    "reference": "You can avoid this kind of problem if you bear these tips in mind.",
+    "original": "If you remember the instructions, you'd be able to solve those kinds of problems.",
+    "tuned": "If you keep the information in mind, you'll be able to find such a problem."
+  },
+  {
+    "row": 4196,
+    "source": "Aa*i tua*re Londonor badshar larair furan zinish zoma rakede heRe beraibolla moshora dir.",
+    "reference": "I recommend you visit the Imperial War Museum in London.",
+    "original": "I suggest you head over to the old London office building.",
+    "tuned": "I encourage you to stay in London's most famous landscape."
+  },
+  {
+    "row": 4217,
+    "source": "Aa*rar kulehale hozzo oilde dosh hazar dollar.",
+    "reference": "Our total debts amount to ten thousand dollars.",
+    "original": "Our collective income is ten thousand dollars.",
+    "tuned": "Our club costs tens of thousands of dollars."
+  },
+  {
+    "row": 4221,
+    "source": "Gaar fekthis goronor zoriya gusso bare.",
+    "reference": "Physical exercise trains the muscles.",
+    "original": "The exercise results in muscle wasting.",
+    "tuned": "The food is destroyed by the use of vegetables."
+  },
+  {
+    "row": 4226,
+    "source": "Allah tua*re beshi kushi rakok.",
+    "reference": "May Almighty God make you very happy.",
+    "original": "God bless you very much.",
+    "tuned": "God gives you great pleasure."
+  },
+  {
+    "row": 4236,
+    "source": "Goribi halot hode iiyan hoshtho, mogor beizzoti no.",
+    "reference": "Poverty is a pain, but no disgrace.",
+    "original": "The situation in Libya is terrible, but not insulting.",
+    "tuned": "It's horrible to be done, but it's not alone."
+  },
+  {
+    "row": 4239,
+    "source": "Iyan ekkan diyan jinishore oulfol gorar mesal ziyanot ekkan jinish loi ekdhilla owaja ase ziyane arekdhilla gore.",
+    "reference": "This is an example of confusing two things that have a common cause with one thing that causes another.",
+    "original": "It is an example of two kinds of waves in which there is a similar object to one which does the same thing.",
+    "tuned": "It's a given thing that makes it different to the same thing that has the same character in the subject."
+  },
+  {
+    "row": 4241,
+    "source": "Hans Punchor dhoil kushi oil.",
+    "reference": "Hans was as pleased as Punch.",
+    "original": "Hans was pleased with the score.",
+    "tuned": "Hans was happy with Punch."
+  },
+  {
+    "row": 4259,
+    "source": "Aa*i elakar ailla okkolor bazarot bazar gorite foson gori.",
+    "reference": "I like shopping at the local farmers' market.",
+    "original": "I like shopping on the local markets.",
+    "tuned": "I like to market in a retail market."
+  },
+  {
+    "row": 4260,
+    "source": "Aa*i hitare fesidhenor fua*ti hitar intharbiyu asede iyad gorai diyi.",
+    "reference": "I reminded him of his interview with the president.",
+    "original": "I briefed him on his interview with the President.",
+    "tuned": "I gave him the opportunity to stay with the president."
+  },
+  {
+    "row": 4288,
+    "source": "Tel foriyore hoddur luksan oye?",
+    "reference": "How much damage has the oil spill done?",
+    "original": "How much is the difference between a wire and a wire?",
+    "tuned": "How long has the telescope been destroyed?"
+  },
+  {
+    "row": 4317,
+    "source": "E duan iyanot fundoro dinot sual-zuab sara ferot dibar shuzuk diye.",
+    "reference": "This store offers a 15-day, no-questions-asked return policy.",
+    "original": "This store has been offering questions and answers for several days.",
+    "tuned": "This court gave the opportunity to submit questions on Friday."
+  },
+  {
+    "row": 4322,
+    "source": "Feransor ze hono gan gaile aa*ttu gaa ke*sa ow.",
+    "reference": "Any song sung in French puts me in a sexy mood.",
+    "original": "Anyone who wins the French crown will receive the crown.",
+    "tuned": "Whoever goes to France, I have a little tear."
+  },
+  {
+    "row": 4329,
+    "source": "Tua*r mubail estemal gori relor rastat a*Ronann oilde hotora.",
+    "reference": "Walking on a train platform while using your cellphone is very dangerous.",
+    "original": "The use of your mobile phone makes it dangerous to cross the rails.",
+    "tuned": "Riding your mobile phone on the railroad is dangerous."
+  },
+  {
+    "row": 4335,
+    "source": "Joe'ye october mash loti ekzon dilor dhath'thor dahar.",
+    "reference": "Joe has been seeing a psychiatrist since October.",
+    "original": "Joe has been a psychiatrist since October.",
+    "tuned": "Joe served as a medical doctor since October."
+  },
+  {
+    "row": 4341,
+    "source": "Furugeram iba tua*r boshor dhaiyorla borabor no.",
+    "reference": "This programme is not suitable for your age group.",
+    "original": "This fountain is unlike yours forever.",
+    "tuned": "This product isn't the only thing you're looking for for."
+  },
+  {
+    "row": 4350,
+    "source": "Hitara ek dhilla shorotor owre sutti goribolla sail .",
+    "reference": "They wanted to negotiate the contract on equal terms.",
+    "original": "They wanted to sneak onto the beach as well.",
+    "tuned": "They wanted to walk around a small town."
+  },
+  {
+    "row": 4356,
+    "source": "HeRe ekzon udda basi aish'shede manush no'aish'shil.",
+    "reference": "There wasn't a single survivor.",
+    "original": "There wasn't a single survivor there.",
+    "tuned": "There wasn't a man who was staying there."
+  },
+  {
+    "row": 4359,
+    "source": "Tu*i zano eshkor fani asolot maze beshi tita zettot tu*i iinor babute bafo. Iiyan foson gorede manush iinollayo hodbondi gori dibo.",
+    "reference": "You know sperm's actually pretty bitter when you think about it. Even the people who like it are going to have limits.",
+    "original": "You know that there's really a lot of tits in the water when you think about them. It's just that fans appreciate it.",
+    "tuned": "You know that the past life is really so bad when you're talking about it. It's always going to be done to those who love it."
+  },
+  {
+    "row": 4370,
+    "source": "Soviet'or fouz Afghanistan'ottun neli aai gil goi.",
+    "reference": "The Soviet troops started to withdraw from Afghanistan.",
+    "original": "The Soviet Union withdrew from Afghanistan.",
+    "tuned": "The Soviet Union has left Afghanistan."
+  },
+  {
+    "row": 4381,
+    "source": "Bolgwa dheilor ekultu okule gorgorai giye goi.",
+    "reference": "The ball rolled across the lawn.",
+    "original": "The ball went to the high schools.",
+    "tuned": "The bullet was broken out of the eyelids."
+  },
+  {
+    "row": 4390,
+    "source": "Harry'ye Alice'ore ekkan miyaiya-zuai*ya ishara der.",
+    "reference": "Harry was sending Alice mixed signals.",
+    "original": "Harry is giving Alice a clue.",
+    "tuned": "Harry gives Alice a perfect sign."
+  },
+  {
+    "row": 4392,
+    "source": "Lalsi-ola manushgwa bosh'shish loiyore bilkul kushi no'aish'shil.",
+    "reference": "The greedy man was by no means satisfied with the reward.",
+    "original": "The tall man was not very happy with the sitting.",
+    "tuned": "The wicked man didn't have the pleasure of having fun."
+  },
+  {
+    "row": 4399,
+    "source": "Lasottun hitara dini fathi ekkan razinama loi ettefak oiye.",
+    "reference": "The two sides finally agreed on a compromise.",
+    "original": "In the past, they've had a relationship between the two parties.",
+    "tuned": "They learned the religion of the latter by a science."
+  },
+  {
+    "row": 4409,
+    "source": "Oscar'e dori taikkilde botol iibat ekkan bayonirongor tazzik ash'shil.",
+    "reference": "The bottle Oscar was holding had a purple label.",
+    "original": "Oscar held a note on the bottle.",
+    "tuned": "Oscar believed that the bottle had a bottle of wine."
+  },
+  {
+    "row": 4417,
+    "source": "Caleb'e iin beggun tuwai faiye.",
+    "reference": "Caleb has it all figured out.",
+    "original": "Caleb found all these.",
+    "tuned": "Caleb found everything."
+  },
+  {
+    "row": 4423,
+    "source": "Aa*i aa*r siyolgin ek dhikka raki.",
+    "reference": "I cast aside my chains.",
+    "original": "I keep a close watch on my nails.",
+    "tuned": "I put my silk on a hole."
+  },
+  {
+    "row": 4432,
+    "source": "Ham iyanot maze aa*rattun beshi demaki zur diya fore.",
+    "reference": "This job makes tremendous claims on our emotional strength.",
+    "original": "We need to put a lot of pressure on this job.",
+    "tuned": "We have a lot of confidence in this work."
+  },
+  {
+    "row": 4433,
+    "source": "Rastawa President Madison'or name raka giye.",
+    "reference": "The street is named for President Madison.",
+    "original": "The route was named after President Madison.",
+    "tuned": "The road was named President Madison."
+  },
+  {
+    "row": 4452,
+    "source": "Shingore thenning don beshi hotora.",
+    "reference": "The training of lions is very dangerous.",
+    "original": "Training a lion is dangerous.",
+    "tuned": "It's very dangerous to check the shing."
+  },
+  {
+    "row": 4454,
+    "source": "Tu*i ugga dokor mela-fua.",
+    "reference": "You're a funny gal.",
+    "original": "You're just a girl.",
+    "tuned": "You're a cowboy."
+  },
+  {
+    "row": 4487,
+    "source": "Hitar fith'than ugga shiyai rongor at haRa bazu loiyore zafaiya ash'shil.",
+    "reference": "His back was covered by a blue cape.",
+    "original": "His robe was dyed with a purple cloth on his chest.",
+    "tuned": "His body was filled with a sand of red cloth."
+  },
+  {
+    "row": 4496,
+    "source": "Shingoye guzore.",
+    "reference": "The lion roars.",
+    "original": "The noise is loud.",
+    "tuned": "The singer's noise."
+  },
+  {
+    "row": 4500,
+    "source": "Esthamgan shurut leikkode iiyanoll tua*re shukuriya.",
+    "reference": "Thank you for the draft of the Agreement.",
+    "original": "Thank you for setting the stage.",
+    "tuned": "Thank you for the start of the session."
+  },
+  {
+    "row": 4508,
+    "source": "9'ttun 3 haRi zailegoi aar hodun taibo?",
+    "reference": "How many is nine minus six?",
+    "original": "What happens if the clock strikes three and stays how long?",
+    "tuned": "Who's going to go three to nine and what's going to happen?"
+  },
+  {
+    "row": 4510,
+    "source": "Oliver meesor owre asmalit uggwa Bowling kaaf ash'shil.",
+    "reference": "There was a bowling trophy on the shelf above Oliver's desk.",
+    "original": "Oliver used to have a bowling alley in the sky.",
+    "tuned": "Oliver was a Bowling captain at the headquarters."
+  },
+  {
+    "row": 4515,
+    "source": "Hitara beggune Mr James'ore ugga tojurba-ola shodor hoiyore gone.",
+    "reference": "They all account Mr James an able businessman.",
+    "original": "They all invited Mr James for a conference.",
+    "tuned": "They all went to Mr James with a bold prayer."
+  },
+  {
+    "row": 4523,
+    "source": "Hitara pesidhenore hosuri diye aam mainshore no'so*le hoiyore.",
+    "reference": "They accused the president of not caring about the common man.",
+    "original": "They accused the president of lying to the poor.",
+    "tuned": "They accused the president of blaming the previous people."
+  },
+  {
+    "row": 4527,
+    "source": "Tua*re gu*Ra din onlainot no'dekile aa*ttun dhor lage.",
+    "reference": "It scares me not to see you online the entire day.",
+    "original": "I'm afraid that you haven't been seen all day.",
+    "tuned": "I'm afraid not to see you on the Internet for a long time."
+  },
+  {
+    "row": 4542,
+    "source": "BeRiyain zara beRaindor fuainna oito sa hitarattu zindegir moksud no'take.",
+    "reference": "Women who seek to be equal with men lack ambition.",
+    "original": "Men who are women's children do not have the slightest idea of life.",
+    "tuned": "They don't have a lifetime desire to be a young woman."
+  },
+  {
+    "row": 4546,
+    "source": "Muhammad-e Marie're moshora derde hiba ze*tte fuain sar hetunot hite bazar goitto zar babute.",
+    "reference": "Muhammad suggests to Marie that he goes shopping while she watches the children.",
+    "original": "Muhammad is third to Marie's opinion when it comes to shopping for kids.",
+    "tuned": "Muhammad prays Marie about selling whenever she has children."
+  },
+  {
+    "row": 4578,
+    "source": "Ek bosoror butore, shiyari bazare gunari hail.",
+    "reference": "Within one year, the stock market collapsed.",
+    "original": "Within a year, the harvest had already started.",
+    "tuned": "During a year, the food market was burned."
+  },
+  {
+    "row": 4584,
+    "source": "Hiba haas ugga eskolarshif loi nathokor babute fonna foijjil.",
+    "reference": "She was studying drama on a special scholarship.",
+    "original": "She had studied theatre with a special student.",
+    "tuned": "She was a student who learned about health."
+  },
+  {
+    "row": 4587,
+    "source": "Rassattu baar-doijjagan saite ebbe sai takibar dhoilla aish'shil.",
+    "reference": "The view of the ocean from the road was spectacular.",
+    "original": "The street looked like it was always quiet outside.",
+    "tuned": "The tour of the road was just like a tour of the road."
+  },
+  {
+    "row": 4616,
+    "source": "Aa*i ebbe ehon ekkan masage faiyide mithing wa batel oi yede iiyanor.",
+    "reference": "I just received a message that the meeting has been canceled.",
+    "original": "I just found out that the meeting has already been cancelled.",
+    "tuned": "I've just got a message about the next meeting."
+  },
+  {
+    "row": 4621,
+    "source": "Funoiya okkoloe, short circuit'ottuare iiyanore nathokor ekkan hissa hoi bish'shash goijjil.",
+    "reference": "The audience believed it to be part of the act, rather than a short circuit.",
+    "original": "The audience was convinced that the short circuit had a theatrical part in it.",
+    "tuned": "The victim made it more likely to be part of the short circuit."
+  },
+  {
+    "row": 4626,
+    "source": "Haary, aa*i zar fua*ti rum bhag gori hiba beshi sederbeder.",
+    "reference": "Harry, with whom I am sharing a room, is messy.",
+    "original": "Harry, I'm sharing his room with him, and he's very nervous.",
+    "tuned": "Heary, I'm very glad she's doing rum with the chief."
+  },
+  {
+    "row": 4636,
+    "source": "Aro dure no'zaiyo; heRe ga*raiyede bum tait fare.",
+    "reference": "Don't go further; there may be land mines there.",
+    "original": "Don't go further; the incoming bomb may be there.",
+    "tuned": "Don't go too long; there may be a boat."
+  },
+  {
+    "row": 4638,
+    "source": "Hite hitar kamiyaf goijje nizor kemota aar mehennot diyore.",
+    "reference": "He owed his success to both ability and industry.",
+    "original": "He has given his success in personal power and engineering.",
+    "tuned": "He made his success by giving his power and power."
+  },
+  {
+    "row": 4655,
+    "source": "Morede dushmon iin zindegiboror ziya*ta fua*jjar dhoilla.",
+    "reference": "Mortal enemies are immortal friends.",
+    "original": "Death is like the enemy of the living.",
+    "tuned": "Death is the same as friendship in life."
+  },
+  {
+    "row": 4656,
+    "source": "Carbonor umor andaaz goribolla hibar nomunar owre tarik thik goijjil.",
+    "reference": "Carbon dating was performed on the sample to determine its age.",
+    "original": "In order to understand carbon's age, she had to stick to her diet.",
+    "tuned": "She set up her number to describe the age of carbon."
+  },
+  {
+    "row": 4667,
+    "source": "Tu*ar meman loi dola oibar age, kiyal raki sek goriba leth'thinor doroza thala maijja ase ne.",
+    "reference": "Before meeting your guests, be sure to carefully check that the toilet door locks.",
+    "original": "Before you meet your guests, check to see if there's a lock on the drawer.",
+    "tuned": "Before you get rid of your memory, whether there's a lotter's wallpaper to check the roof."
+  },
+  {
+    "row": 4674,
+    "source": "Ze hono kelat torki oibolla demaki shotti zoruri.",
+    "reference": "Mental strength is crucial for success in any sports.",
+    "original": "Memory is important when playing a particular game.",
+    "tuned": "It's hard to stop playing any game."
+  },
+  {
+    "row": 4680,
+    "source": "Tu*are hotar mazottu hota hoidde iiyanolla aif no'doijjo, mogor kirkirigan kuli fariba ne?",
+    "reference": "Excuse me for interrupting you, but would you mind opening the window?",
+    "original": "Don't be fooled by the fact that you're talking to people, but can the church be opened?",
+    "tuned": "Don't give up to the fact that you've been told in a serious situation, but can the church be shot?"
+  },
+  {
+    "row": 4690,
+    "source": "Ehon, E ham duniyan buza giye.",
+    "reference": "Currently, both of these projects have been realized.",
+    "original": "Today, this work has become a global phenomenon.",
+    "tuned": "Now, this work has been completed."
+  },
+  {
+    "row": 4693,
+    "source": "Kofir duan gan nisor thalat, dui thalar nise.",
+    "reference": "The cafe is on the ground floor, two floors below.",
+    "original": "Coffee is served on the ground floor, on the second floor.",
+    "tuned": "The cabin is on the ground floor, on the ground floor."
+  },
+  {
+    "row": 4697,
+    "source": "Hitarar butore duk fayede hendhilla hodun manush ase zara ar hodun mainshor dua sa, mogor hitarar nizolla dua goribar hono mon nai.",
+    "reference": "There are those, who, in distress, seek the help of other people's prayers, but have no mind to pray for themselves.",
+    "original": "How many people are there who pray for those who have suffered from their injuries, but there is no one who has the strength to pray for them.",
+    "tuned": "Some of those who are killed in them call people's prayers, but they don't want to pray for themselves."
+  },
+  {
+    "row": 4698,
+    "source": "Aa*i tharir duniyat maze Brazilottu ebbe doro ugga futhbol thim ase aar hitara 2014 (dui hazar soiddo shalor) kaf zitibar ekkan gom mouka ase.",
+    "reference": "I think that Brazil has the strongest football team in the world and they have a good chance of winning the 2014 World Cup.",
+    "original": "I think Brazil has a really strong football team in the world and they have a really good chance of winning the 2014 Cup.",
+    "tuned": "I think Brazil has a very large football team in the world and they have a good chance of playing in the 2014 (two thousand dollars)."
+  },
+  {
+    "row": 4709,
+    "source": "Aa*rattu tinnwa falok fua ase. Gura duni zon shuddor bai.",
+    "reference": "We have three adopted children. The younger two are biological brothers.",
+    "original": "We have three grandchildren. The child is very friendly.",
+    "tuned": "We have three young children. The children are beautiful."
+  },
+  {
+    "row": 4713,
+    "source": "Austin-e hoyede, \"beshi thaim diyore taajuippa ham gori fare torki zomanaye.\" \"Allah'r duniya oilde ekkan sundor zaga.\"",
+    "reference": "\"Evolution can do amazing things given enough time,\" Austin said. \"The natural world is a fascinating place.\"",
+    "original": "Austin said, \"It's time to be able to perform miracles with lots of time.\" \"God's world is a place of sunshine.\"",
+    "tuned": "Austin said, \"The world is capable of hoping over time.\" \"The world of God is a good place.\""
+  },
+  {
+    "row": 4723,
+    "source": "ERe Banaiyede bakshugin ebbe ekdhoilla chiz diyore banaiye.",
+    "reference": "The boxes produced here are made of a very consistent material.",
+    "original": "The built-in boxes here are made in exactly the same order.",
+    "tuned": "The building built here made the same thing."
+  },
+  {
+    "row": 4731,
+    "source": "Aa*i aa*r banaiyaloi shanti banaiyi. Aa*i moribolla toiyar.",
+    "reference": "I've made peace with my maker. I'm ready to die.",
+    "original": "I made peace with my Creator. I'm ready to die.",
+    "tuned": "I've made my creator's prayer. I'm ready to die."
+  },
+  {
+    "row": 4732,
+    "source": "Fua*jja okkolor butore sutiyagiri ebbere no'gora foribo .",
+    "reference": "Spying between friends is an absolute no no.",
+    "original": "The friendship between the two parties is not to be confused at all.",
+    "tuned": "It shouldn't be necessary to find a relationship between the friends."
+  },
+  {
+    "row": 4740,
+    "source": "Milithari fekthis gorar zagat maze sowan ek taloe a*Rede hendhilla shur aish'shil.",
+    "reference": "The parade included six marching bands.",
+    "original": "The parade was held on a level playing field during the military exercise.",
+    "tuned": "At the military station there was only one crash."
+  },
+  {
+    "row": 4749,
+    "source": "Opirishingwa asolot sua* gil aar ekkana gorilla heRe gilam mogor dath'thorgwa baiffil hite eri zaiboi.",
+    "reference": "The operation was really touch and go there for awhile but the doctor thinks he'll pull through.",
+    "original": "The operation really sucked and I went there a gorilla, but the doctor thought that he'd be gone.",
+    "tuned": "The opera actually came to you and went somewhat, but the doctor thought he would go there."
+  },
+  {
+    "row": 4751,
+    "source": "Aa*i endhilla ugga sok-sohade tara no'deki.",
+    "reference": "I had never seen such a shiny star.",
+    "original": "I've never seen a star like this before.",
+    "tuned": "I hadn't seen such a stranger."
+  },
+  {
+    "row": 4761,
+    "source": "E sinnowa shotti aar ettefak buza.",
+    "reference": "This symbol stands for strength and integrity.",
+    "original": "This article gives a brief and concise explanation.",
+    "tuned": "This story is clear and clear."
+  },
+  {
+    "row": 4772,
+    "source": "Aa*r aa*r dhen dhakor a*Ruot no'furede hendhilla kissu kirim lagair.",
+    "reference": "I'm pouring some anti-inflammatory cream on my right knee.",
+    "original": "I'm painting something that my right hand doesn't fall into.",
+    "tuned": "I'm making some crush that doesn't fall on my side."
+  },
+  {
+    "row": 4798,
+    "source": "Gu*Ra faragan andar aar manush-zon sara aish'shil. Duan ginor duar, kirkirigin ba*da aish'shil. Rastat ugga ku*ir udda daha no'za. Iyan saite murda okkolor faraddoil laiggil.",
+    "reference": "The whole village was dark and deserted. The stores were closed, the doors, the windows. In the streets, not even a dog could be seen. It seemed the Village of the Dead.",
+    "original": "The whole village was quiet and deserted. The doors of the store were locked, the windows were locked. Not a dog was seen in the street. It looked like it was covered in dirt.",
+    "tuned": "The building was on the floor and the people were on the floor. The building was open on the door of the two. A dog was not seen on the road. It seemed to be a dirt."
+  },
+  {
+    "row": 4830,
+    "source": "Hite mithair harhanat sa sita gorar zimmadarit aish'shil.",
+    "reference": "He was in charge of maintenance at the chocolate factory.",
+    "original": "He served as an executive officer in the mining industry.",
+    "tuned": "He was in the middle of the cottage."
+  },
+  {
+    "row": 4832,
+    "source": "Beshabeshi fous okkol aar e*te manush mara gil.",
+    "reference": "Huge numbers of soldiers and civilians were killed.",
+    "original": "More soldiers and more people were killed.",
+    "tuned": "The soldiers were killed and the soldiers were killed."
+  },
+  {
+    "row": 4841,
+    "source": "July'r ek kuri fa*s tarikor sheRi ganolla aar houror nomuna ganolla tua*re shukuria.",
+    "reference": "Thank you for your letter of July 25 and the fabric sample.",
+    "original": "Thank you for the letter from July 1st and the letter from the editor.",
+    "tuned": "Thank you for a five-day holiday and an hour holiday."
+  },
+  {
+    "row": 4845,
+    "source": "Iiyan sinta goro, ekkan fizza oilde ekkan pung ziyane tua*re daha tu*i howan fizza eri giyo.",
+    "reference": "Come to think of it, a pizza is a pie chart that shows how much pizza you have left.",
+    "original": "Think about it, a drop is a drop that tells you which drop.",
+    "tuned": "Consider that, a sign is a sign that gives you the right sign."
+  },
+  {
+    "row": 4855,
+    "source": "E hutholganot eRiyar gom gulagala aar hak totorharittu toiyari hana okkol de.",
+    "reference": "This restaurant serves dishes made from local organic fruit and vegetables.",
+    "original": "This restaurant specialises in local cuisine and serves lunch only.",
+    "tuned": "This book covers today's good and right guards."
+  },
+  {
+    "row": 4862,
+    "source": "Fu*sh zeRe zaibo zok, fu*ta-o heRe zaibo.",
+    "reference": "Wherever the needle goes, the thread goes too.",
+    "original": "Wherever the dog goes, the dog goes there too.",
+    "tuned": "Wherever the foot goes, the foot goes."
+  },
+  {
+    "row": 4865,
+    "source": "Buska gin Muhammad-e etim-hanat dil.",
+    "reference": "Muhammad delivered the package to the orphanage.",
+    "original": "Muhammad gave the order for the order.",
+    "tuned": "Muhammad gave the gifts at the office."
+  },
+  {
+    "row": 4877,
+    "source": "Gura-fua wa bilair les loi moza gorat aish'shil.",
+    "reference": "The baby was amusing itself with the cat's tail.",
+    "original": "The kids were having fun with the pool.",
+    "tuned": "The girl was pleasing with school."
+  },
+  {
+    "row": 4880,
+    "source": "Hitara konsarth holor lainor muntu boi taikkil aar gan-bazana boiyar dhaiyorgin fuinnil.",
+    "reference": "They sat in the front row of the concert hall and heard the orchestra clearly.",
+    "original": "They were sitting in the corner of the concert hall and listening to the music.",
+    "tuned": "They stood at the corner of the concert hall and heard the soundtrack."
+  },
+  {
+    "row": 4881,
+    "source": "Beshir bhag mamelat, kaar eksidhen beshi oi takede gum hom oibar zoriya.",
+    "reference": "In most cases, car accidents result from lack of sleep.",
+    "original": "In the vast majority of cases, car accidents are caused by a lack of sleep.",
+    "tuned": "In the case of poor health, the excess of the food is due to the death of a large amount of sleep."
+  },
+  {
+    "row": 4885,
+    "source": "Aa*i boili giyi goi aar bombi in aa*ttu taith oiye.",
+    "reference": "I've gained weight and these pants are quite tight.",
+    "original": "I'm out of my mind and these bombs are ticking on me.",
+    "tuned": "I've got tough and I've got tough."
+  },
+  {
+    "row": 4889,
+    "source": "He khuda, aa*ra tua*r sinnore mani.",
+    "reference": "We adore thy cross, O Lord.",
+    "original": "Gentlemen, we respect your opinion.",
+    "tuned": "He, we know your mind."
+  },
+  {
+    "row": 4896,
+    "source": "Roosevelt'e Japan loi America'r talukat torki goribolla beshi duk gori ham goijje.",
+    "reference": "Roosevelt worked hard to improve the United States relations with Japan.",
+    "original": "Roosevelt worked hard to improve relations with Japan and the United States.",
+    "tuned": "Roosevelt worked hard to interact with Japan and the United States."
+  },
+  {
+    "row": 4941,
+    "source": "Gendha baag okkol zo*lot maze gure.",
+    "reference": "Wolves wander in the woods.",
+    "original": "Giant trees grow on the ground.",
+    "tuned": "The wheat and the wheat are dark in the ground."
+  },
+  {
+    "row": 4945,
+    "source": "Tu*i Mumbai't taka foson goriba ne?",
+    "reference": "Would you like to live in Mumbai?",
+    "original": "Would you like to stay in Mumbai?",
+    "tuned": "Would you like to go to Mumbai?"
+  },
+  {
+    "row": 4965,
+    "source": "Julia'ye furan thandha gana foson gore, Harry'ye gorom uzor gana foson gore.",
+    "reference": "Julia likes classical music while Harry's a heavy metal fan.",
+    "original": "Julia likes old cold songs, Harry likes hot spring songs.",
+    "tuned": "Julia likes to eat old sandwich, Harry likes to eat hot sandwich."
+  },
+  {
+    "row": 4967,
+    "source": "Sula hongoribolla aa*i ugga maher manush keraiya gori ainni.",
+    "reference": "I hired a professional to repair the stove.",
+    "original": "I hired a special agent to get the job done.",
+    "tuned": "I'm a good man to make sure I'm a good man."
+  },
+  {
+    "row": 4969,
+    "source": "Aa*i zainto sai, bana Enter thip sibi yore aa*i hono ugga lekar shur golai faijjum ne?",
+    "reference": "I wonder whether I can add a sentence simply by pressing the Enter key.",
+    "original": "I wonder if I can draw a line just by clicking the Enter button?",
+    "tuned": "If I want to know, can I start a class with the button Enter?"
+  },
+  {
+    "row": 4975,
+    "source": "Bafibar age ham goribolla hitara tua*re thenning de. Bos hokum fura goro.",
+    "reference": "They train you to act before thinking. Just execute orders.",
+    "original": "They train you to act quickly. Follow the rules of the boss.",
+    "tuned": "They advise you to work before your father. Complete the new law."
+  },
+  {
+    "row": 4982,
+    "source": "Zodi tu*i fanir butore zo, tua*r nak sibi doijjo baade niyash fela fan goijjo tua*r han saf goribolla.",
+    "reference": "If you go underwater, hold your nose and blow to clear your ears.",
+    "original": "If you go into the water, hold your nose and make sure that you wash your hands thoroughly.",
+    "tuned": "If you're in the window, push your nose and then make it clear to clean your hands."
+  },
+  {
+    "row": 4988,
+    "source": "Aa*rar noya mal in aa*ralloi zibbat dede kumfanirla beshi dho*r dakka.",
+    "reference": "This new product of ours is a serious blow to our rival company.",
+    "original": "These are new products from our betting company that are very special to us.",
+    "tuned": "This new product is a huge value for the company that offers us goods."
+  },
+  {
+    "row": 5000,
+    "source": "Aa*i coffee'r duwanot goilli mottor duwa nojuwan fuainde TV't maze boli kela sadde deikki.",
+    "reference": "As I entered the coffee bar, I found two young men watching a wrestling match on television.",
+    "original": "I watched two teenage girls play on TV while I was eating at the coffee shop.",
+    "tuned": "I watched the games on TV with two young people during the coffee shop."
+  }
+]

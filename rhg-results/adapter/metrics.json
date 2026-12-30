@@ -1,0 +1,42 @@
+{
+  "beam_width": 4,
+  "max_new_tokens": 72,
+  "mms_sha256": "6eeafe1c3f006dacc0782a9edcbd6a1814a32c5c7edfc0f3556c8e0bf81dc564",
+  "adapter_sha256": "5803f150acc708f5629ec623fb37a2dcaccfd0e6150dd77b3635a13a0bca6b2d",
+  "best_epoch": 6,
+  "video_windows": 35,
+  "original": {
+    "sentences": 500,
+    "chrf++": 38.01,
+    "bleu": 18.66,
+    "verbatim_matches": 14,
+    "case_punctuation_folded_matches": 14
+  },
+  "tuned": {
+    "sentences": 500,
+    "chrf++": 33.41,
+    "bleu": 14.22,
+    "verbatim_matches": 6,
+    "case_punctuation_folded_matches": 6
+  },
+  "paired_vs_dictionary": {
+    "seed": 741,
+    "replicates": 2000,
+    "unit": "held-out sentence pair",
+    "chrf++": {
+      "difference": -4.601,
+      "percentile_95_interval": [
+        -5.852,
+        -3.436
+      ]
+    },
+    "bleu": {
+      "difference": -4.435,
+      "percentile_95_interval": [
+        -6.06,
+        -2.721
+      ]
+    }
+  },
+  "changed_video_outputs": 30
+}

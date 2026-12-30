@@ -1,0 +1,130 @@
+{
+  "hashes": {
+    "rhg-results/adapter/video.json": "0e1c756e66b464a091f48bf642e4de526927b2ccec21afe99bdc0822d4159a39",
+    "rhg-results/adapter/test.json": "f60c5e30cc4d8d3e17da4f2d3e63aba7dbec44ff306df3259d376c8e42c0a44d",
+    "video-results/notes.json": "8cde75a91776205fba87209d5964e62c5d34cbe2129a2143e5af8afd0d0dce57",
+    "rhg-results/dictionary/metrics.json": "8d476bd422ff8d3ad40e5817d59bd1204f2c7196b5cfbd687678a4411fb508ee"
+  },
+  "method": "Assistant review of English meaning. Same rubric as earlier trials. No bilingual verification.",
+  "caption_groups": [
+    [
+      1
+    ],
+    [
+      2
+    ],
+    [
+      3
+    ],
+    [
+      4
+    ],
+    [
+      5
+    ],
+    [
+      6
+    ],
+    [
+      7
+    ],
+    [
+      8
+    ],
+    [
+      9
+    ],
+    [
+      10
+    ],
+    [
+      11
+    ],
+    [
+      12
+    ],
+    [
+      13
+    ],
+    [
+      14
+    ],
+    [
+      15
+    ],
+    [
+      16
+    ],
+    [
+      17
+    ],
+    [
+      18
+    ],
+    [
+      19
+    ],
+    [
+      20
+    ],
+    [
+      21
+    ],
+    [
+      22
+    ],
+    [
+      23
+    ],
+    [
+      24,
+      25
+    ],
+    [
+      26
+    ],
+    [
+      27
+    ],
+    [
+      28
+    ],
+    [
+      29
+    ],
+    [
+      30
+    ],
+    [
+      31
+    ],
+    [
+      32
+    ],
+    [
+      33
+    ],
+    [
+      34
+    ],
+    [
+      35
+    ]
+  ],
+  "raw_passes": [],
+  "spelling_passes": [],
+  "excluded_written": [
+    4508
+  ],
+  "written_passes": [
+    2156,
+    1819,
+    778
+  ],
+  "written_borderline": [
+    226,
+    454,
+    947,
+    1507
+  ]
+}

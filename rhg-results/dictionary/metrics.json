@@ -1,0 +1,72 @@
+{
+  "manual_sample_rows": [
+    2156,
+    4969,
+    1622,
+    757,
+    4881,
+    3050,
+    681,
+    3862,
+    4546,
+    3135,
+    4508,
+    3321,
+    226,
+    2218,
+    947,
+    1507,
+    2194,
+    428,
+    4865,
+    3403,
+    1819,
+    3926,
+    4175,
+    4029,
+    1099,
+    3179,
+    454,
+    778,
+    1446,
+    2155
+  ],
+  "original_path": "D:\\bighoo-lab\\rhg-en-stage2",
+  "tuned_path": "D:\\bighoo-lab\\rhg-en-lex1",
+  "beam_width": 4,
+  "token_limit": 72,
+  "combined_sha256": "e9e188821617ae5bf7e5290e314155c24ea9a92ca626c155791c06403f2e2f8d",
+  "video_tokens": 326,
+  "video_tokens_with_single_gloss": 30,
+  "video_input": "rhg-results\\dictionary\\mms.json",
+  "original": {
+    "sentences": 500,
+    "chrf++": 37.47,
+    "bleu": 18.32,
+    "verbatim_matches": 14,
+    "case_punctuation_folded_matches": 14,
+    "seen_terms": {
+      "count": 256,
+      "exact_folded": 5
+    },
+    "seen_video_words": {
+      "count": 18,
+      "exact_folded": 0
+    }
+  },
+  "tuned": {
+    "sentences": 500,
+    "chrf++": 38.01,
+    "bleu": 18.66,
+    "verbatim_matches": 14,
+    "case_punctuation_folded_matches": 14,
+    "seen_terms": {
+      "count": 256,
+      "exact_folded": 70
+    },
+    "seen_video_words": {
+      "count": 18,
+      "exact_folded": 10
+    }
+  }
+}

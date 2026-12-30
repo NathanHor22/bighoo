@@ -1,0 +1,1111 @@
+[
+  {
+    "start": 1.216,
+    "end": 5.056,
+    "inference_ms": 89.6,
+    "mms": "thandil hodíyan fukór zóriya óde anan tuáñra hoóifaróne",
+    "exact_match": null,
+    "hints": {
+      "than": [
+        "pull",
+        "stretch"
+      ],
+      "hodi": [
+        "detainee"
+      ],
+      "fuk": [
+        "east",
+        "insect"
+      ],
+      "zor": [
+        "rain"
+      ],
+      "ana": [
+        "glass",
+        "mirror"
+      ],
+      "tuanra": [
+        "face",
+        "you",
+        "you’re"
+      ]
+    },
+    "direct_en": "Thandil hodíyan fukór zóriya óde anan tuáñra hoóifaróne",
+    "guided_en": "The detainee from the east or insect will pull or stretch the glass or mirror for you or you’re’s face."
+  },
+  {
+    "start": 6.112,
+    "end": 10.912,
+    "inference_ms": 116.5,
+    "mms": "thándilór fuk ókol bicí-bicí cóñço di ítala bóli suké dahá noza",
+    "exact_match": null,
+    "hints": {
+      "than": [
+        "pull",
+        "stretch"
+      ],
+      "fuk": [
+        "east",
+        "insect"
+      ],
+      "bic": [
+        "pain",
+        "poison"
+      ],
+      "con": [
+        "age"
+      ],
+      "boli": [
+        "fat"
+      ],
+      "suk": [
+        "eye"
+      ]
+    },
+    "direct_en": "Thándilór fuk ókol bicí-bicí cóñço di ítala bóli suké dahá noza",
+    "guided_en": "Thándilór east insect pain poison age fat eye eye eye fat"
+  },
+  {
+    "start": 11.776,
+    "end": 19.968,
+    "inference_ms": 193.5,
+    "mms": "fúkin dásé nakotún mukótún galotún góliyoré gar bítore barí fécor mazezasé zomi zagoi",
+    "exact_match": null,
+    "hints": {
+      "fuk": [
+        "east",
+        "insect"
+      ],
+      "dase": [
+        "is"
+      ],
+      "nak": [
+        "nose"
+      ],
+      "muk": [
+        "face",
+        "preface",
+        "wife"
+      ],
+      "gal": [
+        "mouth"
+      ],
+      "goli": [
+        "street"
+      ],
+      "bar": [
+        "phase"
+      ],
+      "fecor": [
+        "abdominal"
+      ],
+      "maz": [
+        "hub",
+        "massage",
+        "mid"
+      ],
+      "zag": [
+        "flock"
+      ]
+    },
+    "direct_en": "Fúkin dásé nakotún mukótún galotún góliyoré gar bítore barí fécor mazezasé zomi zagoi",
+    "guided_en": "Fukkin dásé is nose face or wife mouth phase abdominal hub or massage or mid flock"
+  },
+  {
+    "start": 20.48,
+    "end": 24.288,
+    "inference_ms": 91.6,
+    "mms": "é fukín ekzonotú arezonor hañsé fara",
+    "exact_match": null,
+    "hints": {
+      "fuk": [
+        "east",
+        "insect"
+      ],
+      "hanse": [
+        "close",
+        "closer",
+        "near"
+      ]
+    },
+    "direct_en": "It’s a fukín ekzonotú arezonor hañsé fara",
+    "guided_en": "it is an insect in motion, the nearness is close or closer or near"
+  },
+  {
+    "start": 24.448,
+    "end": 31.808,
+    "inference_ms": 161.4,
+    "mms": "ekbar hañcíle ekbar áñcálé tuáñrár galotún nakotún kúthí-kuthí fuk ókol baáiro",
+    "exact_match": null,
+    "hints": {
+      "ekbar": [
+        "once"
+      ],
+      "hanc": [
+        "cough",
+        "duck",
+        "laugh"
+      ],
+      "anca": [
+        "sticky"
+      ],
+      "tuanrar": [
+        "belong to you",
+        "facial",
+        "your",
+        "yours"
+      ],
+      "gal": [
+        "mouth"
+      ],
+      "nak": [
+        "nose"
+      ],
+      "kuthi": [
+        "billion"
+      ],
+      "fuk": [
+        "east",
+        "insect"
+      ]
+    },
+    "direct_en": "Ekbar hançíle ekbar áñcálé tuáñrár galotún nakotún kúthí-kuthí fuk ókol baáiro",
+    "guided_en": "Once cough or duck or laugh belong to you or facial or your or yours mouth nose billion billion east or insect"
+  },
+  {
+    "start": 33.888,
+    "end": 46.784,
+    "inference_ms": 311.5,
+    "mms": "zehón fuawáye áñcaiyérár fukíin dásé maiyafuar mukób made cíñçi foijé maiyafuar mukótun fukinin nak bái galbái góliyoré barí fécom maze fukíin saigiyoi",
+    "exact_match": null,
+    "hints": {
+      "zehon": [
+        "as",
+        "when"
+      ],
+      "fua": [
+        "boy",
+        "child",
+        "young"
+      ],
+      "anca": [
+        "sticky"
+      ],
+      "fuk": [
+        "east",
+        "insect"
+      ],
+      "dase": [
+        "is"
+      ],
+      "maiyafua": [
+        "girl"
+      ],
+      "muk": [
+        "face",
+        "preface",
+        "wife"
+      ],
+      "cinci": [
+        "letter"
+      ],
+      "nak": [
+        "nose"
+      ],
+      "bai": [
+        "brother"
+      ],
+      "gal": [
+        "mouth"
+      ],
+      "goli": [
+        "street"
+      ],
+      "bar": [
+        "phase"
+      ],
+      "maz": [
+        "hub",
+        "massage",
+        "mid"
+      ],
+      "sai": [
+        "ash"
+      ]
+    },
+    "direct_en": "Zehón fuawáye áñcaiyérár fukíin dásé maiyafuar mukób made cíñçi foijé maiyafuar mukótun fukinin nak bái galbái góliyoré barí fécom maze fukíin saigiyoi",
+    "guided_en": "Zehon fuawáye arrives at the east or insect phase, then becomes a girl, her face or wife appears, letter is given, nose is shown, brother and mouth are mentioned, street is mentioned, phase is mentioned, hub or massage or mid is mentioned, ash is mentioned."
+  },
+  {
+    "start": 49.024,
+    "end": 55.104,
+    "inference_ms": 131.2,
+    "mms": "raitou mazé fukíin baríyoré bicí uigiyógoi ítala bóli maiyafuawá biyarime ógiyóiyehón",
+    "exact_match": null,
+    "hints": {
+      "rait": [
+        "night"
+      ],
+      "maz": [
+        "hub",
+        "massage",
+        "mid"
+      ],
+      "fuk": [
+        "east",
+        "insect"
+      ],
+      "bar": [
+        "phase"
+      ],
+      "bic": [
+        "pain",
+        "poison"
+      ],
+      "boli": [
+        "fat"
+      ],
+      "maiyafua": [
+        "girl"
+      ],
+      "biya": [
+        "marriage"
+      ]
+    },
+    "direct_en": "Raitou mazé fukíin baríyoré bicí uigiyógoi ítala bóli maiyafuawá biyarime ógiyóiyehón",
+    "guided_en": "Night hub insect phase pain poison fat girl marriage"
+  },
+  {
+    "start": 56.96,
+    "end": 61.12,
+    "inference_ms": 99.3,
+    "mms": "tóile fukín fará mesal íbar mukób mazé fuk asé",
+    "exact_match": null,
+    "hints": {
+      "toile": [
+        "nonetheless",
+        "so"
+      ],
+      "fuk": [
+        "east",
+        "insect"
+      ],
+      "mes": [
+        "desk",
+        "table"
+      ],
+      "ibar": [
+        "belong to her",
+        "her",
+        "hers",
+        "its"
+      ],
+      "muk": [
+        "face",
+        "preface",
+        "wife"
+      ],
+      "maz": [
+        "hub",
+        "massage",
+        "mid"
+      ]
+    },
+    "direct_en": "Tóile fukín fará mesal íbar mukób mazé fuk asé",
+    "guided_en": "Nevertheless belong to her its face hub massage mid"
+  },
+  {
+    "start": 61.28,
+    "end": 65.664,
+    "inference_ms": 110.6,
+    "mms": "bafe dóijorár maiyafuar mukútun fukín faráiye bafor hátot",
+    "exact_match": null,
+    "hints": {
+      "bafe": [
+        "regard"
+      ],
+      "doi": [
+        "yoghurt"
+      ],
+      "maiyafua": [
+        "girl"
+      ],
+      "muk": [
+        "face",
+        "preface",
+        "wife"
+      ],
+      "fuk": [
+        "east",
+        "insect"
+      ],
+      "bafo": [
+        "consider",
+        "imagine",
+        "think"
+      ],
+      "hat": [
+        "forearm",
+        "hand"
+      ]
+    },
+    "direct_en": "Bafe dóijorár maiyafuar mukútun fukín faráiye bafor hátot",
+    "guided_en": "She considers the girl's face, the insect in the east, and imagines the hand."
+  },
+  {
+    "start": 66.912,
+    "end": 69.568,
+    "inference_ms": 93.1,
+    "mms": "tói fukó din niín jinic ókolótu nófara",
+    "exact_match": null,
+    "hints": {
+      "toi": [
+        "hence",
+        "so",
+        "then"
+      ],
+      "fuk": [
+        "east",
+        "insect"
+      ],
+      "din": [
+        "creed",
+        "day",
+        "faith",
+        "religion"
+      ],
+      "jinic": [
+        "item",
+        "stuff",
+        "substance",
+        "thing"
+      ],
+      "nofa": [
+        "benefit"
+      ]
+    },
+    "direct_en": "I don’t know the details of the situation.",
+    "guided_en": "Hence or so or then item or stuff or substance or thing benefit"
+  },
+  {
+    "start": 69.856,
+    "end": 72.992,
+    "inference_ms": 90.2,
+    "mms": "fuún maiye loiye matúnou fuk faráigiyó",
+    "exact_match": null,
+    "hints": {
+      "fuun": [
+        "smell"
+      ],
+      "loiye": [
+        "took"
+      ],
+      "fuk": [
+        "east",
+        "insect"
+      ]
+    },
+    "direct_en": "Fuuún maiye loiye matúnou fuk faráigiyó",
+    "guided_en": "smell took east or insect matúnou faráigiyó"
+  },
+  {
+    "start": 75.648,
+    "end": 79.392,
+    "inference_ms": 96.1,
+    "mms": "maiyafuatún fuk baríyoré bamaré réyó faráiyé",
+    "exact_match": null,
+    "hints": {
+      "maiyafua": [
+        "girl"
+      ],
+      "fuk": [
+        "east",
+        "insect"
+      ],
+      "bar": [
+        "phase"
+      ]
+    },
+    "direct_en": "Maiyafuatún fuk baríyoré bamaré réyó faráiyé",
+    "guided_en": "Girl east phase appears in Bamaré réyó faráiyé"
+  },
+  {
+    "start": 79.648,
+    "end": 82.56,
+    "inference_ms": 91.0,
+    "mms": "hodin bade goró gucíthiya byarim óigiyé",
+    "exact_match": null,
+    "hints": {
+      "hodi": [
+        "detainee"
+      ]
+    },
+    "direct_en": "Hodin bade goró gucíthiya byarim óigiyé",
+    "guided_en": "An hour later, the detainee came to me."
+  },
+  {
+    "start": 84.096,
+    "end": 86.208,
+    "inference_ms": 73.8,
+    "mms": "séfotunú fukíin fará",
+    "exact_match": null,
+    "hints": {
+      "sef": [
+        "spit"
+      ],
+      "fuk": [
+        "east",
+        "insect"
+      ]
+    },
+    "direct_en": "Séfotunú fukíin fará",
+    "guided_en": "spit east or insect in fará"
+  },
+  {
+    "start": 87.008,
+    "end": 92.128,
+    "inference_ms": 109.2,
+    "mms": "hosúor hombol ókolótunó fukín fara endila gorí fukín fará",
+    "exact_match": null,
+    "hints": {
+      "hombol": [
+        "blanket"
+      ],
+      "fuk": [
+        "east",
+        "insect"
+      ]
+    },
+    "direct_en": "Hosúor hombol ókolótunó fukín fara endila gorí fukín fará",
+    "guided_en": "Hosúor blanket east or insect fara endila gorí insect fará"
+  },
+  {
+    "start": 92.576,
+    "end": 98.784,
+    "inference_ms": 140.1,
+    "mms": "górogucíta ókolótun fuk faráiyoré biyarima ógiyói ítara oina zonoré yó biyarima gorífélai faré",
+    "exact_match": null,
+    "hints": {
+      "fuk": [
+        "east",
+        "insect"
+      ],
+      "biya": [
+        "marriage"
+      ],
+      "itara": [
+        "these",
+        "they",
+        "those"
+      ],
+      "zon": [
+        "female",
+        "individual",
+        "person"
+      ],
+      "fare": [
+        "able",
+        "can"
+      ]
+    },
+    "direct_en": "Górogucíta ókolótun fuk faráyoré biyarima ógiyói ítara oina zonoré yó biyarima gorífélai faré",
+    "guided_en": "The insects are moving around, they can do it, these or those are here, the female or individual or person is there, they can move, they are able or can."
+  },
+  {
+    "start": 99.68,
+    "end": 104.736,
+    "inference_ms": 111.3,
+    "mms": "fukór babute zani fari bade ítara solafire azot hásolót bodólifeláiy",
+    "exact_match": null,
+    "hints": {
+      "fuk": [
+        "east",
+        "insect"
+      ],
+      "zan": [
+        "know",
+        "soul"
+      ],
+      "fari": [
+        "able",
+        "transferee"
+      ],
+      "itara": [
+        "these",
+        "they",
+        "those"
+      ],
+      "sol": [
+        "behave"
+      ],
+      "hasolot": [
+        "character"
+      ]
+    },
+    "direct_en": "Fukór babute zani fari bade ítara solafire azot hásolót bodólifeláiy",
+    "guided_en": "East insect able transferee these those character Bodólifeláiy"
+  },
+  {
+    "start": 106.304,
+    "end": 111.104,
+    "inference_ms": 105.8,
+    "mms": "maiye gurabacár muk fusíbolá alada sáf hoór estemal goré",
+    "exact_match": null,
+    "hints": {
+      "muk": [
+        "face",
+        "preface",
+        "wife"
+      ],
+      "hoo": [
+        "drink",
+        "say",
+        "tell",
+        "urge"
+      ],
+      "estemal": [
+        "usage",
+        "use"
+      ]
+    },
+    "direct_en": "Maiye gurabacár muk fusíbolá alada sáf hoór estemal goré",
+    "guided_en": "May you be happy, wife, drink, say, tell, urge, usage, go."
+  },
+  {
+    "start": 112.736,
+    "end": 116.96,
+    "inference_ms": 107.1,
+    "mms": "íbayé sábondiyóré ho suor hombol ókolóré yó dué",
+    "exact_match": null,
+    "hints": {
+      "iba": [
+        "he",
+        "she",
+        "this"
+      ],
+      "sabon": [
+        "soap"
+      ],
+      "hombol": [
+        "blanket"
+      ]
+    },
+    "direct_en": "I’ve been sleeping with a man from another country, and I’m not sure about it.",
+    "guided_en": "He or she or this gave the blanket to him"
+  },
+  {
+    "start": 117.056,
+    "end": 120.352,
+    "inference_ms": 98.8,
+    "mms": "róitomade fúade belor gorome fuk more",
+    "exact_match": null,
+    "hints": {
+      "fua": [
+        "boy",
+        "child",
+        "young"
+      ],
+      "gorom": [
+        "hot",
+        "temperature"
+      ],
+      "fuk": [
+        "east",
+        "insect"
+      ]
+    },
+    "direct_en": "Roitomade fúade belor gorome fuk more",
+    "guided_en": "The boy made the temperature higher and the insect went further east"
+  },
+  {
+    "start": 121.952,
+    "end": 125.12,
+    "inference_ms": 98.6,
+    "mms": "yá bafi yó séfelaite sai siti féla",
+    "exact_match": null,
+    "hints": {
+      "bafi": [
+        "by thinking"
+      ],
+      "sef": [
+        "spit"
+      ],
+      "sai": [
+        "ash"
+      ],
+      "fel": [
+        "failure"
+      ]
+    },
+    "direct_en": "Yá bafi yó séfelaite sai siti féla",
+    "guided_en": "Yá by thinking spit ash failure"
+  },
+  {
+    "start": 125.216,
+    "end": 129.088,
+    "inference_ms": 109.2,
+    "mms": "maincé zeçé neki áñça uñçá nogoçé éçe sepfala",
+    "exact_match": null,
+    "hints": {
+      "maince": [
+        "people"
+      ],
+      "zece": [
+        "where",
+        "whereby"
+      ],
+      "nek": [
+        "husband"
+      ],
+      "anca": [
+        "sticky"
+      ],
+      "sep": [
+        "apple",
+        "spit"
+      ]
+    },
+    "direct_en": "He played that one game where his hands were not moving at all.",
+    "guided_en": "People where or whereby husband sticky apple or spit"
+  },
+  {
+    "start": 131.2,
+    "end": 134.88,
+    "inference_ms": 91.4,
+    "mms": "fukór babute zani fari ád dui felai bade muk fusé",
+    "exact_match": null,
+    "hints": {
+      "fuk": [
+        "east",
+        "insect"
+      ],
+      "zan": [
+        "know",
+        "soul"
+      ],
+      "fari": [
+        "able",
+        "transferee"
+      ],
+      "dui": [
+        "bi",
+        "two"
+      ],
+      "fel": [
+        "failure"
+      ],
+      "muk": [
+        "face",
+        "preface",
+        "wife"
+      ]
+    },
+    "direct_en": "Fukór babute zani fari ád dui felai bade muk fusé",
+    "guided_en": "East insect able transferee two failure face wife"
+  },
+  {
+    "start": 135.776,
+    "end": 138.4,
+    "inference_ms": 93.3,
+    "mms": "ítala fúnofmare fuk nofará",
+    "exact_match": null,
+    "hints": {
+      "funo": [
+        "obey"
+      ],
+      "fuk": [
+        "east",
+        "insect"
+      ],
+      "nofa": [
+        "benefit"
+      ]
+    },
+    "direct_en": "Itala funofmare fuk nofará",
+    "guided_en": "She will obey the east or insect not far away"
+  },
+  {
+    "start": 138.496,
+    "end": 140.384,
+    "inference_ms": 75.5,
+    "mms": "ar kúnomáre fuk nái",
+    "exact_match": null,
+    "hints": {
+      "kun": [
+        "angle"
+      ],
+      "fuk": [
+        "east",
+        "insect"
+      ],
+      "nai": [
+        "not"
+      ]
+    },
+    "direct_en": "ar kúnomáre fuk nái",
+    "guided_en": "I'm in the east or insect not"
+  },
+  {
+    "start": 141.696,
+    "end": 152.544,
+    "inference_ms": 265.0,
+    "mms": "bafe biyarima zórfawár muk dóri bade átoré sábondi dúifela nizor muk dóribar abótou ítara ehón begúne góno-gono tarár hátoré dúe",
+    "exact_match": null,
+    "hints": {
+      "bafe": [
+        "regard"
+      ],
+      "biya": [
+        "marriage"
+      ],
+      "zor": [
+        "rain"
+      ],
+      "muk": [
+        "face",
+        "preface",
+        "wife"
+      ],
+      "dor": [
+        "arrest",
+        "hold",
+        "price",
+        "rate"
+      ],
+      "sabon": [
+        "soap"
+      ],
+      "dui": [
+        "bi",
+        "two"
+      ],
+      "itara": [
+        "these",
+        "they",
+        "those"
+      ],
+      "beg": [
+        "bag"
+      ],
+      "gono": [
+        "count",
+        "enumerate",
+        "gravy"
+      ],
+      "tarar": [
+        "belong to them",
+        "their",
+        "theirs"
+      ],
+      "hat": [
+        "forearm",
+        "hand"
+      ]
+    },
+    "direct_en": "Bafe biyarima zórfawár muk dóri bade átoré sábondi dúifela nizor muk dóribar abótou ítara ehón begúne góno-gono tarár hátoré dúe",
+    "guided_en": "Two people regard their face or wife as a bag, hold them, and use soap, then arrest or hold or price or rate their forearm or hand."
+  },
+  {
+    "start": 152.64,
+    "end": 156.896,
+    "inference_ms": 106.5,
+    "mms": "ítala ítarátun yíanor zóriya biyaramwá bicí hoómiki",
+    "exact_match": null,
+    "hints": {
+      "itara": [
+        "these",
+        "they",
+        "those"
+      ],
+      "yian": [
+        "that",
+        "this"
+      ],
+      "zor": [
+        "rain"
+      ],
+      "biya": [
+        "marriage"
+      ],
+      "bic": [
+        "pain",
+        "poison"
+      ],
+      "hoo": [
+        "drink",
+        "say",
+        "tell",
+        "urge"
+      ]
+    },
+    "direct_en": "Itala itarátun yíanor zóriya biyaramwá bicí hoómiki",
+    "guided_en": "Itala itarátun yíanor zóriya biyaramwá bicí hoómiki"
+  },
+  {
+    "start": 158.208,
+    "end": 175.136,
+    "inference_ms": 386.5,
+    "mms": "byarima fuawáye fukór bábute zani fari bade ebóla íte áñcálé hañcíle nakoré mukoré gúri de ítala maiyafuarére fuk nofara maiyafuatún góror maincórere fuk nofara ítara solafira adot hásulot bodóliféláyé",
+    "exact_match": null,
+    "hints": {
+      "fua": [
+        "boy",
+        "child",
+        "young"
+      ],
+      "fuk": [
+        "east",
+        "insect"
+      ],
+      "zan": [
+        "know",
+        "soul"
+      ],
+      "fari": [
+        "able",
+        "transferee"
+      ],
+      "ite": [
+        "he"
+      ],
+      "anca": [
+        "sticky"
+      ],
+      "hanc": [
+        "cough",
+        "duck",
+        "laugh"
+      ],
+      "nakor": [
+        "nasal"
+      ],
+      "mukor": [
+        "facial"
+      ],
+      "guri": [
+        "cover"
+      ],
+      "maiyafua": [
+        "girl"
+      ],
+      "nofa": [
+        "benefit"
+      ],
+      "goror": [
+        "doing",
+        "household"
+      ],
+      "itara": [
+        "these",
+        "they",
+        "those"
+      ],
+      "solafira": [
+        "manner"
+      ],
+      "adot": [
+        "habit"
+      ]
+    },
+    "direct_en": "Byarima fuawáye fukór bábute zani fari bade ebóla íte áñcálé hañcíle nakoré mukoré gúri de ítala maiyafuarére fuk nofara maiyafuatún góror maincórere fuk nofara ítara solafira adot hásulot bodóliféláyé",
+    "guided_en": "Byarima fuawáye fukór bábute zani fari bade ebóla íte áñcálé hañcíle nakoré mukoré gúri de ítala maiyafuarére fuk nofara maiyafuatún góror maincórere fuk nofara ítara solafira adot hásulot bodóliféláyé"
+  },
+  {
+    "start": 175.36,
+    "end": 180.416,
+    "inference_ms": 100.1,
+    "mms": "ítara zodi e torika muzin solilé ar maníle biyaram cáram noóibou",
+    "exact_match": null,
+    "hints": {
+      "itara": [
+        "these",
+        "they",
+        "those"
+      ],
+      "zodi": [
+        "if"
+      ],
+      "tor": [
+        "staying place",
+        "your"
+      ],
+      "sol": [
+        "behave"
+      ],
+      "mani": [
+        "agree"
+      ],
+      "biya": [
+        "marriage"
+      ],
+      "nooibou": [
+        "will not be"
+      ]
+    },
+    "direct_en": "Itara zodi e torika muzin solilé ar maníle biyaram cáram noóibou",
+    "guided_en": "Itara zodi e torika muzin solilé ar maníle biyaram cáram nooibou"
+  },
+  {
+    "start": 180.672,
+    "end": 184.032,
+    "inference_ms": 85.3,
+    "mms": "hañcíle ar áñcélé nakoré múkore gúri diyo",
+    "exact_match": null,
+    "hints": {
+      "hanc": [
+        "cough",
+        "duck",
+        "laugh"
+      ],
+      "anc": [
+        "duck",
+        "laugh",
+        "thread"
+      ],
+      "nakor": [
+        "nasal"
+      ],
+      "mukor": [
+        "facial"
+      ],
+      "guri": [
+        "cover"
+      ]
+    },
+    "direct_en": "He tried various ways to get it done.",
+    "guided_en": "The cough or laugh covers the facial skin"
+  },
+  {
+    "start": 184.224,
+    "end": 187.2,
+    "inference_ms": 88.2,
+    "mms": "hát ókolóre sábon diyoré bicí bici gorí dúiyo",
+    "exact_match": null,
+    "hints": {
+      "hat": [
+        "forearm",
+        "hand"
+      ],
+      "sabon": [
+        "soap"
+      ],
+      "bic": [
+        "pain",
+        "poison"
+      ],
+      "dui": [
+        "bi",
+        "two"
+      ]
+    },
+    "direct_en": "Singing, talking, saying, washing, washing, going, two days.",
+    "guided_en": "Hat ókolóre sabon diyoré bicí bici gorí dúiyo"
+  },
+  {
+    "start": 187.488,
+    "end": 190.272,
+    "inference_ms": 85.1,
+    "mms": "áñça uñúça nogoréde zagamaré sepfelaiyo",
+    "exact_match": null,
+    "hints": {
+      "anca": [
+        "sticky"
+      ],
+      "nogore": [
+        "refrain"
+      ],
+      "zag": [
+        "flock"
+      ]
+    },
+    "direct_en": "áñça uñúça nogoréde zagamaré sepfelaiyo",
+    "guided_en": "áñça uñúça nogoréde zagamaré sepfelaiyo"
+  },
+  {
+    "start": 190.464,
+    "end": 194.816,
+    "inference_ms": 98.8,
+    "mms": "cátafma de homot ekbár hosuor hombol ókolóre dúiyo",
+    "exact_match": null,
+    "hints": {
+      "homot": [
+        "concise",
+        "minimal"
+      ],
+      "ekbar": [
+        "once"
+      ],
+      "hombol": [
+        "blanket"
+      ],
+      "dui": [
+        "bi",
+        "two"
+      ]
+    },
+    "direct_en": "Cátafma de homot ekbár hosuor hombol ókolóre dúiyo",
+    "guided_en": "Cátafma de homot ekbár hosuor hombol ókolóre dúiyo"
+  },
+  {
+    "start": 194.944,
+    "end": 197.76,
+    "inference_ms": 82.2,
+    "mms": "hámicá hombol ókolóre roitomaré fúat diyo",
+    "exact_match": null,
+    "hints": {
+      "hamica": [
+        "always",
+        "constant",
+        "ever"
+      ],
+      "hombol": [
+        "blanket"
+      ],
+      "fua": [
+        "boy",
+        "child",
+        "young"
+      ]
+    },
+    "direct_en": "Hámicá hombol ókolóre roitomaré fúat diyo",
+    "guided_en": "Always or constant or ever blanket boy or child or young will say"
+  },
+  {
+    "start": 199.104,
+    "end": 203.648,
+    "inference_ms": 103.9,
+    "mms": "íinoré manilé fuk ókol nofaráibou ar honó biyaran sóram noóibou",
+    "exact_match": null,
+    "hints": {
+      "iin": [
+        "these",
+        "those"
+      ],
+      "mani": [
+        "agree"
+      ],
+      "fuk": [
+        "east",
+        "insect"
+      ],
+      "nofa": [
+        "benefit"
+      ],
+      "hono": [
+        "any"
+      ],
+      "biya": [
+        "marriage"
+      ],
+      "sora": [
+        "give ride",
+        "grass"
+      ],
+      "nooibou": [
+        "will not be"
+      ]
+    },
+    "direct_en": "Inoré manilé fuk ókol nofaráibou ar honó biyaran sóram noóibou",
+    "guided_en": "Those agree give ride or grass will not be"
+  }
+]

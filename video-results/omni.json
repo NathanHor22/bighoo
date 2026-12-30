@@ -1,0 +1,247 @@
+[
+  {
+    "start": 1.216,
+    "end": 5.056,
+    "inference_ms": 477.2,
+    "omni": "ṭanḍil hodian fukoz zori odiannan tuañra hoi farone",
+    "exact_match": null
+  },
+  {
+    "start": 6.112,
+    "end": 10.912,
+    "inference_ms": 576.3,
+    "omni": "तान्दिलोर् फुकोकल् बिसि बिसि संरदित लबुलि सुके दहनज",
+    "exact_match": null
+  },
+  {
+    "start": 11.776,
+    "end": 19.968,
+    "inference_ms": 1052.6,
+    "omni": "fukin dase nako tun muko tun galo tun goliore gar bitore bari fesor maze dase jomizagu",
+    "exact_match": null
+  },
+  {
+    "start": 20.48,
+    "end": 24.288,
+    "inference_ms": 484.8,
+    "omni": "e fukin ezzonortu arezzonor hañse fara",
+    "exact_match": null
+  },
+  {
+    "start": 24.448,
+    "end": 31.808,
+    "inference_ms": 963.0,
+    "omni": "ekbar hañcile ekbar áíiccaile tuáñrar galottún nakotún kuṭhi-kuṭhi fukókkol bairo",
+    "exact_match": null
+  },
+  {
+    "start": 33.888,
+    "end": 46.784,
+    "inference_ms": 1865.5,
+    "omni": "zehon fuawaye acairar fukin dase maya foar muko made ciṛi hoiji maya foar muko tun fukin nakbai galbai goliore bari feco maze fukin saigioi",
+    "exact_match": null
+  },
+  {
+    "start": 49.024,
+    "end": 55.104,
+    "inference_ms": 829.9,
+    "omni": "raitomaze fukin bariore bishiogiogoi ito labuli mayahoawa biarim ogioi ahon",
+    "exact_match": null
+  },
+  {
+    "start": 56.96,
+    "end": 61.12,
+    "inference_ms": 578.9,
+    "omni": "تولے فوکین فارا میسال ایبر مکما سے فوک اسی",
+    "exact_match": null
+  },
+  {
+    "start": 61.28,
+    "end": 65.664,
+    "inference_ms": 606.4,
+    "omni": "baafe do jarar mayafoor mukutun fukin faaraye baaforatot",
+    "exact_match": null
+  },
+  {
+    "start": 66.912,
+    "end": 69.568,
+    "inference_ms": 361.7,
+    "omni": "তoই ফukষo দin nin জiniষঅকযloত যuno fara",
+    "exact_match": null
+  },
+  {
+    "start": 69.856,
+    "end": 72.992,
+    "inference_ms": 434.0,
+    "omni": "फon maയelo ye മatuനo फukfrgi",
+    "exact_match": null
+  },
+  {
+    "start": 75.648,
+    "end": 79.392,
+    "inference_ms": 532.2,
+    "omni": "maya hotun fukbariore bamarerio farai",
+    "exact_match": null
+  },
+  {
+    "start": 79.648,
+    "end": 82.56,
+    "inference_ms": 432.9,
+    "omni": "hoóddimbade goro gucitia barimi ogi",
+    "exact_match": null
+  },
+  {
+    "start": 84.096,
+    "end": 86.208,
+    "inference_ms": 347.8,
+    "omni": "sefo tuno fukin fara",
+    "exact_match": null
+  },
+  {
+    "start": 87.008,
+    "end": 92.128,
+    "inference_ms": 889.9,
+    "omni": "hoosor hombolokkolottunu fukin fara endila guri fukin fara",
+    "exact_match": null
+  },
+  {
+    "start": 92.576,
+    "end": 98.784,
+    "inference_ms": 1141.8,
+    "omni": "goro gushiti ókkolo tun fuk faraiore biarima ógiyoi itara oinna zonorio biarima gori falai fare",
+    "exact_match": null
+  },
+  {
+    "start": 99.68,
+    "end": 104.736,
+    "inference_ms": 688.2,
+    "omni": "fukor babute zanifari badi itara solafira azot hasolot boduli felai",
+    "exact_match": null
+  },
+  {
+    "start": 106.304,
+    "end": 111.104,
+    "inference_ms": 618.9,
+    "omni": "maiye gurabaiccar muk fusíballa alada sáp hoór estemal goré",
+    "exact_match": null
+  },
+  {
+    "start": 112.736,
+    "end": 116.96,
+    "inference_ms": 575.5,
+    "omni": "íbaye sábondiore hosuor hombol ókkolorió due",
+    "exact_match": null
+  },
+  {
+    "start": 117.056,
+    "end": 120.352,
+    "inference_ms": 465.1,
+    "omni": "roitommade fuadde belor gorome fuk more",
+    "exact_match": null
+  },
+  {
+    "start": 121.952,
+    "end": 125.12,
+    "inference_ms": 443.3,
+    "omni": "iya baafiyo sef falayte siciti fala",
+    "exact_match": null
+  },
+  {
+    "start": 125.216,
+    "end": 129.088,
+    "inference_ms": 521.2,
+    "omni": "maice zereni ki ar aura nogore ere sepala",
+    "exact_match": null
+  },
+  {
+    "start": 131.2,
+    "end": 134.88,
+    "inference_ms": 488.0,
+    "omni": "fukor babute zanifari addui falai bade mukfusi",
+    "exact_match": null
+  },
+  {
+    "start": 135.776,
+    "end": 138.4,
+    "inference_ms": 397.6,
+    "omni": "itala funomare fuk nafara",
+    "exact_match": null
+  },
+  {
+    "start": 138.496,
+    "end": 140.384,
+    "inference_ms": 271.4,
+    "omni": "ar cunomare fuknai",
+    "exact_match": null
+  },
+  {
+    "start": 141.696,
+    "end": 152.544,
+    "inference_ms": 1791.2,
+    "omni": "bafe biarimazor fóor mukdoribaadi átore sábondui dui fela nizor mukdoribar autu ítara ehón beggúne gonogonó tarár hátore duei",
+    "exact_match": null
+  },
+  {
+    "start": 152.64,
+    "end": 156.896,
+    "inference_ms": 762.4,
+    "omni": "itaalla itara tuun yana zuria biaramua bišiu homigi",
+    "exact_match": null
+  },
+  {
+    "start": 158.208,
+    "end": 175.136,
+    "inference_ms": 2642.6,
+    "omni": "berimafuawaie fukor baute zani fari bade ebola íte aicaile hañcile nakore mukore guridi italla mayafuarere fuk nafara mayafua tun goror maincorere fuk nafara itara solafira adot hásilot boduli felaiye",
+    "exact_match": null
+  },
+  {
+    "start": 175.36,
+    "end": 180.416,
+    "inference_ms": 778.9,
+    "omni": "itara zodi etorikamuzin solile ar manile biaramsaram noibu",
+    "exact_match": null
+  },
+  {
+    "start": 180.672,
+    "end": 184.032,
+    "inference_ms": 568.5,
+    "omni": "hancí lé ar añicelé nakoré mukóré guridiyo",
+    "exact_match": null
+  },
+  {
+    "start": 184.224,
+    "end": 187.2,
+    "inference_ms": 475.3,
+    "omni": "hátók্kolore sábondiyoré bicíbici gorí duiyo",
+    "exact_match": null
+  },
+  {
+    "start": 187.488,
+    "end": 190.272,
+    "inference_ms": 405.1,
+    "omni": "áñঁçaũra nogorode zagammare sefalayo",
+    "exact_match": null
+  },
+  {
+    "start": 190.464,
+    "end": 194.816,
+    "inference_ms": 599.5,
+    "omni": "শাতযামমাদে হমত একbার হচর সমভলঅক্যলরে দুইযঅ",
+    "exact_match": null
+  },
+  {
+    "start": 194.944,
+    "end": 197.76,
+    "inference_ms": 375.3,
+    "omni": "hamicha hombolokolore roitomare fuaddio",
+    "exact_match": null
+  },
+  {
+    "start": 199.104,
+    "end": 203.648,
+    "inference_ms": 630.5,
+    "omni": "inore manile fukokkol nofaraibo ar hono piaransaram noibo",
+    "exact_match": null
+  }
+]

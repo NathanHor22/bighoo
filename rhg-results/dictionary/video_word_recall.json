@@ -1,0 +1,146 @@
+[
+  {
+    "id": 66,
+    "source": "fari",
+    "reference": "able",
+    "count": 3,
+    "original": "Can't make it!",
+    "tuned": "able"
+  },
+  {
+    "id": 801,
+    "source": "honó",
+    "reference": "any",
+    "count": 1,
+    "original": "Honó",
+    "tuned": "some"
+  },
+  {
+    "id": 1776,
+    "source": "hombol",
+    "reference": "blanket",
+    "count": 4,
+    "original": "Balloons",
+    "tuned": "reward"
+  },
+  {
+    "id": 2028,
+    "source": "bái",
+    "reference": "brother",
+    "count": 1,
+    "original": "Babysitting",
+    "tuned": "father’s brother"
+  },
+  {
+    "id": 3242,
+    "source": "hámicá",
+    "reference": "constant",
+    "count": 1,
+    "original": "Hamiká",
+    "tuned": "regular"
+  },
+  {
+    "id": 3503,
+    "source": "gúri",
+    "reference": "cover",
+    "count": 2,
+    "original": "Güri",
+    "tuned": "fence"
+  },
+  {
+    "id": 6398,
+    "source": "adot",
+    "reference": "habit",
+    "count": 1,
+    "original": "Admittedly.",
+    "tuned": "habit"
+  },
+  {
+    "id": 6540,
+    "source": "íte",
+    "reference": "he",
+    "count": 1,
+    "original": "It's okay.",
+    "tuned": "he"
+  },
+  {
+    "id": 6840,
+    "source": "góror",
+    "reference": "household",
+    "count": 1,
+    "original": "Gorgeous mountains",
+    "tuned": "household"
+  },
+  {
+    "id": 6948,
+    "source": "zodi",
+    "reference": "if",
+    "count": 1,
+    "original": "If only",
+    "tuned": "if"
+  },
+  {
+    "id": 7667,
+    "source": "íbar",
+    "reference": "its",
+    "count": 1,
+    "original": "Ibar",
+    "tuned": "this time"
+  },
+  {
+    "id": 9443,
+    "source": "nak",
+    "reference": "nose",
+    "count": 1,
+    "original": "Nails",
+    "tuned": "nose"
+  },
+  {
+    "id": 9449,
+    "source": "nái",
+    "reference": "not",
+    "count": 1,
+    "original": "naïve",
+    "tuned": "no"
+  },
+  {
+    "id": 9733,
+    "source": "ekbar",
+    "reference": "once",
+    "count": 2,
+    "original": "Once upon a time",
+    "tuned": "once"
+  },
+  {
+    "id": 10233,
+    "source": "maincé",
+    "reference": "people",
+    "count": 1,
+    "original": "Mancé",
+    "tuned": "people"
+  },
+  {
+    "id": 13128,
+    "source": "sábon",
+    "reference": "soap",
+    "count": 1,
+    "original": "Sabon",
+    "tuned": "soap"
+  },
+  {
+    "id": 14135,
+    "source": "ítara",
+    "reference": "those",
+    "count": 5,
+    "original": "Itara",
+    "tuned": "they"
+  },
+  {
+    "id": 15489,
+    "source": "noóibou",
+    "reference": "will not be",
+    "count": 2,
+    "original": "Noobou",
+    "tuned": "will not be"
+  }
+]

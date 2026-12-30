@@ -1,0 +1,1794 @@
+[
+  {
+    "id": 7799,
+    "source": "kili",
+    "reference": "kidney",
+    "original": "Click on the green button.",
+    "tuned": "knife"
+  },
+  {
+    "id": 13575,
+    "source": "banawath",
+    "reference": "structure",
+    "original": "Banawat",
+    "tuned": "construct"
+  },
+  {
+    "id": 8487,
+    "source": "thíkraké",
+    "reference": "maintain",
+    "original": "Tigers",
+    "tuned": "maintained"
+  },
+  {
+    "id": 13136,
+    "source": "cómaji hásiyot",
+    "reference": "social status",
+    "original": "Comaji is under arrest.",
+    "tuned": "social status"
+  },
+  {
+    "id": 2552,
+    "source": "galsaba",
+    "reference": "cheek",
+    "original": "Galsaba",
+    "tuned": "gallbladder"
+  },
+  {
+    "id": 60,
+    "source": "hórafit modot gor",
+    "reference": "abet",
+    "original": "Help the sick.",
+    "tuned": "abuse"
+  },
+  {
+    "id": 9069,
+    "source": "nana",
+    "reference": "mother’s father",
+    "original": "Nana",
+    "tuned": "nana"
+  },
+  {
+    "id": 8057,
+    "source": "erizar",
+    "reference": "leaving",
+    "original": "Erizare",
+    "tuned": "leaving"
+  },
+  {
+    "id": 8220,
+    "source": "hódud",
+    "reference": "limit",
+    "original": "Hounds",
+    "tuned": "amount"
+  },
+  {
+    "id": 6644,
+    "source": "uncayi",
+    "reference": "height",
+    "original": "Uncai",
+    "tuned": "young woman"
+  },
+  {
+    "id": 7459,
+    "source": "cút",
+    "reference": "interest",
+    "original": "Cunt",
+    "tuned": "hundred"
+  },
+  {
+    "id": 4011,
+    "source": "loizai do",
+    "reference": "delivery",
+    "original": "Take it easy.",
+    "tuned": "carry"
+  },
+  {
+    "id": 7427,
+    "source": "maalum gorá",
+    "reference": "intent",
+    "original": "Customize the item",
+    "tuned": "identification"
+  },
+  {
+    "id": 6984,
+    "source": "mosóitot numás foradé manúic",
+    "reference": "imam",
+    "original": "Manufactured numbers are common in nature.",
+    "tuned": "classmate"
+  },
+  {
+    "id": 3397,
+    "source": "hosúrbon ó",
+    "reference": "convicted",
+    "original": "It's summer already.",
+    "tuned": "punish"
+  },
+  {
+    "id": 3484,
+    "source": "kuúrs",
+    "reference": "course",
+    "original": "Courtesy",
+    "tuned": "course"
+  },
+  {
+    "id": 8095,
+    "source": "lamba lamba",
+    "reference": "lengthy",
+    "original": "The tall, the tall.",
+    "tuned": "long"
+  },
+  {
+    "id": 3001,
+    "source": "manizadé",
+    "reference": "compliant",
+    "original": "Manizade",
+    "tuned": "manipulative"
+  },
+  {
+    "id": 13967,
+    "source": "TV",
+    "reference": "television",
+    "original": "TV",
+    "tuned": "TV"
+  },
+  {
+    "id": 8013,
+    "source": "sóñlouyá",
+    "reference": "leadership",
+    "original": "Sunflower seeds",
+    "tuned": "caregiver"
+  },
+  {
+    "id": 7664,
+    "source": "aithem",
+    "reference": "item",
+    "original": "Aimee",
+    "tuned": "appointment"
+  },
+  {
+    "id": 11510,
+    "source": "mocuwarade",
+    "reference": "recommend",
+    "original": "Muggles",
+    "tuned": "suggest"
+  },
+  {
+    "id": 10160,
+    "source": "Italir kókswé",
+    "reference": "pasta",
+    "original": "The Italian coke.",
+    "tuned": "Italian cuisine"
+  },
+  {
+    "id": 12742,
+    "source": "córom",
+    "reference": "shame",
+    "original": "Stepmom",
+    "tuned": "shame"
+  },
+  {
+    "id": 9098,
+    "source": "muúv gor",
+    "reference": "move",
+    "original": "Move along.",
+    "tuned": "move"
+  },
+  {
+    "id": 4841,
+    "source": "bolazuri gor",
+    "reference": "enforce",
+    "original": "Let's break up.",
+    "tuned": "enforce"
+  },
+  {
+    "id": 12516,
+    "source": "táani",
+    "reference": "second",
+    "original": "Taani",
+    "tuned": "taiwan"
+  },
+  {
+    "id": 11286,
+    "source": "lagar",
+    "reference": "putting",
+    "original": "Lagar",
+    "tuned": "laying"
+  },
+  {
+    "id": 2494,
+    "source": "kaáren or pawár",
+    "reference": "charge",
+    "original": "The horse or pawn",
+    "tuned": "charge"
+  },
+  {
+    "id": 4237,
+    "source": "háibar",
+    "reference": "dining",
+    "original": "Goosebumps",
+    "tuned": "once"
+  },
+  {
+    "id": 3645,
+    "source": "luçoon",
+    "reference": "crouching",
+    "original": "Lução",
+    "tuned": "looting"
+  },
+  {
+    "id": 2798,
+    "source": "ekdhoilla óde",
+    "reference": "cohesive",
+    "original": "It's the same age.",
+    "tuned": "consistent"
+  },
+  {
+    "id": 10175,
+    "source": "ruki",
+    "reference": "patient",
+    "original": "Handcuffs",
+    "tuned": "hand"
+  },
+  {
+    "id": 12565,
+    "source": "tuoya",
+    "reference": "seeker",
+    "original": "Voyeurism",
+    "tuned": "seeker"
+  },
+  {
+    "id": 1125,
+    "source": "ekkaththá gor",
+    "reference": "assemble",
+    "original": "Go for it one step at a time.",
+    "tuned": "assemble"
+  },
+  {
+    "id": 13104,
+    "source": "áf",
+    "reference": "snake",
+    "original": "Oops.",
+    "tuned": "evil"
+  },
+  {
+    "id": 6339,
+    "source": "boro ó",
+    "reference": "grow",
+    "original": "Boro",
+    "tuned": "increase"
+  },
+  {
+    "id": 10795,
+    "source": "peecgoróon",
+    "reference": "presentation",
+    "original": "Peggy's Day",
+    "tuned": "presentation"
+  },
+  {
+    "id": 12441,
+    "source": "cíñçaciththa gor",
+    "reference": "scatter",
+    "original": "Go to the gym.",
+    "tuned": "harass"
+  },
+  {
+    "id": 4889,
+    "source": "beétor goré",
+    "reference": "enhance",
+    "original": "Beetor",
+    "tuned": "improve"
+  },
+  {
+    "id": 9562,
+    "source": "sáf noó",
+    "reference": "obscured",
+    "original": "Noon is clear.",
+    "tuned": "unclear"
+  },
+  {
+    "id": 9670,
+    "source": "naras goréde",
+    "reference": "offensive",
+    "original": "Cheers to all that.",
+    "tuned": "offensive"
+  },
+  {
+    "id": 14736,
+    "source": "nomok háram",
+    "reference": "ungrateful",
+    "original": "Nomok is full of shit.",
+    "tuned": "impropriety"
+  },
+  {
+    "id": 5070,
+    "source": "cómborti",
+    "reference": "estates",
+    "original": "Commodore",
+    "tuned": "state"
+  },
+  {
+    "id": 12650,
+    "source": "alok gorá",
+    "reference": "separation",
+    "original": "Slow down!",
+    "tuned": "separation"
+  },
+  {
+    "id": 4095,
+    "source": "fissán",
+    "reference": "descendant",
+    "original": "Pissing",
+    "tuned": "back"
+  },
+  {
+    "id": 10600,
+    "source": "pozítiv",
+    "reference": "positive",
+    "original": "Positive.",
+    "tuned": "positive"
+  },
+  {
+    "id": 6678,
+    "source": "cáaijjo goróya",
+    "reference": "helper",
+    "original": "It's done now.",
+    "tuned": "caregiver"
+  },
+  {
+    "id": 12573,
+    "source": "tukça",
+    "reference": "segment",
+    "original": "Tucson",
+    "tuned": "cough"
+  },
+  {
+    "id": 4984,
+    "source": "foribac",
+    "reference": "environment",
+    "original": "Foribic",
+    "tuned": "reading"
+  },
+  {
+    "id": 4056,
+    "source": "foriyar uore aséde",
+    "reference": "dependent",
+    "original": "It's up to the author.",
+    "tuned": "superior"
+  },
+  {
+    "id": 6052,
+    "source": "húcidar",
+    "reference": "funny",
+    "original": "Gentlemen, please.",
+    "tuned": "highlighter"
+  },
+  {
+    "id": 8534,
+    "source": "kutta",
+    "reference": "male dog",
+    "original": "Cuttlefish",
+    "tuned": "dog"
+  },
+  {
+    "id": 2348,
+    "source": "kúci bana",
+    "reference": "celebration",
+    "original": "Just do it yourself.",
+    "tuned": "celebrate"
+  },
+  {
+    "id": 9720,
+    "source": "lukpal",
+    "reference": "ombudsman",
+    "original": "Archery",
+    "tuned": "clenching"
+  },
+  {
+    "id": 13576,
+    "source": "mehénnot goré",
+    "reference": "struggle",
+    "original": "By the way.",
+    "tuned": "praise"
+  },
+  {
+    "id": 1131,
+    "source": "monzurgoróon",
+    "reference": "assent",
+    "original": "Monsoon",
+    "tuned": "approval"
+  },
+  {
+    "id": 7656,
+    "source": "maalumat or teknoloji",
+    "reference": "IT",
+    "original": "Information or technology.",
+    "tuned": "information technology"
+  },
+  {
+    "id": 3438,
+    "source": "acanok moot óiyede",
+    "reference": "coronial",
+    "original": "Monkeys are dying.",
+    "tuned": "deceased"
+  },
+  {
+    "id": 15706,
+    "source": "Yéil sabí",
+    "reference": "Yale",
+    "original": "Yeil was killed.",
+    "tuned": "Yeil"
+  },
+  {
+    "id": 11775,
+    "source": "dhílade",
+    "reference": "relax",
+    "original": "Dilling",
+    "tuned": "delay"
+  },
+  {
+    "id": 11715,
+    "source": "kuwot foóñsóon",
+    "reference": "reinforcement",
+    "original": "The policeman.",
+    "tuned": "reinforcement"
+  },
+  {
+    "id": 14219,
+    "source": "gaar gusto",
+    "reference": "tissue",
+    "original": "The garage is leaking.",
+    "tuned": "throat"
+  },
+  {
+    "id": 1619,
+    "source": "sole",
+    "reference": "behave",
+    "original": "Sun",
+    "tuned": "move"
+  },
+  {
+    "id": 674,
+    "source": "cúuidá",
+    "reference": "amenities",
+    "original": "Ichida",
+    "tuned": "facility"
+  },
+  {
+    "id": 10632,
+    "source": "cómbob óifarede hótara ókkol",
+    "reference": "potential risks",
+    "original": "The monkey is related to the monkey.",
+    "tuned": "threats"
+  },
+  {
+    "id": 5025,
+    "source": "búzaféla",
+    "reference": "erase",
+    "original": "Beeswax",
+    "tuned": "erase"
+  },
+  {
+    "id": 10754,
+    "source": "báñra hoón",
+    "reference": "prejudice",
+    "original": "How old is the wind?",
+    "tuned": "corporal punishment"
+  },
+  {
+    "id": 8128,
+    "source": "ciñçí dhálede fethi",
+    "reference": "letter box",
+    "original": "The silence was deafening.",
+    "tuned": "chest"
+  },
+  {
+    "id": 4025,
+    "source": "dimukresi",
+    "reference": "democracy",
+    "original": "Dimukresi",
+    "tuned": "democracy"
+  },
+  {
+    "id": 14075,
+    "source": "iín",
+    "reference": "these",
+    "original": "That's it.",
+    "tuned": "those"
+  },
+  {
+    "id": 676,
+    "source": "Amerika",
+    "reference": "America",
+    "original": "The United States",
+    "tuned": "America"
+  },
+  {
+    "id": 1704,
+    "source": "dormianot",
+    "reference": "between",
+    "original": "Dormitory",
+    "tuned": "internment"
+  },
+  {
+    "id": 1371,
+    "source": "duré ták",
+    "reference": "avert",
+    "original": "The distance is too great.",
+    "tuned": "stay away"
+  },
+  {
+    "id": 3782,
+    "source": "caakkuru",
+    "reference": "cycle",
+    "original": "Cocktails",
+    "tuned": "cake cake"
+  },
+  {
+    "id": 13862,
+    "source": "nezami",
+    "reference": "systematic",
+    "original": "Nezami",
+    "tuned": "systematic"
+  },
+  {
+    "id": 11422,
+    "source": "sóiyimanilo",
+    "reference": "ratify",
+    "original": "Soybean",
+    "tuned": "correct"
+  },
+  {
+    "id": 4990,
+    "source": "kíalgorá giye",
+    "reference": "envisaged",
+    "original": "The caller left.",
+    "tuned": "counted"
+  },
+  {
+    "id": 13872,
+    "source": "thebíl",
+    "reference": "table",
+    "original": "Table tennis",
+    "tuned": "table"
+  },
+  {
+    "id": 11126,
+    "source": "zuu goríde",
+    "reference": "provide",
+    "original": "Sweepstakes",
+    "tuned": "provide"
+  },
+  {
+    "id": 1295,
+    "source": "hísabgor",
+    "reference": "audit",
+    "original": "Believing",
+    "tuned": "account"
+  },
+  {
+    "id": 10852,
+    "source": "foóilat",
+    "reference": "primarily",
+    "original": "Policeman",
+    "tuned": "release"
+  },
+  {
+    "id": 15354,
+    "source": "suwagót he",
+    "reference": "welcome",
+    "original": "He's in the pool.",
+    "tuned": "welcome"
+  },
+  {
+    "id": 8701,
+    "source": "elakar boro",
+    "reference": "mayor",
+    "original": "It's snowing all year round.",
+    "tuned": "mayor"
+  },
+  {
+    "id": 12252,
+    "source": "kamrá",
+    "reference": "room",
+    "original": "Room type",
+    "tuned": "room"
+  },
+  {
+    "id": 14703,
+    "source": "cácfenthar",
+    "reference": "underwear",
+    "original": "Campfires",
+    "tuned": "calendar"
+  },
+  {
+    "id": 15311,
+    "source": "mucár zal banoya",
+    "reference": "weber",
+    "original": "The butcher's room was built.",
+    "tuned": "mason"
+  },
+  {
+    "id": 6310,
+    "source": "lussan",
+    "reference": "grievance",
+    "original": "Lussan",
+    "tuned": "pass"
+  },
+  {
+    "id": 8367,
+    "source": "hóñc",
+    "reference": "loose",
+    "original": "Goosebumps",
+    "tuned": "hole"
+  },
+  {
+    "id": 35,
+    "source": "eridái ai",
+    "reference": "abandon",
+    "original": "Let's go!",
+    "tuned": "release"
+  },
+  {
+    "id": 2660,
+    "source": "fakkái soloon",
+    "reference": "circulation",
+    "original": "The cops are on the move.",
+    "tuned": "conduct"
+  },
+  {
+    "id": 8218,
+    "source": "hód",
+    "reference": "limit",
+    "original": "Hôd",
+    "tuned": "head"
+  },
+  {
+    "id": 2365,
+    "source": "santigreidh",
+    "reference": "centigrade",
+    "original": "Saints",
+    "tuned": "centripetal"
+  },
+  {
+    "id": 100,
+    "source": "zulúm goré",
+    "reference": "abuse",
+    "original": "Violence is violence.",
+    "tuned": "abuse"
+  },
+  {
+    "id": 8130,
+    "source": "tonzimi hédh",
+    "reference": "letterhead",
+    "original": "Tons of noise.",
+    "tuned": "letterhead"
+  },
+  {
+    "id": 8418,
+    "source": "niso",
+    "reference": "low",
+    "original": "Low",
+    "tuned": "low"
+  },
+  {
+    "id": 4371,
+    "source": "kusail gor",
+    "reference": "disturb",
+    "original": "Try it.",
+    "tuned": "disturb"
+  },
+  {
+    "id": 7853,
+    "source": "zaner",
+    "reference": "knowing",
+    "original": "Zaner",
+    "tuned": "knowing"
+  },
+  {
+    "id": 15793,
+    "source": "oñnoráre",
+    "reference": "you",
+    "original": "Onnár",
+    "tuned": "you"
+  },
+  {
+    "id": 10142,
+    "source": "dhiñyar",
+    "reference": "passing",
+    "original": "Dinars",
+    "tuned": "tooth"
+  },
+  {
+    "id": 6011,
+    "source": "na ummit óiye",
+    "reference": "frustrated",
+    "original": "The hope is gone.",
+    "tuned": "despaired"
+  },
+  {
+    "id": 2501,
+    "source": "caáj goijjé",
+    "reference": "charged",
+    "original": "It hurts.",
+    "tuned": "chanted"
+  },
+  {
+    "id": 11868,
+    "source": "hótha",
+    "reference": "remove",
+    "original": "Homestays",
+    "tuned": "country"
+  },
+  {
+    "id": 3096,
+    "source": "etemám goijjé",
+    "reference": "conducted",
+    "original": "Emmett did.",
+    "tuned": "sustained"
+  },
+  {
+    "id": 7136,
+    "source": "cámilgorágiye",
+    "reference": "included",
+    "original": "Camilgé",
+    "tuned": "included"
+  },
+  {
+    "id": 12783,
+    "source": "janwar soraiyé",
+    "reference": "shepherded",
+    "original": "Gentlemen, please.",
+    "tuned": "farmed"
+  },
+  {
+    "id": 314,
+    "source": "lagerdé édun",
+    "reference": "adequate",
+    "original": "It looks like one.",
+    "tuned": "similar"
+  },
+  {
+    "id": 1533,
+    "source": "gaadúoni gaála",
+    "reference": "bathtub",
+    "original": "The castle was built.",
+    "tuned": "gallbladder"
+  },
+  {
+    "id": 469,
+    "source": "ejénsi",
+    "reference": "agency",
+    "original": "Self-evident",
+    "tuned": "agency"
+  },
+  {
+    "id": 12156,
+    "source": "duré tákibellá",
+    "reference": "rid",
+    "original": "The distance is too great.",
+    "tuned": "to live remotely"
+  },
+  {
+    "id": 3098,
+    "source": "goróon",
+    "reference": "conducting",
+    "original": "Goron",
+    "tuned": "handling"
+  },
+  {
+    "id": 2601,
+    "source": "gurahale",
+    "reference": "childhood",
+    "original": "Goosebumps",
+    "tuned": "ran away"
+  },
+  {
+    "id": 9111,
+    "source": "larasara",
+    "reference": "movement",
+    "original": "Larasara",
+    "tuned": "offensive"
+  },
+  {
+    "id": 11154,
+    "source": "entezam goríder",
+    "reference": "providing",
+    "original": "I'm waiting.",
+    "tuned": "managing"
+  },
+  {
+    "id": 10016,
+    "source": "hoñra",
+    "reference": "pain",
+    "original": "Honey is sweet.",
+    "tuned": "torture"
+  },
+  {
+    "id": 5147,
+    "source": "ebbre borabor",
+    "reference": "exact",
+    "original": "It's better now than usual.",
+    "tuned": "corresponding"
+  },
+  {
+    "id": 4442,
+    "source": "dhaból",
+    "reference": "double",
+    "original": "Goosebumps",
+    "tuned": "double"
+  },
+  {
+    "id": 7740,
+    "source": "zámaroya",
+    "reference": "jumper",
+    "original": "Zamaroya",
+    "tuned": "jumper"
+  },
+  {
+    "id": 8976,
+    "source": "gundhar zák",
+    "reference": "mob",
+    "original": "The gangster is a bitch.",
+    "tuned": "gang"
+  },
+  {
+    "id": 3795,
+    "source": "dhahaith",
+    "reference": "dacoit",
+    "original": "Dahiti",
+    "tuned": "diet"
+  },
+  {
+    "id": 4655,
+    "source": "asór goréde",
+    "reference": "effective",
+    "original": "Aries do it.",
+    "tuned": "aggressive"
+  },
+  {
+    "id": 977,
+    "source": "matamatido",
+    "reference": "argue",
+    "original": "Mathematized",
+    "tuned": "assessment"
+  },
+  {
+    "id": 12392,
+    "source": "ficcá",
+    "reference": "sauce",
+    "original": "Ficca",
+    "tuned": "whip"
+  },
+  {
+    "id": 11549,
+    "source": "lekí er",
+    "reference": "record",
+    "original": "Here's the tape.",
+    "tuned": "record"
+  },
+  {
+    "id": 9484,
+    "source": "ót goijjé",
+    "reference": "noticed",
+    "original": "Let's go.",
+    "tuned": "done"
+  },
+  {
+    "id": 392,
+    "source": "lafóttáka",
+    "reference": "advantage",
+    "original": "Lafottáka",
+    "tuned": "adversarial"
+  },
+  {
+    "id": 14882,
+    "source": "thoóni",
+    "reference": "urban",
+    "original": "Toni",
+    "tuned": "city"
+  },
+  {
+    "id": 15236,
+    "source": "húñciar goijjé",
+    "reference": "warned",
+    "original": "The joke was made.",
+    "tuned": "vacated"
+  },
+  {
+    "id": 2271,
+    "source": "gondanar cáa rok",
+    "reference": "carotid",
+    "original": "The rules are rules.",
+    "tuned": "skirt"
+  },
+  {
+    "id": 11325,
+    "source": "rani",
+    "reference": "queen",
+    "original": "Rani",
+    "tuned": "queen"
+  },
+  {
+    "id": 11686,
+    "source": "hámica goréde",
+    "reference": "regular",
+    "original": "The problem is solved.",
+    "tuned": "dynamic"
+  },
+  {
+    "id": 2028,
+    "source": "bái",
+    "reference": "brother",
+    "original": "Babysitting",
+    "tuned": "father’s brother"
+  },
+  {
+    "id": 7219,
+    "source": "icára goijjé",
+    "reference": "indicated",
+    "original": "That's it.",
+    "tuned": "expressed"
+  },
+  {
+    "id": 8908,
+    "source": "miçi kúñdi neeloon",
+    "reference": "mining",
+    "original": "Don't mix well.",
+    "tuned": "simulation"
+  },
+  {
+    "id": 10449,
+    "source": "soliborliís",
+    "reference": "playlist",
+    "original": "Soliborís",
+    "tuned": "maintenance"
+  },
+  {
+    "id": 498,
+    "source": "raazió",
+    "reference": "agree",
+    "original": "Radiation",
+    "tuned": "opinion"
+  },
+  {
+    "id": 5633,
+    "source": "fílim gorá giye",
+    "reference": "filmed",
+    "original": "The movie went viral.",
+    "tuned": "filmed"
+  },
+  {
+    "id": 10668,
+    "source": "worjis goijjé",
+    "reference": "practised",
+    "original": "The war is over.",
+    "tuned": "practiced"
+  },
+  {
+    "id": 3868,
+    "source": "tarík óla",
+    "reference": "dated",
+    "original": "Meals are served according to schedule.",
+    "tuned": "dated"
+  },
+  {
+    "id": 3587,
+    "source": "kríkéth kélah",
+    "reference": "cricket",
+    "original": "The cricket is playing.",
+    "tuned": "cricket"
+  },
+  {
+    "id": 14376,
+    "source": "thréin gor",
+    "reference": "train",
+    "original": "Train up.",
+    "tuned": "train"
+  },
+  {
+    "id": 14474,
+    "source": "férokbazi",
+    "reference": "trick",
+    "original": "Featherweight",
+    "tuned": "religious"
+  },
+  {
+    "id": 6186,
+    "source": "uormikká za",
+    "reference": "go up",
+    "original": "The clock strikes the right direction.",
+    "tuned": "go up"
+  },
+  {
+    "id": 13579,
+    "source": "jihádgoré",
+    "reference": "struggle",
+    "original": "Jihadists",
+    "tuned": "strive"
+  },
+  {
+    "id": 13558,
+    "source": "fúñta ókkol",
+    "reference": "strings",
+    "original": "The wind is blowing at an incredible speed.",
+    "tuned": "earphones"
+  },
+  {
+    "id": 4488,
+    "source": "fúijjé",
+    "reference": "drilled",
+    "original": "Fujije",
+    "tuned": "punched"
+  },
+  {
+    "id": 1823,
+    "source": "jisím óla",
+    "reference": "bodied",
+    "original": "The body's got to be washed.",
+    "tuned": "physically"
+  },
+  {
+    "id": 10864,
+    "source": "eskulor boro",
+    "reference": "principal",
+    "original": "The school is boring.",
+    "tuned": "school district"
+  },
+  {
+    "id": 3291,
+    "source": "taalukgorá",
+    "reference": "contact",
+    "original": "Taalukgorá",
+    "tuned": "relationship"
+  },
+  {
+    "id": 11954,
+    "source": "abad goróon",
+    "reference": "resettlement",
+    "original": "The century is over.",
+    "tuned": "settlement"
+  },
+  {
+    "id": 9453,
+    "source": "cáda boói",
+    "reference": "notebook",
+    "original": "Who's up?",
+    "tuned": "minor"
+  },
+  {
+    "id": 9602,
+    "source": "émouka",
+    "reference": "occasion",
+    "original": "Emoticons",
+    "tuned": "occasion"
+  },
+  {
+    "id": 13327,
+    "source": "kofil",
+    "reference": "sponsor",
+    "original": "Cophile",
+    "tuned": "chapel"
+  },
+  {
+    "id": 13179,
+    "source": "honó dhoilla",
+    "reference": "somewhat",
+    "original": "It's hard work.",
+    "tuned": "somewhat"
+  },
+  {
+    "id": 4349,
+    "source": "aládorja",
+    "reference": "distinction",
+    "original": "Cheers!",
+    "tuned": "adjutant"
+  },
+  {
+    "id": 947,
+    "source": "hañsé háicca gorí",
+    "reference": "approximately",
+    "original": "Laughing is funny.",
+    "tuned": "gradually"
+  },
+  {
+    "id": 15069,
+    "source": "mozulum",
+    "reference": "victim",
+    "original": "Mozul",
+    "tuned": "agreement"
+  },
+  {
+    "id": 1132,
+    "source": "kobulgoróon",
+    "reference": "assent",
+    "original": "Kobulgorón",
+    "tuned": "acceptance"
+  },
+  {
+    "id": 8123,
+    "source": "okkór",
+    "reference": "letter",
+    "original": "Occurrence",
+    "tuned": "occupier"
+  },
+  {
+    "id": 2825,
+    "source": "dolagorá",
+    "reference": "collection",
+    "original": "Dolagorá",
+    "tuned": "gathering"
+  },
+  {
+    "id": 8936,
+    "source": "golot hóbor",
+    "reference": "misinformation",
+    "original": "Mistakes are made of gold.",
+    "tuned": "misinformation"
+  },
+  {
+    "id": 8926,
+    "source": "gura hosúri",
+    "reference": "misdemeanour",
+    "original": "The pigeon is lying.",
+    "tuned": "criminal"
+  },
+  {
+    "id": 4450,
+    "source": "tolat",
+    "reference": "down",
+    "original": "Tolat",
+    "tuned": "toll"
+  },
+  {
+    "id": 1986,
+    "source": "niáñclo",
+    "reference": "breathe",
+    "original": "Niño",
+    "tuned": "silence"
+  },
+  {
+    "id": 11315,
+    "source": "jógaça gor",
+    "reference": "quarrel",
+    "original": "Yoga is important.",
+    "tuned": "practise"
+  },
+  {
+    "id": 10860,
+    "source": "azom",
+    "reference": "prime",
+    "original": "Zoom in!",
+    "tuned": "azom"
+  },
+  {
+    "id": 9902,
+    "source": "fólizoon",
+    "reference": "outbreak",
+    "original": "Polizoon",
+    "tuned": "processing"
+  },
+  {
+    "id": 5817,
+    "source": "hánar faththi",
+    "reference": "food container",
+    "original": "The water's getting dirty.",
+    "tuned": "food container"
+  },
+  {
+    "id": 8756,
+    "source": "dolaúwa",
+    "reference": "meeting",
+    "original": "Dolaúwa",
+    "tuned": "meeting"
+  },
+  {
+    "id": 1782,
+    "source": "duwa de",
+    "reference": "bless",
+    "original": "Two Deacon",
+    "tuned": "pray"
+  },
+  {
+    "id": 12399,
+    "source": "súsij",
+    "reference": "sausage",
+    "original": "Susie",
+    "tuned": "tissue"
+  },
+  {
+    "id": 10481,
+    "source": "luçifélar",
+    "reference": "plundering",
+    "original": "Lucifers",
+    "tuned": "looting"
+  },
+  {
+    "id": 3460,
+    "source": "konsil",
+    "reference": "council",
+    "original": "The Council",
+    "tuned": "council"
+  },
+  {
+    "id": 8773,
+    "source": "yaadgar",
+    "reference": "memorable",
+    "original": "Yadgar",
+    "tuned": "tradition"
+  },
+  {
+    "id": 14812,
+    "source": "becan",
+    "reference": "unrest",
+    "original": "Becan",
+    "tuned": "innocent"
+  },
+  {
+    "id": 5717,
+    "source": "zafanimas",
+    "reference": "fish-Japan",
+    "original": "Zafanimas",
+    "tuned": "zafanimas"
+  },
+  {
+    "id": 4546,
+    "source": "dúl",
+    "reference": "dust",
+    "original": "Dul",
+    "tuned": "dust"
+  },
+  {
+    "id": 6946,
+    "source": "bút fuñza",
+    "reference": "idolatry",
+    "original": "The foot is soft.",
+    "tuned": "pillowcase"
+  },
+  {
+    "id": 4361,
+    "source": "frecan óiyede",
+    "reference": "distressed",
+    "original": "The milling machine is finished.",
+    "tuned": "stressed"
+  },
+  {
+    "id": 5263,
+    "source": "toratori goráide",
+    "reference": "expedite",
+    "original": "Tortoise wiper",
+    "tuned": "expedite"
+  },
+  {
+    "id": 5509,
+    "source": "ehésan",
+    "reference": "favour",
+    "original": "Ehsaan",
+    "tuned": "here"
+  },
+  {
+    "id": 11985,
+    "source": "maame hótom goré",
+    "reference": "resolve",
+    "original": "My mother's coughing.",
+    "tuned": "resolve"
+  },
+  {
+    "id": 2809,
+    "source": "thándha faní",
+    "reference": "cold water",
+    "original": "Bottle of water",
+    "tuned": "fresh water"
+  },
+  {
+    "id": 12970,
+    "source": "zuhám",
+    "reference": "sinus",
+    "original": "Zuhām",
+    "tuned": "chuham"
+  },
+  {
+    "id": 8646,
+    "source": "haçahaçi",
+    "reference": "massacre",
+    "original": "Hajj",
+    "tuned": "wasteful"
+  },
+  {
+    "id": 12959,
+    "source": "gana goóuya",
+    "reference": "singer",
+    "original": "The song is sung.",
+    "tuned": "singer"
+  },
+  {
+    "id": 2749,
+    "source": "gura ácfatal",
+    "reference": "clinic",
+    "original": "It's bittersweet.",
+    "tuned": "minor"
+  },
+  {
+    "id": 8849,
+    "source": "maikrusulá",
+    "reference": "microwave",
+    "original": "Macross",
+    "tuned": "microstructure"
+  },
+  {
+    "id": 14865,
+    "source": "uncá gor",
+    "reference": "uplift",
+    "original": "Uncá gor",
+    "tuned": "divide"
+  },
+  {
+    "id": 3816,
+    "source": "hóraf óigiyói",
+    "reference": "damaged",
+    "original": "The snow is starting to show.",
+    "tuned": "injured"
+  },
+  {
+    "id": 13555,
+    "source": "hórotal gorér",
+    "reference": "striking",
+    "original": "The grass dries up.",
+    "tuned": "interrupting"
+  },
+  {
+    "id": 14342,
+    "source": "toóila",
+    "reference": "towel",
+    "original": "Tøyøyøyøyøyøyøy�",
+    "tuned": "towel"
+  },
+  {
+    "id": 15167,
+    "source": "sobór goré",
+    "reference": "wait",
+    "original": "Soprano",
+    "tuned": "wait"
+  },
+  {
+    "id": 7285,
+    "source": "futh",
+    "reference": "ingredient",
+    "original": "Foot",
+    "tuned": "foot"
+  },
+  {
+    "id": 13395,
+    "source": "cúru gorágiye",
+    "reference": "started",
+    "original": "The cow ran away.",
+    "tuned": "initiated"
+  },
+  {
+    "id": 13162,
+    "source": "doró jiníc",
+    "reference": "solid",
+    "original": "It's tough, too.",
+    "tuned": "solid"
+  },
+  {
+    "id": 10771,
+    "source": "daktoror habos",
+    "reference": "prescription",
+    "original": "The doctor's note.",
+    "tuned": "doctor's prescription"
+  },
+  {
+    "id": 2188,
+    "source": "ummitwar",
+    "reference": "candidate",
+    "original": "Hope is enough.",
+    "tuned": "hopeful"
+  },
+  {
+    "id": 5053,
+    "source": "laazimi",
+    "reference": "essential",
+    "original": "Lazim",
+    "tuned": "mandatory"
+  },
+  {
+    "id": 10584,
+    "source": "mouka loiyé",
+    "reference": "positioned",
+    "original": "With a smile.",
+    "tuned": "proposed"
+  },
+  {
+    "id": 426,
+    "source": "hotá ókkol",
+    "reference": "affair",
+    "original": "Tell me what's going on.",
+    "tuned": "speakers"
+  },
+  {
+    "id": 14327,
+    "source": "toziyadiyé",
+    "reference": "tortured",
+    "original": "Cheers, cheers!",
+    "tuned": "sustained"
+  },
+  {
+    "id": 2627,
+    "source": "cuúz gorér",
+    "reference": "choosing",
+    "original": "The knife is moving.",
+    "tuned": "choosing"
+  },
+  {
+    "id": 14414,
+    "source": "aázar bebastá",
+    "reference": "transport",
+    "original": "It's cheap.",
+    "tuned": "discussion"
+  },
+  {
+    "id": 3745,
+    "source": "fonnár forugram",
+    "reference": "curriculum",
+    "original": "The study forum.",
+    "tuned": "programme"
+  },
+  {
+    "id": 14931,
+    "source": "códoran hísafe",
+    "reference": "usually",
+    "original": "The code is clear.",
+    "tuned": "moderately"
+  },
+  {
+    "id": 15646,
+    "source": "frecanola",
+    "reference": "worrying",
+    "original": "Frecanola",
+    "tuned": "nervous"
+  },
+  {
+    "id": 6921,
+    "source": "aññí",
+    "reference": "I",
+    "original": "Añí",
+    "tuned": "I am"
+  },
+  {
+    "id": 15503,
+    "source": "zita",
+    "reference": "win",
+    "original": "Zita",
+    "tuned": "win"
+  },
+  {
+    "id": 14108,
+    "source": "fanír tirác laiggéde",
+    "reference": "thirsty",
+    "original": "The wind is blowing at an incredible speed.",
+    "tuned": "tyrannical"
+  },
+  {
+    "id": 11669,
+    "source": "dahálagor",
+    "reference": "register",
+    "original": "Goosebumps",
+    "tuned": "move"
+  },
+  {
+    "id": 9583,
+    "source": "kíal gorér",
+    "reference": "observing",
+    "original": "The ball is rolling.",
+    "tuned": "noting"
+  },
+  {
+    "id": 354,
+    "source": "nal gorágiye",
+    "reference": "administered",
+    "original": "The river rushes.",
+    "tuned": "channeled"
+  },
+  {
+    "id": 3963,
+    "source": "mur",
+    "reference": "deep",
+    "original": "Wall",
+    "tuned": "wall"
+  },
+  {
+    "id": 2644,
+    "source": "giriza",
+    "reference": "church",
+    "original": "Church",
+    "tuned": "church"
+  },
+  {
+    "id": 14688,
+    "source": "zimma loi",
+    "reference": "undertake",
+    "original": "Zimma",
+    "tuned": "responsible"
+  },
+  {
+    "id": 13643,
+    "source": "kefáya gorí",
+    "reference": "substantially",
+    "original": "The party is over.",
+    "tuned": "deliberately"
+  },
+  {
+    "id": 4262,
+    "source": "sáta óla",
+    "reference": "dirty",
+    "original": "Eat sata.",
+    "tuned": "contented"
+  },
+  {
+    "id": 3644,
+    "source": "luçer",
+    "reference": "crouching",
+    "original": "Luçer",
+    "tuned": "opening"
+  },
+  {
+    "id": 15863,
+    "source": "zoráido",
+    "reference": "zap",
+    "original": "Zháïdo",
+    "tuned": "destroy"
+  },
+  {
+    "id": 4640,
+    "source": "edhithar",
+    "reference": "editor",
+    "original": "Edith's",
+    "tuned": "editor"
+  },
+  {
+    "id": 10421,
+    "source": "flan",
+    "reference": "plan",
+    "original": "Flannery",
+    "tuned": "plan"
+  },
+  {
+    "id": 3026,
+    "source": "buzíbar kaabel dé",
+    "reference": "comprehension",
+    "original": "There's no such thing as a compass.",
+    "tuned": "unambiguous"
+  },
+  {
+    "id": 3170,
+    "source": "húñc",
+    "reference": "consciousness",
+    "original": "Hungry.",
+    "tuned": "smoke"
+  },
+  {
+    "id": 15842,
+    "source": "Yuguslaviar dec",
+    "reference": "Yugoslavia",
+    "original": "Yugoslavian Dec.",
+    "tuned": "Yugoslavia"
+  },
+  {
+    "id": 6515,
+    "source": "talborabor",
+    "reference": "harmonious",
+    "original": "Talborabor",
+    "tuned": "information"
+  },
+  {
+    "id": 5231,
+    "source": "moojud aséde",
+    "reference": "existing",
+    "original": "The mood is normal.",
+    "tuned": "existing"
+  },
+  {
+    "id": 9886,
+    "source": "Oskar",
+    "reference": "Oscar",
+    "original": "Oscar",
+    "tuned": "Oscar"
+  },
+  {
+    "id": 13095,
+    "source": "cígoth hóon",
+    "reference": "smoke",
+    "original": "Chigothoon",
+    "tuned": "cigarette smoking"
+  },
+  {
+    "id": 8580,
+    "source": "solafíra",
+    "reference": "manner",
+    "original": "Salafíra",
+    "tuned": "rescue"
+  },
+  {
+    "id": 474,
+    "source": "dosturakar",
+    "reference": "agenda",
+    "original": "Friendship is mutual.",
+    "tuned": "culture"
+  },
+  {
+    "id": 7038,
+    "source": "ahámiyot gorí",
+    "reference": "importantly",
+    "original": "Do the math.",
+    "tuned": "importantly"
+  },
+  {
+    "id": 10397,
+    "source": "fáik",
+    "reference": "pipe",
+    "original": "Páik",
+    "tuned": "phial"
+  },
+  {
+    "id": 14377,
+    "source": "threnín diyé",
+    "reference": "trained",
+    "original": "Trained.",
+    "tuned": "trained"
+  },
+  {
+    "id": 6894,
+    "source": "lak",
+    "reference": "hundred thousand",
+    "original": "Lak",
+    "tuned": "milk"
+  },
+  {
+    "id": 9744,
+    "source": "dekóya",
+    "reference": "one who sees",
+    "original": "Decoy",
+    "tuned": "viewer"
+  },
+  {
+    "id": 7349,
+    "source": "fíthin",
+    "reference": "installation",
+    "original": "Dolls",
+    "tuned": "pin"
+  },
+  {
+    "id": 15166,
+    "source": "soñi táke",
+    "reference": "wait",
+    "original": "Keep it real.",
+    "tuned": "wait"
+  },
+  {
+    "id": 10295,
+    "source": "parmít",
+    "reference": "permit",
+    "original": "Parmesan cheese",
+    "tuned": "permit"
+  },
+  {
+    "id": 8421,
+    "source": "gaar precar hom",
+    "reference": "Low blood pressure",
+    "original": "The station is crowded.",
+    "tuned": "Low blood pressure"
+  },
+  {
+    "id": 13322,
+    "source": "aladá gor",
+    "reference": "split",
+    "original": "Add salt",
+    "tuned": "separate"
+  },
+  {
+    "id": 14244,
+    "source": "cúarólla",
+    "reference": "to ensure",
+    "original": "Cuaïlla",
+    "tuned": "to protect"
+  },
+  {
+    "id": 222,
+    "source": "ekararnama",
+    "reference": "acknowledgement",
+    "original": "Ekaranama",
+    "tuned": "appointment"
+  },
+  {
+    "id": 13915,
+    "source": "targéth",
+    "reference": "target",
+    "original": "Targéth",
+    "tuned": "target"
+  },
+  {
+    "id": 6731,
+    "source": "foórgor",
+    "reference": "highlight",
+    "original": "Foörgor",
+    "tuned": "highlight"
+  },
+  {
+    "id": 7870,
+    "source": "Kuwéit dec",
+    "reference": "Kuwait",
+    "original": "The cook is Dec.",
+    "tuned": "Kuwait"
+  },
+  {
+    "id": 1573,
+    "source": "húb",
+    "reference": "beautiful",
+    "original": "Hubbes",
+    "tuned": "hub"
+  },
+  {
+    "id": 13908,
+    "source": "riíl",
+    "reference": "tape",
+    "original": "Ríil",
+    "tuned": "ruler"
+  },
+  {
+    "id": 12782,
+    "source": "soraiyé",
+    "reference": "shepherded",
+    "original": "Soraya.",
+    "tuned": "guided"
+  },
+  {
+    "id": 967,
+    "source": "dil or zoo",
+    "reference": "ardour",
+    "original": "Dil or zoo",
+    "tuned": "zoo"
+  },
+  {
+    "id": 7669,
+    "source": "yían húde",
+    "reference": "itself",
+    "original": "It's raining!",
+    "tuned": "it is"
+  },
+  {
+    "id": 15127,
+    "source": "bicí bodolifaredé",
+    "reference": "volatile",
+    "original": "Alternating drums",
+    "tuned": "variable"
+  },
+  {
+    "id": 10879,
+    "source": "kimoti",
+    "reference": "prised",
+    "original": "Kimoti",
+    "tuned": "quantity"
+  },
+  {
+    "id": 11479,
+    "source": "gosífaiyé",
+    "reference": "received",
+    "original": "Conspiracy",
+    "tuned": "received"
+  },
+  {
+    "id": 14189,
+    "source": "bír",
+    "reference": "tight",
+    "original": "Horseshoe",
+    "tuned": "beard"
+  },
+  {
+    "id": 9845,
+    "source": "tortif",
+    "reference": "order",
+    "original": "Tortile",
+    "tuned": "tortoise"
+  }
+]

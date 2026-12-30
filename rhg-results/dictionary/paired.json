@@ -1,0 +1,19 @@
+{
+  "seed": 741,
+  "replicates": 2000,
+  "unit": "held-out sentence pair",
+  "chrf++": {
+    "difference": 0.537,
+    "percentile_95_interval": [
+      -0.321,
+      1.405
+    ]
+  },
+  "bleu": {
+    "difference": 0.336,
+    "percentile_95_interval": [
+      -0.885,
+      1.375
+    ]
+  }
+}

@@ -1,0 +1,608 @@
+{
+  "config": {
+    "model": "translategemma-4b-it.Q4_K_M.gguf",
+    "sha256": "81200d03e843d2ec1ece6eeafe7d13cb6e5211e1fcd336ade55790b683a08330",
+    "server": "vk-b13813",
+    "gpu_layers": 99,
+    "mms_sha256": "6eeafe1c3f006dacc0782a9edcbd6a1814a32c5c7edfc0f3556c8e0bf81dc564",
+    "template": "<start_of_turn>user\nYou are a professional Rohingya (Latin script) (rhg-Latn) to English (en) translator. Your goal is to accurately convey the meaning and nuances of the original Rohingya (Latin script) text while adhering to English grammar, vocabulary, and cultural sensitivities.\nProduce only the English translation, without any additional explanations or commentary. Please translate the following Rohingya (Latin script) text into English:\n\n\n{text}<end_of_turn>\n<start_of_turn>model\n"
+  },
+  "predictions": [
+    {
+      "window": 1,
+      "start": 1.216,
+      "end": 5.056,
+      "source": "thandil hodíyan fukór zóriya óde anan tuáñra hoóifaróne",
+      "english": "The poor people of this village are suffering from a severe lack of food.",
+      "ms": 288.5,
+      "stop": "eos",
+      "tokens": 16
+    },
+    {
+      "window": 2,
+      "start": 6.112,
+      "end": 10.912,
+      "source": "thándilór fuk ókol bicí-bicí cóñço di ítala bóli suké dahá noza",
+      "english": "The main reason for the decline in the number of Rohingya refugees in Italy is",
+      "ms": 271.2,
+      "stop": "eos",
+      "tokens": 16
+    },
+    {
+      "window": 3,
+      "start": 11.776,
+      "end": 19.968,
+      "source": "fúkin dásé nakotún mukótún galotún góliyoré gar bítore barí fécor mazezasé zomi zagoi",
+      "english": "The beautiful, colorful fish swam gracefully in the clear water.",
+      "ms": 259.1,
+      "stop": "eos",
+      "tokens": 13
+    },
+    {
+      "window": 4,
+      "start": 20.48,
+      "end": 24.288,
+      "source": "é fukín ekzonotú arezonor hañsé fara",
+      "english": "I think this is a misunderstanding",
+      "ms": 212.8,
+      "stop": "eos",
+      "tokens": 8
+    },
+    {
+      "window": 5,
+      "start": 24.448,
+      "end": 31.808,
+      "source": "ekbar hañcíle ekbar áñcálé tuáñrár galotún nakotún kúthí-kuthí fuk ókol baáiro",
+      "english": "One day, a young boy was playing in the street when he saw a group of older children",
+      "ms": 349.1,
+      "stop": "eos",
+      "tokens": 20
+    },
+    {
+      "window": 6,
+      "start": 33.888,
+      "end": 46.784,
+      "source": "zehón fuawáye áñcaiyérár fukíin dásé maiyafuar mukób made cíñçi foijé maiyafuar mukótun fukinin nak bái galbái góliyoré barí fécom maze fukíin saigiyoi",
+      "english": "The government's decision to ban the import of foreign goods has had a significant impact on the local economy. The ban has led to a shortage of goods, which has caused prices to rise.",
+      "ms": 6795.7,
+      "stop": "eos",
+      "tokens": 40
+    },
+    {
+      "window": 7,
+      "start": 49.024,
+      "end": 55.104,
+      "source": "raitou mazé fukíin baríyoré bicí uigiyógoi ítala bóli maiyafuawá biyarime ógiyóiyehón",
+      "english": "The following is a list of common phrases used in Rohingya:",
+      "ms": 264.0,
+      "stop": "eos",
+      "tokens": 13
+    },
+    {
+      "window": 8,
+      "start": 56.96,
+      "end": 61.12,
+      "source": "tóile fukín fará mesal íbar mukób mazé fuk asé",
+      "english": "The toilet is dirty and smells like feces",
+      "ms": 207.6,
+      "stop": "eos",
+      "tokens": 9
+    },
+    {
+      "window": 9,
+      "start": 61.28,
+      "end": 65.664,
+      "source": "bafe dóijorár maiyafuar mukútun fukín faráiye bafor hátot",
+      "english": "The two main causes of the conflict are religious and ethnic differences.",
+      "ms": 333.0,
+      "stop": "eos",
+      "tokens": 14
+    },
+    {
+      "window": 10,
+      "start": 66.912,
+      "end": 69.568,
+      "source": "tói fukó din niín jinic ókolótu nófara",
+      "english": "It was a beautiful day",
+      "ms": 253.1,
+      "stop": "eos",
+      "tokens": 6
+    },
+    {
+      "window": 11,
+      "start": 69.856,
+      "end": 72.992,
+      "source": "fuún maiye loiye matúnou fuk faráigiyó",
+      "english": "The beautiful morning sun",
+      "ms": 152.8,
+      "stop": "eos",
+      "tokens": 5
+    },
+    {
+      "window": 12,
+      "start": 75.648,
+      "end": 79.392,
+      "source": "maiyafuatún fuk baríyoré bamaré réyó faráiyé",
+      "english": "My dear friend, I am writing to you",
+      "ms": 256.9,
+      "stop": "eos",
+      "tokens": 10
+    },
+    {
+      "window": 13,
+      "start": 79.648,
+      "end": 82.56,
+      "source": "hodin bade goró gucíthiya byarim óigiyé",
+      "english": "The old man was sitting on the porch, enjoying the sunshine.",
+      "ms": 270.1,
+      "stop": "eos",
+      "tokens": 14
+    },
+    {
+      "window": 14,
+      "start": 84.096,
+      "end": 86.208,
+      "source": "séfotunú fukíin fará",
+      "english": "The beautiful flowers",
+      "ms": 177.3,
+      "stop": "eos",
+      "tokens": 4
+    },
+    {
+      "window": 15,
+      "start": 87.008,
+      "end": 92.128,
+      "source": "hosúor hombol ókolótunó fukín fara endila gorí fukín fará",
+      "english": "I want to see the beautiful flowers in the garden",
+      "ms": 257.1,
+      "stop": "eos",
+      "tokens": 11
+    },
+    {
+      "window": 16,
+      "start": 92.576,
+      "end": 98.784,
+      "source": "górogucíta ókolótun fuk faráiyoré biyarima ógiyói ítara oina zonoré yó biyarima gorífélai faré",
+      "english": "The following is a list of common phrases used in Rohingya:\n* \"Assalamualaikum\" - Peace be upon you\n* \"How are you?\" - How are you doing?\n* \"Thank you\" - Thank you\n* \"Please\" - Please",
+      "ms": 733.3,
+      "stop": "eos",
+      "tokens": 52
+    },
+    {
+      "window": 17,
+      "start": 99.68,
+      "end": 104.736,
+      "source": "fukór babute zani fari bade ítara solafire azot hásolót bodólifeláiy",
+      "english": "The poor child's life is full of hardship and suffering.",
+      "ms": 288.3,
+      "stop": "eos",
+      "tokens": 14
+    },
+    {
+      "window": 18,
+      "start": 106.304,
+      "end": 111.104,
+      "source": "maiye gurabacár muk fusíbolá alada sáf hoór estemal goré",
+      "english": "My dear friend, I am writing to you because I am very concerned about your well-being.",
+      "ms": 358.6,
+      "stop": "eos",
+      "tokens": 21
+    },
+    {
+      "window": 19,
+      "start": 112.736,
+      "end": 116.96,
+      "source": "íbayé sábondiyóré ho suor hombol ókolóré yó dué",
+      "english": "I have been working hard to improve my English skills.",
+      "ms": 247.7,
+      "stop": "eos",
+      "tokens": 12
+    },
+    {
+      "window": 20,
+      "start": 117.056,
+      "end": 120.352,
+      "source": "róitomade fúade belor gorome fuk more",
+      "english": "I love the way you look",
+      "ms": 185.5,
+      "stop": "eos",
+      "tokens": 7
+    },
+    {
+      "window": 21,
+      "start": 121.952,
+      "end": 125.12,
+      "source": "yá bafi yó séfelaite sai siti féla",
+      "english": "I want to tell you about my experience",
+      "ms": 202.6,
+      "stop": "eos",
+      "tokens": 9
+    },
+    {
+      "window": 22,
+      "start": 125.216,
+      "end": 129.088,
+      "source": "maincé zeçé neki áñça uñçá nogoçé éçe sepfala",
+      "english": "I want to know if you have any information about this child",
+      "ms": 264.9,
+      "stop": "eos",
+      "tokens": 13
+    },
+    {
+      "window": 23,
+      "start": 131.2,
+      "end": 134.88,
+      "source": "fukór babute zani fari ád dui felai bade muk fusé",
+      "english": "The poor child was crying, his face streaked with tears",
+      "ms": 261.8,
+      "stop": "eos",
+      "tokens": 13
+    },
+    {
+      "window": 24,
+      "start": 135.776,
+      "end": 138.4,
+      "source": "ítala fúnofmare fuk nofará",
+      "english": "It's a beautiful day",
+      "ms": 175.5,
+      "stop": "eos",
+      "tokens": 7
+    },
+    {
+      "window": 25,
+      "start": 138.496,
+      "end": 140.384,
+      "source": "ar kúnomáre fuk nái",
+      "english": "I don't understand",
+      "ms": 156.5,
+      "stop": "eos",
+      "tokens": 6
+    },
+    {
+      "window": 26,
+      "start": 141.696,
+      "end": 152.544,
+      "source": "bafe biyarima zórfawár muk dóri bade átoré sábondi dúifela nizor muk dóribar abótou ítara ehón begúne góno-gono tarár hátoré dúe",
+      "english": "The beautiful, colorful flowers bloomed in the garden, and the birds sang sweetly in the trees.",
+      "ms": 383.7,
+      "stop": "eos",
+      "tokens": 21
+    },
+    {
+      "window": 27,
+      "start": 152.64,
+      "end": 156.896,
+      "source": "ítala ítarátun yíanor zóriya biyaramwá bicí hoómiki",
+      "english": "It is important to remember that everyone has their own unique experiences and perspectives.",
+      "ms": 299.4,
+      "stop": "eos",
+      "tokens": 16
+    },
+    {
+      "window": 28,
+      "start": 158.208,
+      "end": 175.136,
+      "source": "byarima fuawáye fukór bábute zani fari bade ebóla íte áñcálé hañcíle nakoré mukoré gúri de ítala maiyafuarére fuk nofara maiyafuatún góror maincórere fuk nofara ítara solafira adot hásulot bodóliféláyé",
+      "english": "This is a heartbreaking story about a young girl who is forced to work in a factory. She is treated poorly by her employers and her coworkers, and she is often overworked and underpaid. She dreams of one day being able to escape the factory and start a new life for herself, but she knows that it will be difficult to achieve.",
+      "ms": 3121.2,
+      "stop": "eos",
+      "tokens": 69
+    },
+    {
+      "window": 29,
+      "start": 175.36,
+      "end": 180.416,
+      "source": "ítara zodi e torika muzin solilé ar maníle biyaram cáram noóibou",
+      "english": "The following are some examples of how to use the words \"torika,\" \"muzin,\" \"solilé,\" and \"maníle\" in different contexts:\n\n* \"The torika was very beautiful and elegant.\"\n* \"The muzin played a beautiful melody on the flute.\"\n* \"The solilé was very happy to see her friends.\"\n* \"The maníle was very kind and helpful.\"",
+      "ms": 1224.8,
+      "stop": "eos",
+      "tokens": 87
+    },
+    {
+      "window": 30,
+      "start": 180.672,
+      "end": 184.032,
+      "source": "hañcíle ar áñcélé nakoré múkore gúri diyo",
+      "english": "I want to express my gratitude and appreciation",
+      "ms": 232.8,
+      "stop": "eos",
+      "tokens": 9
+    },
+    {
+      "window": 31,
+      "start": 184.224,
+      "end": 187.2,
+      "source": "hát ókolóre sábon diyoré bicí bici gorí dúiyo",
+      "english": "The old woman was sitting on the porch, watching the children play",
+      "ms": 299.3,
+      "stop": "eos",
+      "tokens": 14
+    },
+    {
+      "window": 32,
+      "start": 187.488,
+      "end": 190.272,
+      "source": "áñça uñúça nogoréde zagamaré sepfelaiyo",
+      "english": "The children were playing in the park",
+      "ms": 245.4,
+      "stop": "eos",
+      "tokens": 8
+    },
+    {
+      "window": 33,
+      "start": 190.464,
+      "end": 194.816,
+      "source": "cátafma de homot ekbár hosuor hombol ókolóre dúiyo",
+      "english": "The cat was sleeping peacefully on the windowsill.",
+      "ms": 295.3,
+      "stop": "eos",
+      "tokens": 10
+    },
+    {
+      "window": 34,
+      "start": 194.944,
+      "end": 197.76,
+      "source": "hámicá hombol ókolóre roitomaré fúat diyo",
+      "english": "I want to spend my vacation with my family.",
+      "ms": 238.6,
+      "stop": "eos",
+      "tokens": 11
+    },
+    {
+      "window": 35,
+      "start": 199.104,
+      "end": 203.648,
+      "source": "íinoré manilé fuk ókol nofaráibou ar honó biyaran sóram noóibou",
+      "english": "I know that many people in Manila are suffering from hunger and poverty, and I want to do something to help.",
+      "ms": 425.5,
+      "stop": "eos",
+      "tokens": 24
+    },
+    {
+      "row": 2156,
+      "source": "Ais kirim haile aa*ttu hamisha kushi lage.",
+      "english": "The flowers are always so beautiful.",
+      "ms": 230.0,
+      "stop": "eos",
+      "tokens": 8
+    },
+    {
+      "row": 4969,
+      "source": "Aa*i zainto sai, bana Enter thip sibi yore aa*i hono ugga lekar shur golai faijjum ne?",
+      "english": "Can you please tell me what the correct way to enter the date is?",
+      "ms": 293.6,
+      "stop": "eos",
+      "tokens": 16
+    },
+    {
+      "row": 1622,
+      "source": "Hitara hoyede hitara duka hail.",
+      "english": "Every time I see someone sad, I feel sad too.",
+      "ms": 270.1,
+      "stop": "eos",
+      "tokens": 13
+    },
+    {
+      "row": 757,
+      "source": "Jack-e iiyaanor babute misa hota hoil.",
+      "english": "Jack, I want to talk to you about something important.",
+      "ms": 283.0,
+      "stop": "eos",
+      "tokens": 13
+    },
+    {
+      "row": 4881,
+      "source": "Beshir bhag mamelat, kaar eksidhen beshi oi takede gum hom oibar zoriya.",
+      "english": "In the morning, I woke up early and went to the market.",
+      "ms": 289.9,
+      "stop": "eos",
+      "tokens": 15
+    },
+    {
+      "row": 3050,
+      "source": "Ekdhilla o*lor thif-ola dui zon manush nai.",
+      "english": "There are two distinct human populations living in this area.",
+      "ms": 242.0,
+      "stop": "eos",
+      "tokens": 12
+    },
+    {
+      "row": 681,
+      "source": "Tua*ttun zendhilla goribar ash'shil tu*i hendhilla no'goror kiya?",
+      "english": "What are the main differences between traditional and modern education?",
+      "ms": 242.1,
+      "stop": "eos",
+      "tokens": 12
+    },
+    {
+      "row": 3862,
+      "source": "Tu*i Jimsor hotar owre tuakkol gori no'fariba hite beggunore kushi goribolla kushish gorede hetolla.",
+      "english": "The young man was determined to overcome his poverty and achieve success, no matter the obstacles he faced.",
+      "ms": 350.5,
+      "stop": "eos",
+      "tokens": 21
+    },
+    {
+      "row": 4546,
+      "source": "Muhammad-e Marie're moshora derde hiba ze*tte fuain sar hetunot hite bazar goitto zar babute.",
+      "english": "Muhammad, a young man, was sitting in the market, observing the activity around him.",
+      "ms": 327.0,
+      "stop": "eos",
+      "tokens": 19
+    },
+    {
+      "row": 3135,
+      "source": "Karun borbad nodibolla hite laithgin bon gori diye.",
+      "english": "Karun was very kind and generous to everyone he met.",
+      "ms": 266.2,
+      "stop": "eos",
+      "tokens": 13
+    },
+    {
+      "row": 4508,
+      "source": "9'ttun 3 haRi zailegoi aar hodun taibo?",
+      "english": "What are the main differences between these two types of shoes?",
+      "ms": 248.4,
+      "stop": "eos",
+      "tokens": 13
+    },
+    {
+      "row": 3321,
+      "source": "Caroline, aa*ra aziya ratiya fatol dil loyore gum zaiyum!",
+      "english": "Caroline, I'm so sorry for your loss!",
+      "ms": 256.5,
+      "stop": "eos",
+      "tokens": 12
+    },
+    {
+      "row": 226,
+      "source": "Tommy-e iiyan gorok aa*i sai.",
+      "english": "Tommy is a talented musician.",
+      "ms": 228.1,
+      "stop": "eos",
+      "tokens": 7
+    },
+    {
+      "row": 2218,
+      "source": "Ma fuar dormiyanor kimoti talukatore tu*i hotom gori no'fariba.",
+      "english": "The beautiful flowers in the garden were blooming profusely.",
+      "ms": 244.6,
+      "stop": "eos",
+      "tokens": 11
+    },
+    {
+      "row": 947,
+      "source": "Jacob-ore iiyan goraito zaiyore aa*ttu moshkil oiye.",
+      "english": "It is very difficult to understand Jacob's words.",
+      "ms": 259.2,
+      "stop": "eos",
+      "tokens": 12
+    },
+    {
+      "row": 1507,
+      "source": "Aa*rar torika mozin aa*ra iiyan faisala goriyum.",
+      "english": "\"I understand that you are asking about the rules regarding the use of the word 'Aa*rar'.\"",
+      "ms": 374.6,
+      "stop": "eos",
+      "tokens": 22
+    },
+    {
+      "row": 2194,
+      "source": "Aa*i gura-gara hodi no, mogor desh iyanor raza. Aa*re erido aar mago tu*i ki bokshish so.",
+      "english": "\"Because of this, the country is in a state of emergency. All schools and businesses have been closed.\"",
+      "ms": 414.6,
+      "stop": "eos",
+      "tokens": 23
+    },
+    {
+      "row": 428,
+      "source": "Kiyolla tu*i ek fiyala kofi haito butore no'ayor?",
+      "english": "What is the best way to brew a cup of coffee?",
+      "ms": 249.7,
+      "stop": "eos",
+      "tokens": 13
+    },
+    {
+      "row": 4865,
+      "source": "Buska gin Muhammad-e etim-hanat dil.",
+      "english": "Buska loved Muhammad very much.",
+      "ms": 185.9,
+      "stop": "eos",
+      "tokens": 8
+    },
+    {
+      "row": 3403,
+      "source": "Jacob-e sef-gular maza gan thoinor hosorar ga*ddat felai diye.",
+      "english": "Jacob was very upset and started yelling at everyone.",
+      "ms": 233.8,
+      "stop": "eos",
+      "tokens": 11
+    },
+    {
+      "row": 1819,
+      "source": "Tu*i iiyan foson goriba.",
+      "english": "The situation is very dire.",
+      "ms": 193.3,
+      "stop": "eos",
+      "tokens": 7
+    },
+    {
+      "row": 3926,
+      "source": "Sainbuthot maze ghondhaye 55 (fonzaish-faa*s) mail solai faribo hoi leki dileyo, Jack'e aro beshi rahai solat ash'shil.",
+      "english": "The main reason for the decline in attendance at the Sunday service was Jack's absence, along with the absence of several other regular attendees.",
+      "ms": 477.9,
+      "stop": "eos",
+      "tokens": 29
+    },
+    {
+      "row": 4175,
+      "source": "Alex-e hitar akheri ratiyar hanat mozar-mozar hota hoye aar hitar kissu fua*jja okkolottu gom no'lage.",
+      "english": "Alex had been working late into the night, and he was exhausted. He had also been drinking heavily, which had made him even more tired.",
+      "ms": 500.7,
+      "stop": "eos",
+      "tokens": 30
+    },
+    {
+      "row": 4029,
+      "source": "Nasoiya ginore dhola fushakot saite komzuroddhoil lage, mogor hitara ghurad dhoil doro.",
+      "english": "The children were playing in the street, oblivious to the danger that lurked nearby.",
+      "ms": 317.3,
+      "stop": "eos",
+      "tokens": 18
+    },
+    {
+      "row": 1099,
+      "source": "Aa*re ze*tte findhik haibola bair oilam, aa*rar ghoror thalawa sure bha*i felail.",
+      "english": "\"These beautiful flowers bring joy and happiness to everyone who sees them.\"",
+      "ms": 294.9,
+      "stop": "eos",
+      "tokens": 15
+    },
+    {
+      "row": 3179,
+      "source": "President Lincoln'e fa*ssan habos in beggun leikkil.",
+      "english": "President Lincoln's famous speech was interrupted.",
+      "ms": 224.8,
+      "stop": "eos",
+      "tokens": 10
+    },
+    {
+      "row": 454,
+      "source": "Aa*r rel lot no'fai.",
+      "english": "It seems like there's a mistake.",
+      "ms": 205.2,
+      "stop": "eos",
+      "tokens": 10
+    },
+    {
+      "row": 778,
+      "source": "Aa*ra kissu no'gorir.",
+      "english": "She kissed him.",
+      "ms": 146.8,
+      "stop": "eos",
+      "tokens": 5
+    },
+    {
+      "row": 1446,
+      "source": "Jacob-e sebgulawa haRi dui bhag goijjil.",
+      "english": "Jacob had two beautiful daughters.",
+      "ms": 170.3,
+      "stop": "eos",
+      "tokens": 7
+    },
+    {
+      "row": 2155,
+      "source": "Ze*tte ugga manush loi foilar shurur barot dola oiba, kiyal raiba tua*r aar manush hibar maza-mazi dure taibolla forai no'felaiyo.",
+      "english": "The use of technology has made it possible for people to communicate and share information across vast distances, leading to increased globalization and interconnectedness.",
+      "ms": 5271.1,
+      "stop": "eos",
+      "tokens": 28
+    }
+  ],
+  "warmup": {
+    "english": "Where is the train station?",
+    "ms": 359.8,
+    "stop": "eos",
+    "tokens": 7
+  }
+}

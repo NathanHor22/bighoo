@@ -1,0 +1,212 @@
+{
+  "original_input": {
+    "sentences": 500,
+    "chrf++": 37.47,
+    "bleu": 18.32,
+    "verbatim_matches": 14,
+    "case_punctuation_folded_matches": 14
+  },
+  "plain": {
+    "sentences": 500,
+    "chrf++": 35.51,
+    "bleu": 16.05,
+    "verbatim_matches": 14,
+    "case_punctuation_folded_matches": 14
+  },
+  "stripped": {
+    "sentences": 500,
+    "chrf++": 31.97,
+    "bleu": 12.44,
+    "verbatim_matches": 11,
+    "case_punctuation_folded_matches": 11
+  },
+  "video_trials": [
+    {
+      "start": 1.216,
+      "modified": "Thandil hodiyan fukor zoriya ode anan tua*ra hooifarone.",
+      "output": "You're welcome, Anna, for the sake of telling the truth."
+    },
+    {
+      "start": 6.112,
+      "modified": "Thandilor fuk okol bishi-bishi sho*Ro di itala boli suke daha noza.",
+      "output": "The silk is very soft to wear around the waist."
+    },
+    {
+      "start": 11.776,
+      "modified": "Fukin dase nakotun mukotun galotun goliyore gar bitore bari feshor mazezase zomi zagoi.",
+      "output": "The soldiers drove the horses into the water and drove the horses into the water."
+    },
+    {
+      "start": 20.48,
+      "modified": "E fukin ekzonotu arezonor ha*se fara.",
+      "output": "This guy has long hair."
+    },
+    {
+      "start": 24.448,
+      "modified": "Ekbar ha*shile ekbar a*shale tua*rar galotun nakotun kuthi-kuthi fuk okol baairo.",
+      "output": "Once upon a time, a flash of lightning flashed over your entire galaxy."
+    },
+    {
+      "start": 33.888,
+      "modified": "Zehon fuawaye a*shaiyerar fukiin dase maiyafuar mukob made shi*Ri foije maiyafuar mukotun fukinin nak bai galbai goliyore bari feshom maze fukiin saigiyoi.",
+      "output": "When a boy was born, his mother's grave was covered with dust, and the boy's eyes were fixed upon the boy's naked body."
+    },
+    {
+      "start": 49.024,
+      "modified": "Raitou maze fukiin bariyore bishi uigiyogoi itala boli maiyafuawa biyarime ogiyoiyehon.",
+      "output": "The young lady invited the boys to the party and announced that she was going to be very friendly."
+    },
+    {
+      "start": 56.96,
+      "modified": "Toile fukin fara mesal ibar mukob maze fuk ase.",
+      "output": "So the point is that there is a difference between a good and a bad example."
+    },
+    {
+      "start": 61.28,
+      "modified": "Bafe doijorar maiyafuar mukutun fukin faraiye bafor hatot.",
+      "output": "The father of the great-great-great-great-great-great-great-great-great-great-great-great-great-great-great-great-great-great-great-great-great-great-great-great-great-great-great-great-great-great-great-great-great-great"
+    },
+    {
+      "start": 66.912,
+      "modified": "Toi fuko din niin jinish okolotu nofara.",
+      "output": "So many things are beyond description."
+    },
+    {
+      "start": 69.856,
+      "modified": "Fuun maiye loiye matunou fuk faraigiyo.",
+      "output": "Make sure the chicken is cooked."
+    },
+    {
+      "start": 75.648,
+      "modified": "Maiyafuatun fuk bariyore bamare reyo faraiye.",
+      "output": "The maid gave birth to a son."
+    },
+    {
+      "start": 79.648,
+      "modified": "Hodin bade goro gushithiya byarim oigiye.",
+      "output": "The storm swept through the entire island."
+    },
+    {
+      "start": 84.096,
+      "modified": "Sefotunu fukiin fara.",
+      "output": "The secret is killing people."
+    },
+    {
+      "start": 87.008,
+      "modified": "Hosuor hombol okolotuno fukin fara endila gori fukin fara.",
+      "output": "A false alarm will destroy the environment by destroying the environment."
+    },
+    {
+      "start": 92.576,
+      "modified": "Gorogushita okolotun fuk faraiyore biyarima ogiyoi itara oina zonore yo biyarima gorifelai fare.",
+      "output": "It may be that the police are investigating the cause of the accident."
+    },
+    {
+      "start": 99.68,
+      "modified": "Fukor babute zani fari bade itara solafire azot hasolot bodolifelaiy.",
+      "output": "Knowing about the birds, they changed the nature of the ship."
+    },
+    {
+      "start": 106.304,
+      "modified": "Maiye gurabashar muk fusibola alada saf hoor estemal gore.",
+      "output": "The monkey uses a clean slate to clean his mouth."
+    },
+    {
+      "start": 112.736,
+      "modified": "Ibaye sabondiyore ho suor hombol okolore yo due.",
+      "output": "This gives the artist an idea of how to tie a knot."
+    },
+    {
+      "start": 117.056,
+      "modified": "Roitomade fuade belor gorome fuk more.",
+      "output": "The sun gives rise to the scorching heat."
+    },
+    {
+      "start": 121.952,
+      "modified": "Ya bafi yo sefelaite sai siti fela.",
+      "output": "Say that you think that I'm going to lose the seat."
+    },
+    {
+      "start": 125.216,
+      "modified": "Mainshe zeRe neki a*Ra u*Ra nogoRe eRe sepfala.",
+      "output": "The people who live there are people who don't eat here."
+    },
+    {
+      "start": 131.2,
+      "modified": "Fukor babute zani fari ad dui felai bade muk fuse.",
+      "output": "Knowledge of electricity can be twofold higher than normal."
+    },
+    {
+      "start": 135.776,
+      "modified": "Itala funofmare fuk nofara.",
+      "output": "Italians don't listen to foreign languages."
+    },
+    {
+      "start": 138.496,
+      "modified": "Ar kunomare fuk nai.",
+      "output": "There is no limit to the rule."
+    },
+    {
+      "start": 141.696,
+      "modified": "Bafe biyarima zorfawar muk dori bade atore sabondi duifela nizor muk doribar abotou itara ehon begune gono-gono tarar hatore due.",
+      "output": "Father's desire to double-cross his mind is to double-cross his personality as well as to double-cross his personality all around him."
+    },
+    {
+      "start": 152.64,
+      "modified": "Itala itaratun yianor zoriya biyaramwa bishi hoomiki.",
+      "output": "The cost of living in Italy is enormous."
+    },
+    {
+      "start": 158.208,
+      "modified": "Byarima fuawaye fukor babute zani fari bade ebola ite a*shale ha*shile nakore mukore guri de itala maiyafuarere fuk nofara maiyafuatun goror mainshorere fuk nofara itara solafira adot hasulot bodolifelaye.",
+      "output": "The young couple learned how to make sense of the difference between hunger and thirst when they were young and when they were young, they changed their habits into adults."
+    },
+    {
+      "start": 175.36,
+      "modified": "Itara zodi e torika muzin solile ar manile biyaram sharam nooibou.",
+      "output": "They would not be ashamed if this system were based on evidence or evidence."
+    },
+    {
+      "start": 180.672,
+      "modified": "Ha*shile ar a*shele nakore mukore guri diyo.",
+      "output": "Put the knife or knife into the mouth."
+    },
+    {
+      "start": 184.224,
+      "modified": "Hat okolore sabon diyore bishi bishi gori duiyo.",
+      "output": "Gentlemen, lift the cord seriously."
+    },
+    {
+      "start": 187.488,
+      "modified": "A*Ra u*uRa nogorede zagamare sepfelaiyo.",
+      "output": "Move the left hand side to right hand side."
+    },
+    {
+      "start": 190.464,
+      "modified": "Shatafma de homot ekbar hosuor hombol okolore duiyo.",
+      "output": "The security team assigned a false alarm."
+    },
+    {
+      "start": 194.944,
+      "modified": "Hamisha hombol okolore roitomare fuat diyo.",
+      "output": "Always send a message to the roundabout."
+    },
+    {
+      "start": 199.104,
+      "modified": "Iinore manile fuk okol nofaraibou ar hono biyaran soram nooibou.",
+      "output": "No one will regret buying this product or buying it."
+    }
+  ],
+  "test_surface_words": {
+    "total": 4471,
+    "in_training": 3654
+  },
+  "video_surface_words": {
+    "total": 326,
+    "in_training": 70
+  },
+  "converted_surface_words": {
+    "total": 326,
+    "in_training": 138
+  }
+}

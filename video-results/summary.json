@@ -1,0 +1,27 @@
+{
+  "video_seconds": 208.566,
+  "padded_audio_seconds": 171.936,
+  "speech_windows": 35,
+  "nonempty_transcripts": 35,
+  "asr_word_error_rate": null,
+  "caption_units": 34,
+  "expected_concept_locations": 34,
+  "mms_root_hits": 30,
+  "omni_root_hits": 25,
+  "mms_extra_root_hits": 3,
+  "mms_warm_seconds": 4.2913,
+  "mms_median_window_ms": 99.3,
+  "mms_exact_bank_hits": 0,
+  "mms_folded_bank_hits": 0,
+  "rhg_top1_speech": 21,
+  "rhg_top3_speech": 34,
+  "rhg_top1_15s": 13,
+  "blocks_15s": 14,
+  "english_caption_review": {
+    "method": "Assistant judgment against English subtitles, no native transcript",
+    "units": 34,
+    "opus_passes": 0,
+    "hy_passes": 0,
+    "hy_with_hints_passes": 0
+  }
+}

@@ -1,0 +1,162 @@
+{
+  "method": "Assistant comparison of English central meaning, no bilingual check",
+  "reviewed_files": {
+    "video-results/notes.json": "8cde75a91776205fba87209d5964e62c5d34cbe2129a2143e5af8afd0d0dce57",
+    "rhg-results/dictionary/video.json": "f5fdded5ce30d108cfe9cd3181da80916f3fdc58256416cfe9ce620111cc26b4",
+    "rhg-results/dictionary/test.json": "5c728d11e476e8b1bca076aa2835267aad44acc156708de3ca0d289530b0f4a9",
+    "rhg-results/dictionary/metrics.json": "8d476bd422ff8d3ad40e5817d59bd1204f2c7196b5cfbd687678a4411fb508ee",
+    "rhg-results/translategemma/4b.json": "8447ca49d2d51697947b1d6c7588aaa699a0c148752a234aaf79d91dee5c60a8",
+    "rhg-results/translategemma/12b.json": "3488c015d64dd63b80a7af04d3ad6c571bd946a127d734efef6284bbbc319c7d",
+    "rhg-results/translategemma/indic.json": "3053643d77fefedac75666ceda9f3b3d49493dcb33deba3728c15c9706d325a2"
+  },
+  "caption_windows": [
+    [
+      1
+    ],
+    [
+      2
+    ],
+    [
+      3
+    ],
+    [
+      4
+    ],
+    [
+      5
+    ],
+    [
+      6
+    ],
+    [
+      7
+    ],
+    [
+      8
+    ],
+    [
+      9
+    ],
+    [
+      10
+    ],
+    [
+      11
+    ],
+    [
+      12
+    ],
+    [
+      13
+    ],
+    [
+      14
+    ],
+    [
+      15
+    ],
+    [
+      16
+    ],
+    [
+      17
+    ],
+    [
+      18
+    ],
+    [
+      19
+    ],
+    [
+      20
+    ],
+    [
+      21
+    ],
+    [
+      22
+    ],
+    [
+      23
+    ],
+    [
+      24,
+      25
+    ],
+    [
+      26
+    ],
+    [
+      27
+    ],
+    [
+      28
+    ],
+    [
+      29
+    ],
+    [
+      30
+    ],
+    [
+      31
+    ],
+    [
+      32
+    ],
+    [
+      33
+    ],
+    [
+      34
+    ],
+    [
+      35
+    ]
+  ],
+  "excluded_control_rows": [
+    4508
+  ],
+  "models": {
+    "dictionary": {
+      "name": "Dictionary + sentences",
+      "passed_windows": [],
+      "passed_control_rows": [
+        2156,
+        757,
+        4881,
+        1819,
+        3179,
+        454,
+        778
+      ]
+    },
+    "4b": {
+      "name": "TranslateGemma 4B",
+      "passed_windows": [],
+      "passed_control_rows": [],
+      "median_ms": 264.0,
+      "p95_ms": 3121.2,
+      "max_ms": 6795.7,
+      "total_ms": 19989.0
+    },
+    "12b": {
+      "name": "TranslateGemma 12B",
+      "passed_windows": [],
+      "passed_control_rows": [],
+      "median_ms": 3402.3,
+      "p95_ms": 9818.0,
+      "max_ms": 12651.4,
+      "total_ms": 144109.6
+    },
+    "indic": {
+      "name": "OPUS-MT Indic",
+      "passed_windows": [],
+      "passed_control_rows": [],
+      "median_ms": 259.1,
+      "p95_ms": 460.4,
+      "max_ms": 468.3,
+      "total_ms": 9814.1
+    }
+  }
+}

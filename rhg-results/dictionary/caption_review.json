@@ -1,0 +1,410 @@
+[
+  {
+    "start": 1.216,
+    "end": 5.056,
+    "caption_summary": "What causes flu? The speaker links it to germs.",
+    "transcript": "thandil hodíyan fukór zóriya óde anan tuáñra hoóifaróne",
+    "sentence_only": "A cold winter can tell whether the winter is due to winter or not.",
+    "with_dictionary": "Could you tell the difference between a cold and a thunderstorm?",
+    "assistant_review": {
+      "sentence_only_pass": false,
+      "with_dictionary_pass": false
+    }
+  },
+  {
+    "start": 6.112,
+    "end": 10.912,
+    "caption_summary": "The germs causing flu are too small to see.",
+    "transcript": "thándilór fuk ókol bicí-bicí cóñço di ítala bóli suké dahá noza",
+    "sentence_only": "The fingers of the tender dove are sharp at the edges of the head.",
+    "with_dictionary": "tulips are slightly darker than usual.",
+    "assistant_review": {
+      "sentence_only_pass": false,
+      "with_dictionary_pass": false
+    }
+  },
+  {
+    "start": 11.776,
+    "end": 19.968,
+    "caption_summary": "Germs enter through the mouth and nose, multiply and collect in the respiratory system.",
+    "transcript": "fúkin dásé nakotún mukótún galotún góliyoré gar bítore barí fécor mazezasé zomi zagoi",
+    "sentence_only": "The birds lay their eggs in the sand and lay their eggs in the sand.",
+    "with_dictionary": "Nightmares are a sign of the presence of a dark cloud in the sky.",
+    "assistant_review": {
+      "sentence_only_pass": false,
+      "with_dictionary_pass": false
+    }
+  },
+  {
+    "start": 20.48,
+    "end": 24.288,
+    "caption_summary": "Germs pass between people.",
+    "transcript": "é fukín ekzonotú arezonor hañsé fara",
+    "sentence_only": "It's easy for a girl to smile at someone.",
+    "with_dictionary": "It depends on the individual.",
+    "assistant_review": {
+      "sentence_only_pass": false,
+      "with_dictionary_pass": false
+    }
+  },
+  {
+    "start": 24.448,
+    "end": 31.808,
+    "caption_summary": "When someone sneezes or coughs, millions of germs leave through the mouth and nose.",
+    "transcript": "ekbar hañcíle ekbar áñcálé tuáñrár galotún nakotún kúthí-kuthí fuk ókol baáiro",
+    "sentence_only": "Once upon a time, a rainbow's surface was discovered, or rather it was called a rainbow.",
+    "with_dictionary": "At the same time, make sure that there are no holes in your gut at all.",
+    "assistant_review": {
+      "sentence_only_pass": false,
+      "with_dictionary_pass": false
+    }
+  },
+  {
+    "start": 33.888,
+    "end": 46.784,
+    "caption_summary": "The boy sneezes onto the girl’s face. Germs enter through her nose and mouth and multiply in her respiratory system.",
+    "transcript": "zehón fuawáye áñcaiyérár fukíin dásé maiyafuar mukób made cíñçi foijé maiyafuar mukótun fukinin nak bái galbái góliyoré barí fécom maze fukíin saigiyoi",
+    "sentence_only": "The boy's eyes were fixed on the boy's naked body, and he saw that the boy's eyes were dim, and that the boy's eyes were dim, and that the boy's eyes were dim, and that the boy's eyes were dim.",
+    "with_dictionary": "The boy's eyes were fixed on the boy's naked body and he saw that the boy's eyes were fixed on the ground.",
+    "assistant_review": {
+      "sentence_only_pass": false,
+      "with_dictionary_pass": false
+    }
+  },
+  {
+    "start": 49.024,
+    "end": 55.104,
+    "caption_summary": "The germs multiply at night and the girl falls ill.",
+    "transcript": "raitou mazé fukíin baríyoré bicí uigiyógoi ítala bóli maiyafuawá biyarime ógiyóiyehón",
+    "sentence_only": "The night before dawn, the birds began to sing in the air, and the birds were singing in the air.",
+    "with_dictionary": "In the evening, the mass of the students was so high that it was raining, so it was raining.",
+    "assistant_review": {
+      "sentence_only_pass": false,
+      "with_dictionary_pass": false
+    }
+  },
+  {
+    "start": 56.96,
+    "end": 61.12,
+    "caption_summary": "Germs spread and are present on her face.",
+    "transcript": "tóile fukín fará mesal íbar mukób mazé fuk asé",
+    "sentence_only": "This article gives an example of how girls dress.",
+    "with_dictionary": "There's a whole spectrum of evidence to this effect.",
+    "assistant_review": {
+      "sentence_only_pass": false,
+      "with_dictionary_pass": false
+    }
+  },
+  {
+    "start": 61.28,
+    "end": 65.664,
+    "caption_summary": "Her father gets germs on his hands when he touches her face.",
+    "transcript": "bafe dóijorár maiyafuar mukútun fukín faráiye bafor hátot",
+    "sentence_only": "The girl's father is in the back of the head with the girls.",
+    "with_dictionary": "The girl's father held the girl's girl in his father's hand.",
+    "assistant_review": {
+      "sentence_only_pass": false,
+      "with_dictionary_pass": false
+    }
+  },
+  {
+    "start": 66.912,
+    "end": 69.568,
+    "caption_summary": "Objects can carry germs.",
+    "transcript": "tói fukó din niín jinic ókolótu nófara",
+    "sentence_only": "All these things are completely useless to anyone else.",
+    "with_dictionary": "none of these things happen overnight.",
+    "assistant_review": {
+      "sentence_only_pass": false,
+      "with_dictionary_pass": false
+    }
+  },
+  {
+    "start": 69.856,
+    "end": 72.992,
+    "caption_summary": "The mother picks up germs by touching the phone.",
+    "transcript": "fuún maiye loiye matúnou fuk faráigiyó",
+    "sentence_only": "The child was brought to a state of shock.",
+    "with_dictionary": "The child was born an adult.",
+    "assistant_review": {
+      "sentence_only_pass": false,
+      "with_dictionary_pass": false
+    }
+  },
+  {
+    "start": 75.648,
+    "end": 79.392,
+    "caption_summary": "Germs multiply and pass from the girl to her parents.",
+    "transcript": "maiyafuatún fuk baríyoré bamaré réyó faráiyé",
+    "sentence_only": "The girl was able to swim straight from the beach.",
+    "with_dictionary": "The girl was able to swim by herself.",
+    "assistant_review": {
+      "sentence_only_pass": false,
+      "with_dictionary_pass": false
+    }
+  },
+  {
+    "start": 79.648,
+    "end": 82.56,
+    "caption_summary": "The whole family falls ill within days.",
+    "transcript": "hodin bade goró gucíthiya byarim óigiyé",
+    "sentence_only": "Nightmares soon began to appear.",
+    "with_dictionary": "how long has it been since yesterday?",
+    "assistant_review": {
+      "sentence_only_pass": false,
+      "with_dictionary_pass": false
+    }
+  },
+  {
+    "start": 84.096,
+    "end": 86.208,
+    "caption_summary": "Spit can transmit germs.",
+    "transcript": "séfotunú fukíin fará",
+    "sentence_only": "Can't wait to hear what's in the drawer!",
+    "with_dictionary": "able to handle",
+    "assistant_review": {
+      "sentence_only_pass": false,
+      "with_dictionary_pass": false
+    }
+  },
+  {
+    "start": 87.008,
+    "end": 92.128,
+    "caption_summary": "Clothes and blankets can spread germs. These are ways transmission happens.",
+    "transcript": "hosúor hombol ókolótunó fukín fara endila gorí fukín fará",
+    "sentence_only": "Girls are allowed to wear glasses of gold instead of gold.",
+    "with_dictionary": "criminal offence is punishable by a felony",
+    "assistant_review": {
+      "sentence_only_pass": false,
+      "with_dictionary_pass": false
+    }
+  },
+  {
+    "start": 92.576,
+    "end": 98.784,
+    "caption_summary": "The entire family is ill and can now infect other people.",
+    "transcript": "górogucíta ókolótun fuk faráiyoré biyarima ógiyói ítara oina zonoré yó biyarima gorífélai faré",
+    "sentence_only": "With the exception of the elderly, the majority of the patients are able to pass the test.",
+    "with_dictionary": "With the exception of the elderly, the majority of the patients can still be treated differently.",
+    "assistant_review": {
+      "sentence_only_pass": false,
+      "with_dictionary_pass": false
+    }
+  },
+  {
+    "start": 99.68,
+    "end": 104.736,
+    "caption_summary": "They change their habits once they learn about germs.",
+    "transcript": "fukór babute zani fari bade ítara solafire azot hásolót bodólifeláiy",
+    "sentence_only": "Knowing about the birds, they changed Salafía into something else.",
+    "with_dictionary": "Knowing about the birds, they changed Salafía into something special.",
+    "assistant_review": {
+      "sentence_only_pass": false,
+      "with_dictionary_pass": false
+    }
+  },
+  {
+    "start": 106.304,
+    "end": 111.104,
+    "caption_summary": "The mother wipes the baby’s face with a separate clean cloth.",
+    "transcript": "maiye gurabacár muk fusíbolá alada sáf hoór estemal goré",
+    "sentence_only": "The maid used the usual cleaning to make out the baby's mouth.",
+    "with_dictionary": "The maid will use the appropriate cleaning to fit the mouth of the child.",
+    "assistant_review": {
+      "sentence_only_pass": false,
+      "with_dictionary_pass": false
+    }
+  },
+  {
+    "start": 112.736,
+    "end": 116.96,
+    "caption_summary": "She uses soap to wash the clothes and blankets.",
+    "transcript": "íbayé sábondiyóré ho suor hombol ókolóré yó dué",
+    "sentence_only": "She gives birth to a child who is old enough to be forgotten.",
+    "with_dictionary": "It's due to the fact that there's still a trace of blood to the body.",
+    "assistant_review": {
+      "sentence_only_pass": false,
+      "with_dictionary_pass": false
+    }
+  },
+  {
+    "start": 117.056,
+    "end": 120.352,
+    "caption_summary": "The sun’s heat kills germs as the items dry.",
+    "transcript": "róitomade fúade belor gorome fuk more",
+    "sentence_only": "It's cold in the desert, warm in the desert, cold in the desert.",
+    "with_dictionary": "sun gives birth to hot springs",
+    "assistant_review": {
+      "sentence_only_pass": false,
+      "with_dictionary_pass": false
+    }
+  },
+  {
+    "start": 121.952,
+    "end": 125.12,
+    "caption_summary": "The father pays attention to where he spits.",
+    "transcript": "yá bafi yó séfelaite sai siti féla",
+    "sentence_only": "Say you're worried about losing control.",
+    "with_dictionary": "That's why he thinks that he's going to crash.",
+    "assistant_review": {
+      "sentence_only_pass": false,
+      "with_dictionary_pass": false
+    }
+  },
+  {
+    "start": 125.216,
+    "end": 129.088,
+    "caption_summary": "He spits away from places where people walk.",
+    "transcript": "maincé zeçé neki áñça uñçá nogoçé éçe sepfala",
+    "sentence_only": "The man who has ears to hear, opens the mouth, opens the mouth, shuts the mouth, and opens the mouth.",
+    "with_dictionary": "The people who don't cry cry cry cry cry cry out.",
+    "assistant_review": {
+      "sentence_only_pass": false,
+      "with_dictionary_pass": false
+    }
+  },
+  {
+    "start": 131.2,
+    "end": 134.88,
+    "caption_summary": "Learning about germs makes him wash his hands and face.",
+    "transcript": "fukór babute zani fari ád dui felai bade muk fusé",
+    "sentence_only": "Knowledge of birds is limited to two hundred and fifty-one birds.",
+    "with_dictionary": "It is possible to know the difference between two and three sides of the brain.",
+    "assistant_review": {
+      "sentence_only_pass": false,
+      "with_dictionary_pass": false
+    }
+  },
+  {
+    "start": 135.776,
+    "end": 140.384,
+    "caption_summary": "Germs have not reached the phone.",
+    "transcript": "ítala fúnofmare fuk nofará / ar kúnomáre fuk nái",
+    "sentence_only": "Italians can't be fooled. / There's no trace of the virus.",
+    "with_dictionary": "impossible to reproduce / ablution",
+    "assistant_review": {
+      "sentence_only_pass": false,
+      "with_dictionary_pass": false
+    }
+  },
+  {
+    "start": 141.696,
+    "end": 152.544,
+    "caption_summary": "The father washes his hands with soap after touching his sick daughter’s face, before touching his own. They wash their hands often.",
+    "transcript": "bafe biyarima zórfawár muk dóri bade átoré sábondi dúifela nizor muk dóribar abótou ítara ehón begúne góno-gono tarár hátoré dúe",
+    "sentence_only": "Father, after giving birth to a child, has twice as much energy as his own to make up for it's own suffering.",
+    "with_dictionary": "Father's first impression of a woman's face was that of a double-edged sword, rather than a double-edged sword, they were all arms.",
+    "assistant_review": {
+      "sentence_only_pass": false,
+      "with_dictionary_pass": false
+    }
+  },
+  {
+    "start": 152.64,
+    "end": 156.896,
+    "caption_summary": "This reduces the chance of illness.",
+    "transcript": "ítala ítarátun yíanor zóriya biyaramwá bicí hoómiki",
+    "sentence_only": "It's only when it's convenient for it's sake that it's okay to drink beer.",
+    "with_dictionary": "I wonder why they're so mean to me.",
+    "assistant_review": {
+      "sentence_only_pass": false,
+      "with_dictionary_pass": false
+    }
+  },
+  {
+    "start": 158.208,
+    "end": 175.136,
+    "caption_summary": "Having learned about germs, the boy covers his nose and mouth for coughs or sneezes. The girl and her family avoid transmission. Their habits change.",
+    "transcript": "byarima fuawáye fukór bábute zani fari bade ebóla íte áñcálé hañcíle nakoré mukoré gúri de ítala maiyafuarére fuk nofara maiyafuatún góror maincórere fuk nofara ítara solafira adot hásulot bodóliféláyé",
+    "sentence_only": "The poet is well aware of the beauty of the flower and its beauty as well as its beauty, as well as its beauty, its beauty, its beauty, its beauty, its beauty, its beauty, its beauty, its beauty, its beauty, its beauty, its beauty, its beauty, its beauty, its beauty, its beauty, its beauty,",
+    "with_dictionary": "To the extent that the child is well aware of the dangers of being a child, his or her mouth shut and his or her mouth shut, it is only natural for a child to change his or her behavior to a non-native child.",
+    "assistant_review": {
+      "sentence_only_pass": false,
+      "with_dictionary_pass": false
+    }
+  },
+  {
+    "start": 175.36,
+    "end": 180.416,
+    "caption_summary": "Keeping up those practices prevents illness.",
+    "transcript": "ítara zodi e torika muzin solilé ar maníle biyaram cáram noóibou",
+    "sentence_only": "If they don't accept this method, then it's time to quit smoking.",
+    "with_dictionary": "If they follow this strategy, then it is unlikely that they will regret it.",
+    "assistant_review": {
+      "sentence_only_pass": false,
+      "with_dictionary_pass": false
+    }
+  },
+  {
+    "start": 180.672,
+    "end": 184.032,
+    "caption_summary": "Cover the nose and mouth for coughs and sneezes.",
+    "transcript": "hañcíle ar áñcélé nakoré múkore gúri diyo",
+    "sentence_only": "The music is pleasing to the tune of the song.",
+    "with_dictionary": "â€œSpecify the outcome.",
+    "assistant_review": {
+      "sentence_only_pass": false,
+      "with_dictionary_pass": false
+    }
+  },
+  {
+    "start": 184.224,
+    "end": 187.2,
+    "caption_summary": "Wash hands frequently with soap.",
+    "transcript": "hát ókolóre sábon diyoré bicí bici gorí dúiyo",
+    "sentence_only": "Divide the egg by half an inch.",
+    "with_dictionary": "Divide the handler thoroughly by means of the soap.",
+    "assistant_review": {
+      "sentence_only_pass": false,
+      "with_dictionary_pass": false
+    }
+  },
+  {
+    "start": 187.488,
+    "end": 190.272,
+    "caption_summary": "Spit away from where people walk.",
+    "transcript": "áñça uñúça nogoréde zagamaré sepfelaiyo",
+    "sentence_only": "Drag the mouse to the left of the screen.",
+    "with_dictionary": "â€œShut up!",
+    "assistant_review": {
+      "sentence_only_pass": false,
+      "with_dictionary_pass": false
+    }
+  },
+  {
+    "start": 190.464,
+    "end": 194.816,
+    "caption_summary": "Wash clothes and blankets at least weekly.",
+    "transcript": "cátafma de homot ekbár hosuor hombol ókolóre dúiyo",
+    "sentence_only": "Divide the cat's body into equal parts.",
+    "with_dictionary": "Divide the catapult into equal parts.",
+    "assistant_review": {
+      "sentence_only_pass": false,
+      "with_dictionary_pass": false
+    }
+  },
+  {
+    "start": 194.944,
+    "end": 197.76,
+    "caption_summary": "Put blankets in the sun regularly.",
+    "transcript": "hámicá hombol ókolóre roitomaré fúat diyo",
+    "sentence_only": "Please join the procession at the end of the procession.",
+    "with_dictionary": "volunteers are invited to participate in the event.",
+    "assistant_review": {
+      "sentence_only_pass": false,
+      "with_dictionary_pass": false
+    }
+  },
+  {
+    "start": 199.104,
+    "end": 203.648,
+    "caption_summary": "These practices prevent the spread of germs and illness.",
+    "transcript": "íinoré manilé fuk ókol nofaráibou ar honó biyaran sóram noóibou",
+    "sentence_only": "No matter what happens, it won't be easy to find a solution to this problem.",
+    "with_dictionary": "It is unlikely that there will be any future problems with this system.",
+    "assistant_review": {
+      "sentence_only_pass": false,
+      "with_dictionary_pass": false
+    }
+  }
+]

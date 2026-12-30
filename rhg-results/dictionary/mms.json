@@ -1,0 +1,247 @@
+[
+  {
+    "start": 1.216,
+    "end": 5.056,
+    "inference_ms": 86.6,
+    "mms": "thandil hodíyan fukór zóriya óde anan tuáñra hoóifaróne",
+    "exact_match": null
+  },
+  {
+    "start": 6.112,
+    "end": 10.912,
+    "inference_ms": 112.1,
+    "mms": "thándilór fuk ókol bicí-bicí cóñço di ítala bóli suké dahá noza",
+    "exact_match": null
+  },
+  {
+    "start": 11.776,
+    "end": 19.968,
+    "inference_ms": 190.8,
+    "mms": "fúkin dásé nakotún mukótún galotún góliyoré gar bítore barí fécor mazezasé zomi zagoi",
+    "exact_match": null
+  },
+  {
+    "start": 20.48,
+    "end": 24.288,
+    "inference_ms": 93.3,
+    "mms": "é fukín ekzonotú arezonor hañsé fara",
+    "exact_match": null
+  },
+  {
+    "start": 24.448,
+    "end": 31.808,
+    "inference_ms": 160.8,
+    "mms": "ekbar hañcíle ekbar áñcálé tuáñrár galotún nakotún kúthí-kuthí fuk ókol baáiro",
+    "exact_match": null
+  },
+  {
+    "start": 33.888,
+    "end": 46.784,
+    "inference_ms": 312.6,
+    "mms": "zehón fuawáye áñcaiyérár fukíin dásé maiyafuar mukób made cíñçi foijé maiyafuar mukótun fukinin nak bái galbái góliyoré barí fécom maze fukíin saigiyoi",
+    "exact_match": null
+  },
+  {
+    "start": 49.024,
+    "end": 55.104,
+    "inference_ms": 140.4,
+    "mms": "raitou mazé fukíin baríyoré bicí uigiyógoi ítala bóli maiyafuawá biyarime ógiyóiyehón",
+    "exact_match": null
+  },
+  {
+    "start": 56.96,
+    "end": 61.12,
+    "inference_ms": 103.1,
+    "mms": "tóile fukín fará mesal íbar mukób mazé fuk asé",
+    "exact_match": null
+  },
+  {
+    "start": 61.28,
+    "end": 65.664,
+    "inference_ms": 109.1,
+    "mms": "bafe dóijorár maiyafuar mukútun fukín faráiye bafor hátot",
+    "exact_match": null
+  },
+  {
+    "start": 66.912,
+    "end": 69.568,
+    "inference_ms": 86.3,
+    "mms": "tói fukó din niín jinic ókolótu nófara",
+    "exact_match": null
+  },
+  {
+    "start": 69.856,
+    "end": 72.992,
+    "inference_ms": 87.3,
+    "mms": "fuún maiye loiye matúnou fuk faráigiyó",
+    "exact_match": null
+  },
+  {
+    "start": 75.648,
+    "end": 79.392,
+    "inference_ms": 91.0,
+    "mms": "maiyafuatún fuk baríyoré bamaré réyó faráiyé",
+    "exact_match": null
+  },
+  {
+    "start": 79.648,
+    "end": 82.56,
+    "inference_ms": 87.3,
+    "mms": "hodin bade goró gucíthiya byarim óigiyé",
+    "exact_match": null
+  },
+  {
+    "start": 84.096,
+    "end": 86.208,
+    "inference_ms": 68.9,
+    "mms": "séfotunú fukíin fará",
+    "exact_match": null
+  },
+  {
+    "start": 87.008,
+    "end": 92.128,
+    "inference_ms": 110.7,
+    "mms": "hosúor hombol ókolótunó fukín fara endila gorí fukín fará",
+    "exact_match": null
+  },
+  {
+    "start": 92.576,
+    "end": 98.784,
+    "inference_ms": 141.7,
+    "mms": "górogucíta ókolótun fuk faráiyoré biyarima ógiyói ítara oina zonoré yó biyarima gorífélai faré",
+    "exact_match": null
+  },
+  {
+    "start": 99.68,
+    "end": 104.736,
+    "inference_ms": 109.1,
+    "mms": "fukór babute zani fari bade ítara solafire azot hásolót bodólifeláiy",
+    "exact_match": null
+  },
+  {
+    "start": 106.304,
+    "end": 111.104,
+    "inference_ms": 105.2,
+    "mms": "maiye gurabacár muk fusíbolá alada sáf hoór estemal goré",
+    "exact_match": null
+  },
+  {
+    "start": 112.736,
+    "end": 116.96,
+    "inference_ms": 104.0,
+    "mms": "íbayé sábondiyóré ho suor hombol ókolóré yó dué",
+    "exact_match": null
+  },
+  {
+    "start": 117.056,
+    "end": 120.352,
+    "inference_ms": 89.3,
+    "mms": "róitomade fúade belor gorome fuk more",
+    "exact_match": null
+  },
+  {
+    "start": 121.952,
+    "end": 125.12,
+    "inference_ms": 95.9,
+    "mms": "yá bafi yó séfelaite sai siti féla",
+    "exact_match": null
+  },
+  {
+    "start": 125.216,
+    "end": 129.088,
+    "inference_ms": 102.6,
+    "mms": "maincé zeçé neki áñça uñçá nogoçé éçe sepfala",
+    "exact_match": null
+  },
+  {
+    "start": 131.2,
+    "end": 134.88,
+    "inference_ms": 89.5,
+    "mms": "fukór babute zani fari ád dui felai bade muk fusé",
+    "exact_match": null
+  },
+  {
+    "start": 135.776,
+    "end": 138.4,
+    "inference_ms": 84.1,
+    "mms": "ítala fúnofmare fuk nofará",
+    "exact_match": null
+  },
+  {
+    "start": 138.496,
+    "end": 140.384,
+    "inference_ms": 65.3,
+    "mms": "ar kúnomáre fuk nái",
+    "exact_match": null
+  },
+  {
+    "start": 141.696,
+    "end": 152.544,
+    "inference_ms": 264.7,
+    "mms": "bafe biyarima zórfawár muk dóri bade átoré sábondi dúifela nizor muk dóribar abótou ítara ehón begúne góno-gono tarár hátoré dúe",
+    "exact_match": null
+  },
+  {
+    "start": 152.64,
+    "end": 156.896,
+    "inference_ms": 103.0,
+    "mms": "ítala ítarátun yíanor zóriya biyaramwá bicí hoómiki",
+    "exact_match": null
+  },
+  {
+    "start": 158.208,
+    "end": 175.136,
+    "inference_ms": 407.0,
+    "mms": "byarima fuawáye fukór bábute zani fari bade ebóla íte áñcálé hañcíle nakoré mukoré gúri de ítala maiyafuarére fuk nofara maiyafuatún góror maincórere fuk nofara ítara solafira adot hásulot bodóliféláyé",
+    "exact_match": null
+  },
+  {
+    "start": 175.36,
+    "end": 180.416,
+    "inference_ms": 107.3,
+    "mms": "ítara zodi e torika muzin solilé ar maníle biyaram cáram noóibou",
+    "exact_match": null
+  },
+  {
+    "start": 180.672,
+    "end": 184.032,
+    "inference_ms": 91.4,
+    "mms": "hañcíle ar áñcélé nakoré múkore gúri diyo",
+    "exact_match": null
+  },
+  {
+    "start": 184.224,
+    "end": 187.2,
+    "inference_ms": 86.9,
+    "mms": "hát ókolóre sábon diyoré bicí bici gorí dúiyo",
+    "exact_match": null
+  },
+  {
+    "start": 187.488,
+    "end": 190.272,
+    "inference_ms": 87.4,
+    "mms": "áñça uñúça nogoréde zagamaré sepfelaiyo",
+    "exact_match": null
+  },
+  {
+    "start": 190.464,
+    "end": 194.816,
+    "inference_ms": 105.5,
+    "mms": "cátafma de homot ekbár hosuor hombol ókolóre dúiyo",
+    "exact_match": null
+  },
+  {
+    "start": 194.944,
+    "end": 197.76,
+    "inference_ms": 87.1,
+    "mms": "hámicá hombol ókolóre roitomaré fúat diyo",
+    "exact_match": null
+  },
+  {
+    "start": 199.104,
+    "end": 203.648,
+    "inference_ms": 108.0,
+    "mms": "íinoré manilé fuk ókol nofaráibou ar honó biyaran sóram noóibou",
+    "exact_match": null
+  }
+]

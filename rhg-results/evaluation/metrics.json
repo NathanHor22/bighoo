@@ -1,0 +1,52 @@
+{
+  "manual_sample_rows": [
+    2156,
+    4969,
+    1622,
+    757,
+    4881,
+    3050,
+    681,
+    3862,
+    4546,
+    3135,
+    4508,
+    3321,
+    226,
+    2218,
+    947,
+    1507,
+    2194,
+    428,
+    4865,
+    3403,
+    1819,
+    3926,
+    4175,
+    4029,
+    1099,
+    3179,
+    454,
+    778,
+    1446,
+    2155
+  ],
+  "original_path": "D:\\bighoo-lab\\base",
+  "tuned_path": "D:\\bighoo-lab\\rhg-en-stage2",
+  "beam_width": 4,
+  "token_limit": 72,
+  "original": {
+    "sentences": 500,
+    "chrf++": 15.42,
+    "bleu": 0.37,
+    "verbatim_matches": 0,
+    "case_punctuation_folded_matches": 0
+  },
+  "tuned": {
+    "sentences": 500,
+    "chrf++": 37.47,
+    "bleu": 18.32,
+    "verbatim_matches": 14,
+    "case_punctuation_folded_matches": 14
+  }
+}

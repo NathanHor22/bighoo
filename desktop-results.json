@@ -1,0 +1,362 @@
+[
+  {
+    "source_language": "Rohingya",
+    "line": 236,
+    "source": "Ek minith entezar goro.",
+    "reference": "Please wait a minute.",
+    "raw_english": "I want to be happy.",
+    "raw_ms": 531,
+    "retrieved_rows": [
+      2722,
+      2570,
+      2757,
+      4008,
+      1291
+    ],
+    "english_with_examples": "The clock strikes the half hour.",
+    "malay_from_reference": "Sila tunggu sebentar.",
+    "second_leg_ms": 642
+  },
+  {
+    "source_language": "Rohingya",
+    "line": 242,
+    "source": "Tommy-e hitar mubail-gwa gorot felai giyoi.",
+    "reference": "Tommy left his phone at home.",
+    "raw_english": "Tommy-e hitar mubail-gwa gorot felai giyoi.",
+    "raw_ms": 858,
+    "retrieved_rows": [
+      136,
+      3454,
+      1824,
+      1549,
+      922
+    ],
+    "english_with_examples": "Tommy does that really well.",
+    "malay_from_reference": "Tommy meninggalkan telefonnya di rumah.",
+    "second_leg_ms": 553
+  },
+  {
+    "source_language": "Rohingya",
+    "line": 276,
+    "source": "Gelde-haliya tua*r fua*ti hone giye?",
+    "reference": "Who went with you yesterday?",
+    "raw_english": "What’s the current situation like?",
+    "raw_ms": 555,
+    "retrieved_rows": [
+      2128,
+      1194,
+      292,
+      991,
+      383
+    ],
+    "english_with_examples": "Where is your brother gone?",
+    "malay_from_reference": "Siapa yang pergi bersama anda semalam?",
+    "second_leg_ms": 502
+  },
+  {
+    "source_language": "Rohingya",
+    "line": 330,
+    "source": "Aa*i fulishore zanai tu*i so niki?",
+    "reference": "Do you want me to tell the police?",
+    "raw_english": "Aa*i fulishore zanai tu*i so niki?",
+    "raw_ms": 722,
+    "retrieved_rows": [
+      450,
+      489,
+      1552,
+      102,
+      916
+    ],
+    "english_with_examples": "Do you think I did it, do you?",
+    "malay_from_reference": "Adakah anda mahu saya beritahu polis?",
+    "second_leg_ms": 570
+  },
+  {
+    "source_language": "Rohingya",
+    "line": 375,
+    "source": "Hakiki ki oyede aa*i no'zani.",
+    "reference": "I don't know what actually happened.",
+    "raw_english": "It’s true that aa*i no’zani exists.",
+    "raw_ms": 683,
+    "retrieved_rows": [
+      1875,
+      334,
+      382,
+      1681,
+      3436
+    ],
+    "english_with_examples": "I really don't know what to do.",
+    "malay_from_reference": "Saya tidak tahu apa sebenarnya yang berlaku.",
+    "second_leg_ms": 724
+  },
+  {
+    "source_language": "Rohingya",
+    "line": 513,
+    "source": "Bas iyan ki relor estheshonot za niki?",
+    "reference": "Does this bus go to the train station?",
+    "raw_english": "So, who is the relor estheshonot za niki?",
+    "raw_ms": 835,
+    "retrieved_rows": [
+      1537,
+      3463,
+      987,
+      1153,
+      3334
+    ],
+    "english_with_examples": "Is this the reason for the beauty of it?",
+    "malay_from_reference": "Adakah bas ini pergi ke stesen kereta api?",
+    "second_leg_ms": 723
+  },
+  {
+    "source_language": "Rohingya",
+    "line": 555,
+    "source": "Aa*ra a*zi no'zai-goi.",
+    "reference": "We're not lost.",
+    "raw_english": "They are not the same.",
+    "raw_ms": 396,
+    "retrieved_rows": [
+      2149,
+      952,
+      4924,
+      4039,
+      847
+    ],
+    "english_with_examples": "We have not visited any tourist spots yet.",
+    "malay_from_reference": "Kita tidak sesat.",
+    "second_leg_ms": 322
+  },
+  {
+    "source_language": "Rohingya",
+    "line": 918,
+    "source": "Tua*re aa*r mubail nombor no'hoyum.",
+    "reference": "I'm not telling you my phone number.",
+    "raw_english": "Tua*re aa*r mubail no’hoyum.",
+    "raw_ms": 775,
+    "retrieved_rows": [
+      1603,
+      856,
+      1824,
+      398,
+      417
+    ],
+    "english_with_examples": "My parents love you. That number is just perfect.",
+    "malay_from_reference": "Saya tidak akan beritahu anda nombor telefon saya.",
+    "second_leg_ms": 805
+  },
+  {
+    "source_language": "Rohingya",
+    "line": 980,
+    "source": "Aa*ra ki hitaralla eRe entezar gori fariyum ne?",
+    "reference": "Can we wait for them here?",
+    "raw_english": "What is the reason for Aa*ra ki hitaralla eRe entezar gori fariyum?",
+    "raw_ms": 1353,
+    "retrieved_rows": [
+      2341,
+      1562,
+      476,
+      1766,
+      1618
+    ],
+    "english_with_examples": "Can we go to the tourist office now?",
+    "malay_from_reference": "Bolehkah kita menunggu mereka di sini?",
+    "second_leg_ms": 772
+  },
+  {
+    "source_language": "Rohingya",
+    "line": 1017,
+    "source": "Hono kiyo dhorar ne?",
+    "reference": "Is anybody afraid?",
+    "raw_english": "How much is it?",
+    "raw_ms": 402,
+    "retrieved_rows": [
+      1208,
+      2837,
+      20,
+      164,
+      184
+    ],
+    "english_with_examples": "Is anyone there?",
+    "malay_from_reference": "Adakah sesiapa yang takut?",
+    "second_leg_ms": 458
+  },
+  {
+    "source_language": "Rohingya",
+    "line": 1521,
+    "source": "Tua*r nassa toyar.",
+    "reference": "Your breakfast is ready.",
+    "raw_english": "Tua*r nassa toyar.",
+    "raw_ms": 498,
+    "retrieved_rows": [
+      485,
+      1780,
+      109,
+      437,
+      753
+    ],
+    "english_with_examples": "Take your pills.",
+    "malay_from_reference": "Makanan sarapan anda sudah siap.",
+    "second_leg_ms": 524
+  },
+  {
+    "source_language": "Rohingya",
+    "line": 3918,
+    "source": "Melissa hoRe?",
+    "reference": "Where's Melissa?",
+    "raw_english": "Where is Melissa?",
+    "raw_ms": 280,
+    "retrieved_rows": [
+      957,
+      1369,
+      4478,
+      8,
+      220
+    ],
+    "english_with_examples": "Where is Melissa?",
+    "malay_from_reference": "Di mana Melissa?",
+    "second_leg_ms": 229
+  },
+  {
+    "source_language": "Rohingya",
+    "line": 1808,
+    "source": "Tua*ttu keriya ho*tte diya fore?",
+    "reference": "When's your rent due?",
+    "raw_english": "Why do you praise Tua*ttu?",
+    "raw_ms": 583,
+    "retrieved_rows": [
+      1105,
+      313,
+      1560,
+      3538,
+      4432
+    ],
+    "english_with_examples": "How long do you have to eat lunch?",
+    "malay_from_reference": "Bila bayaran sewa kamu perlu dibayar?",
+    "second_leg_ms": 570
+  },
+  {
+    "source_language": "Rohingya",
+    "line": 790,
+    "source": "Aa*i hibare raitta hanar dot diyi.",
+    "reference": "I invited her to dinner.",
+    "raw_english": "Aa*i hibare raitta hanar dot diyi.",
+    "raw_ms": 606,
+    "retrieved_rows": [
+      145,
+      3798,
+      210,
+      2849,
+      3291
+    ],
+    "english_with_examples": "I believed her.",
+    "malay_from_reference": "Saya menjemputnya untuk makan malam.",
+    "second_leg_ms": 512
+  },
+  {
+    "source_language": "Rohingya",
+    "line": 4918,
+    "source": "Hitar hoilla duf-dufani ebbe thik ase.",
+    "reference": "His heartbeat is absolutely normal.",
+    "raw_english": "Hitar hoilla duf-dufani was very tired.",
+    "raw_ms": 618,
+    "retrieved_rows": [
+      336,
+      4834,
+      4666,
+      2429,
+      4739
+    ],
+    "english_with_examples": "He's been dragging his feet.",
+    "malay_from_reference": "Denyutan jantungnya sangat normal.",
+    "second_leg_ms": 642
+  },
+  {
+    "source_language": "Bangla",
+    "source": "আমার নাম রহিম।",
+    "reference": "My name is Rahim.",
+    "raw_english": "My name is Rahim.",
+    "raw_ms": 523,
+    "malay_from_model_english": "Nama saya ialah Rahim.",
+    "second_leg_ms": 385
+  },
+  {
+    "source_language": "Bangla",
+    "source": "আমি জানি না।",
+    "reference": "I don't know.",
+    "raw_english": "I don’t know.",
+    "raw_ms": 387,
+    "malay_from_model_english": "Saya tidak tahu.",
+    "second_leg_ms": 351
+  },
+  {
+    "source_language": "Bangla",
+    "source": "আমি ঘটনাটা দেখিনি।",
+    "reference": "I didn't see the incident.",
+    "raw_english": "I didn’t see the incident.",
+    "raw_ms": 489,
+    "malay_from_model_english": "Saya tidak nampak insiden tersebut.",
+    "second_leg_ms": 537
+  },
+  {
+    "source_language": "Bangla",
+    "source": "আমার ভাই হাসপাতালে আছে।",
+    "reference": "My brother is in the hospital.",
+    "raw_english": "My brother is in the hospital.",
+    "raw_ms": 457,
+    "malay_from_model_english": "Abang saya berada di hospital.",
+    "second_leg_ms": 405
+  },
+  {
+    "source_language": "Bangla",
+    "source": "আমি তিন দিন আগে এসেছি।",
+    "reference": "I arrived three days ago.",
+    "raw_english": "I came here three days ago.",
+    "raw_ms": 422,
+    "malay_from_model_english": "Saya datang ke sini tiga hari yang lalu.",
+    "second_leg_ms": 690
+  },
+  {
+    "source_language": "Bangla",
+    "source": "আমার ফোন হারিয়ে গেছে।",
+    "reference": "I lost my phone.",
+    "raw_english": "I’ve lost my phone.",
+    "raw_ms": 526,
+    "malay_from_model_english": "Saya telah kehilangan telefon saya.",
+    "second_leg_ms": 629
+  },
+  {
+    "source_language": "Bangla",
+    "source": "আমার একটু পানি দরকার।",
+    "reference": "I need some water.",
+    "raw_english": "I need some water.",
+    "raw_ms": 397,
+    "malay_from_model_english": "Saya perlukan sedikit air.",
+    "second_leg_ms": 396
+  },
+  {
+    "source_language": "Bangla",
+    "source": "আমার একজন দোভাষী দরকার।",
+    "reference": "I need an interpreter.",
+    "raw_english": "I need a translator.",
+    "raw_ms": 395,
+    "malay_from_model_english": "Saya perlukan penterjemah.",
+    "second_leg_ms": 493
+  },
+  {
+    "source_language": "Bangla",
+    "source": "আমার সঙ্গে দুইজন আছে।",
+    "reference": "There are two people with me.",
+    "raw_english": "There are two people with me.",
+    "raw_ms": 504,
+    "malay_from_model_english": "Ada dua orang bersama saya.",
+    "second_leg_ms": 437
+  },
+  {
+    "source_language": "Bangla",
+    "source": "আমি ওকে চিনি না।",
+    "reference": "I don't know that person.",
+    "raw_english": "I don’t know her.",
+    "raw_ms": 441,
+    "malay_from_model_english": "Saya tidak mengenalnya.",
+    "second_leg_ms": 367
+  }
+]

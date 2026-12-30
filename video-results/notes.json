@@ -1,0 +1,164 @@
+{
+  "source": "Bengal Creative Media, Hygiene Education Against the Flu (Rohingya with English subtitles), CC BY 4.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Tandil_beyaram_fuk_ki%EF%BC%9F_-_Hygiene_Education_Against_the_Flu_(Rohingya_w._English_Subtitles).webm",
+  "meaning": "Manually paraphrased from on-screen English captions. Index from 1. Windows 24 and 25 share a caption and count as one unit.",
+  "captions": [
+    "What causes flu? The speaker links it to germs.",
+    "The germs causing flu are too small to see.",
+    "Germs enter through the mouth and nose, multiply and collect in the respiratory system.",
+    "Germs pass between people.",
+    "When someone sneezes or coughs, millions of germs leave through the mouth and nose.",
+    "The boy sneezes onto the girl’s face. Germs enter through her nose and mouth and multiply in her respiratory system.",
+    "The germs multiply at night and the girl falls ill.",
+    "Germs spread and are present on her face.",
+    "Her father gets germs on his hands when he touches her face.",
+    "Objects can carry germs.",
+    "The mother picks up germs by touching the phone.",
+    "Germs multiply and pass from the girl to her parents.",
+    "The whole family falls ill within days.",
+    "Spit can transmit germs.",
+    "Clothes and blankets can spread germs. These are ways transmission happens.",
+    "The entire family is ill and can now infect other people.",
+    "They change their habits once they learn about germs.",
+    "The mother wipes the baby’s face with a separate clean cloth.",
+    "She uses soap to wash the clothes and blankets.",
+    "The sun’s heat kills germs as the items dry.",
+    "The father pays attention to where he spits.",
+    "He spits away from places where people walk.",
+    "Learning about germs makes him wash his hands and face.",
+    "Germs have not reached the phone. [Caption spans 24 and 25.]",
+    "Continuation of the caption about the phone in 24.",
+    "The father washes his hands with soap after touching his sick daughter’s face, before touching his own. They wash their hands often.",
+    "This reduces the chance of illness.",
+    "Having learned about germs, the boy covers his nose and mouth for coughs or sneezes. The girl and her family avoid transmission. Their habits change.",
+    "Keeping up those practices prevents illness.",
+    "Cover the nose and mouth for coughs and sneezes.",
+    "Wash hands frequently with soap.",
+    "Spit away from where people walk.",
+    "Wash clothes and blankets at least weekly.",
+    "Put blankets in the sun regularly.",
+    "These practices prevent the spread of germs and illness."
+  ],
+  "lexicon": "https://huggingface.co/datasets/rohingyalanguage/rohingya-hanifi-rohingyalish-english/tree/5cd3344bd0653835af3fc53ad759852aae94f058",
+  "probes": {
+    "nose": {
+      "ids": [
+        9443
+      ],
+      "windows": [
+        3,
+        5,
+        6,
+        28,
+        30
+      ]
+    },
+    "soap": {
+      "ids": [
+        13128,
+        13129,
+        13130
+      ],
+      "windows": [
+        19,
+        26,
+        31
+      ]
+    },
+    "blanket": {
+      "ids": [
+        1776
+      ],
+      "windows": [
+        15,
+        19,
+        33,
+        34
+      ]
+    },
+    "face": {
+      "ids": [
+        5397,
+        5398,
+        5400,
+        5401
+      ],
+      "windows": [
+        6,
+        8,
+        9,
+        18,
+        23,
+        26
+      ]
+    },
+    "father": {
+      "ids": [
+        5483,
+        5484,
+        5485,
+        5486,
+        5487,
+        5488,
+        5489
+      ],
+      "windows": [
+        9,
+        21,
+        26
+      ]
+    },
+    "night": {
+      "ids": [
+        9377
+      ],
+      "windows": [
+        7
+      ]
+    },
+    "spit": {
+      "ids": [
+        13314,
+        13315
+      ],
+      "windows": [
+        14,
+        21,
+        22,
+        32
+      ]
+    },
+    "phone": {
+      "ids": [
+        10342,
+        10343
+      ],
+      "windows": [
+        11,
+        24
+      ]
+    },
+    "sun": {
+      "ids": [
+        13702,
+        13703
+      ],
+      "windows": [
+        20,
+        34
+      ]
+    },
+    "hand": {
+      "ids": [
+        6440,
+        6441
+      ],
+      "windows": [
+        9,
+        23,
+        26,
+        31
+      ]
+    }
+  }
+}

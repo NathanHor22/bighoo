@@ -1,0 +1,472 @@
+{
+  "config": {
+    "model": "Helsinki-NLP/opus-mt-tc-bible-big-inc-en",
+    "sha256": "a61aef2d82a5c9d619fc0176148e22ea130ae08a4bd24eac805b90b810b84d67",
+    "mms_sha256": "6eeafe1c3f006dacc0782a9edcbd6a1814a32c5c7edfc0f3556c8e0bf81dc564",
+    "beams": 4,
+    "token_limit": 72,
+    "device": "cuda:0"
+  },
+  "predictions": [
+    {
+      "window": 1,
+      "start": 1.216,
+      "end": 5.056,
+      "source": "thandil hodíyan fukór zóriya óde anan tuáñra hoóifaróne",
+      "english": "आप्र्रा क्रा क्रा क्रा कार",
+      "ms": 460.4
+    },
+    {
+      "window": 2,
+      "start": 6.112,
+      "end": 10.912,
+      "source": "thándilór fuk ókol bicí-bicí cóñço di ítala bóli suké dahá noza",
+      "english": "thándilór fuk ókol bicí-bicí cóço di ítala bóli suké dahá noza",
+      "ms": 394.1
+    },
+    {
+      "window": 3,
+      "start": 11.776,
+      "end": 19.968,
+      "source": "fúkin dásé nakotún mukótún galotún góliyoré gar bítore barí fécor mazezasé zomi zagoi",
+      "english": "fúkin dásé nakotún mukótún galotún gólioré gar bítore barí fécor mazezasé zomi zagoi",
+      "ms": 396.8
+    },
+    {
+      "window": 4,
+      "start": 20.48,
+      "end": 24.288,
+      "source": "é fukín ekzonotú arezonor hañsé fara",
+      "english": "é fukín ekzonotú arezonor hañsé fara",
+      "ms": 176.9
+    },
+    {
+      "window": 5,
+      "start": 24.448,
+      "end": 31.808,
+      "source": "ekbar hañcíle ekbar áñcálé tuáñrár galotún nakotún kúthí-kuthí fuk ókol baáiro",
+      "english": "ekbar hañcíle ekbarácálé tuárár galotún nakotún kúthí-kuthí fukók ókol baáiro",
+      "ms": 424.4
+    },
+    {
+      "window": 6,
+      "start": 33.888,
+      "end": 46.784,
+      "source": "zehón fuawáye áñcaiyérár fukíin dásé maiyafuar mukób made cíñçi foijé maiyafuar mukótun fukinin nak bái galbái góliyoré barí fécom maze fukíin saigiyoi",
+      "english": "zehón fuawáye áñcaiér fukíin dásé mayyafuar mukób made cíçi foijçé mayafuar mukótun fukinin nak b�",
+      "ms": 459.4
+    },
+    {
+      "window": 7,
+      "start": 49.024,
+      "end": 55.104,
+      "source": "raitou mazé fukíin baríyoré bicí uigiyógoi ítala bóli maiyafuawá biyarime ógiyóiyehón",
+      "english": "raitou mazé fukíin baríyoré bicí uigiyógoi ítala bóli maiyafuawá biyarime ógiyóyehón",
+      "ms": 405.8
+    },
+    {
+      "window": 8,
+      "start": 56.96,
+      "end": 61.12,
+      "source": "tóile fukín fará mesal íbar mukób mazé fuk asé",
+      "english": "tóile fukín fará mesal íbar mukób mazé fuk asé",
+      "ms": 222.1
+    },
+    {
+      "window": 9,
+      "start": 61.28,
+      "end": 65.664,
+      "source": "bafe dóijorár maiyafuar mukútun fukín faráiye bafor hátot",
+      "english": "bafe dóijorár mayayafuar mukútun fukín faráye baátot",
+      "ms": 252.3
+    },
+    {
+      "window": 10,
+      "start": 66.912,
+      "end": 69.568,
+      "source": "tói fukó din niín jinic ókolótu nófara",
+      "english": "tói fukó din niín jinic ókolótu nófara",
+      "ms": 210.8
+    },
+    {
+      "window": 11,
+      "start": 69.856,
+      "end": 72.992,
+      "source": "fuún maiye loiye matúnou fuk faráigiyó",
+      "english": "fún may loiye matúnou fuk farágigiyó",
+      "ms": 156.8
+    },
+    {
+      "window": 12,
+      "start": 75.648,
+      "end": 79.392,
+      "source": "maiyafuatún fuk baríyoré bamaré réyó faráiyé",
+      "english": "maiyafuatún fuk baríyoré bamaré réyó faráiyé",
+      "ms": 217.5
+    },
+    {
+      "window": 13,
+      "start": 79.648,
+      "end": 82.56,
+      "source": "hodin bade goró gucíthiya byarim óigiyé",
+      "english": "Hodin bade goró gucíthiya byarim óigiyé",
+      "ms": 167.7
+    },
+    {
+      "window": 14,
+      "start": 84.096,
+      "end": 86.208,
+      "source": "séfotunú fukíin fará",
+      "english": "séfotunú fukíin fará",
+      "ms": 119.1
+    },
+    {
+      "window": 15,
+      "start": 87.008,
+      "end": 92.128,
+      "source": "hosúor hombol ókolótunó fukín fara endila gorí fukín fará",
+      "english": "hosúor hombol ókolótunó fukín fara endala gorí fukín fará",
+      "ms": 262.4
+    },
+    {
+      "window": 16,
+      "start": 92.576,
+      "end": 98.784,
+      "source": "górogucíta ókolótun fuk faráiyoré biyarima ógiyói ítara oina zonoré yó biyarima gorífélai faré",
+      "english": "górogucíta ókolótun fuk faráiyooré biyarima ógiyói ítara oina zonoré yó biyarima gorífélai faré",
+      "ms": 444.8
+    },
+    {
+      "window": 17,
+      "start": 99.68,
+      "end": 104.736,
+      "source": "fukór babute zani fari bade ítara solafire azot hásolót bodólifeláiy",
+      "english": "fukór babute zani fari bade ítara solafire azot hásolót bodólfeláiy",
+      "ms": 288.4
+    },
+    {
+      "window": 18,
+      "start": 106.304,
+      "end": 111.104,
+      "source": "maiye gurabacár muk fusíbolá alada sáf hoór estemal goré",
+      "english": "mayae gurbacár let fusíbolá alada sáf hoór estemal goré",
+      "ms": 256.7
+    },
+    {
+      "window": 19,
+      "start": 112.736,
+      "end": 116.96,
+      "source": "íbayé sábondiyóré ho suor hombol ókolóré yó dué",
+      "english": "íbayé sábondióré ho suor hombol ókolóré yó dué",
+      "ms": 271.9
+    },
+    {
+      "window": 20,
+      "start": 117.056,
+      "end": 120.352,
+      "source": "róitomade fúade belor gorome fuk more",
+      "english": "róitomade fúade belor gorome fuk more",
+      "ms": 129.8
+    },
+    {
+      "window": 21,
+      "start": 121.952,
+      "end": 125.12,
+      "source": "yá bafi yó séfelaite sai siti féla",
+      "english": "आप आप आप आप आप आप आप आप",
+      "ms": 405.8
+    },
+    {
+      "window": 22,
+      "start": 125.216,
+      "end": 129.088,
+      "source": "maincé zeçé neki áñça uñçá nogoçé éçe sepfala",
+      "english": "maincé zeçé neki áñça uçá nogoçé éçe sepfala",
+      "ms": 272.8
+    },
+    {
+      "window": 23,
+      "start": 131.2,
+      "end": 134.88,
+      "source": "fukór babute zani fari ád dui felai bade muk fusé",
+      "english": "Fukór babute zani farád two felai bade let fusé",
+      "ms": 187.3
+    },
+    {
+      "window": 24,
+      "start": 135.776,
+      "end": 138.4,
+      "source": "ítala fúnofmare fuk nofará",
+      "english": "ítala fúnofmare fuk nofará",
+      "ms": 128.8
+    },
+    {
+      "window": 25,
+      "start": 138.496,
+      "end": 140.384,
+      "source": "ar kúnomáre fuk nái",
+      "english": "ar kúnomáre fuk nái",
+      "ms": 113.9
+    },
+    {
+      "window": 26,
+      "start": 141.696,
+      "end": 152.544,
+      "source": "bafe biyarima zórfawár muk dóri bade átoré sábondi dúifela nizor muk dóribar abótou ítara ehón begúne góno-gono tarár hátoré dúe",
+      "english": "bafe biarima zórfawár leave dóri bade átoré sábondi dúifela nizor leave dóribar abótou ítara ehón begúne gó",
+      "ms": 468.3
+    },
+    {
+      "window": 27,
+      "start": 152.64,
+      "end": 156.896,
+      "source": "ítala ítarátun yíanor zóriya biyaramwá bicí hoómiki",
+      "english": "ítala ítarátun yíanor zóriya biaramwá bicí hoómiki",
+      "ms": 252.2
+    },
+    {
+      "window": 28,
+      "start": 158.208,
+      "end": 175.136,
+      "source": "byarima fuawáye fukór bábute zani fari bade ebóla íte áñcálé hañcíle nakoré mukoré gúri de ítala maiyafuarére fuk nofara maiyafuatún góror maincórere fuk nofara ítara solafira adot hásulot bodóliféláyé",
+      "english": "byarima fuawóye fukór bábute zani fari bade ebóla íte áácálé hañcíle nakoré mokoorúri de útala maiyafu",
+      "ms": 453.5
+    },
+    {
+      "window": 29,
+      "start": 175.36,
+      "end": 180.416,
+      "source": "ítara zodi e torika muzin solilé ar maníle biyaram cáram noóibou",
+      "english": "ítara zodi e torika muzin solilé ar maníle biaram cáram noóibou",
+      "ms": 242.4
+    },
+    {
+      "window": 30,
+      "start": 180.672,
+      "end": 184.032,
+      "source": "hañcíle ar áñcélé nakoré múkore gúri diyo",
+      "english": "hañcíle ar áññcé nakoré múkore gúri diyo",
+      "ms": 236.8
+    },
+    {
+      "window": 31,
+      "start": 184.224,
+      "end": 187.2,
+      "source": "hát ókolóre sábon diyoré bicí bici gorí dúiyo",
+      "english": "hát ókolóre sábon dioré bicí bici gorí dúiyo",
+      "ms": 277.2
+    },
+    {
+      "window": 32,
+      "start": 187.488,
+      "end": 190.272,
+      "source": "áñça uñúça nogoréde zagamaré sepfelaiyo",
+      "english": "áñça uñúça nogoréde zagamaré sepfelaiyo",
+      "ms": 259.1
+    },
+    {
+      "window": 33,
+      "start": 190.464,
+      "end": 194.816,
+      "source": "cátafma de homot ekbár hosuor hombol ókolóre dúiyo",
+      "english": "átafma de homot ekbár hosuor hombol ókolóre dúiyo",
+      "ms": 291.7
+    },
+    {
+      "window": 34,
+      "start": 194.944,
+      "end": 197.76,
+      "source": "hámicá hombol ókolóre roitomaré fúat diyo",
+      "english": "hámicá hombol ókolóre roitomaré fúat diyo",
+      "ms": 213.8
+    },
+    {
+      "window": 35,
+      "start": 199.104,
+      "end": 203.648,
+      "source": "íinoré manilé fuk ókol nofaráibou ar honó biyaran sóram noóibou",
+      "english": "íinoré manilé fuk ókol nofaráibou ar honó biyaran sóram noóibou",
+      "ms": 292.4
+    },
+    {
+      "row": 2156,
+      "source": "Ais kirim haile aa*ttu hamisha kushi lage.",
+      "english": "And it came to pass, that, behold, two women stood by him.",
+      "ms": 127.8
+    },
+    {
+      "row": 4969,
+      "source": "Aa*i zainto sai, bana Enter thip sibi yore aa*i hono ugga lekar shur golai faijjum ne?",
+      "english": "Is it possible for me to make it so that I don't have to do this again?",
+      "ms": 179.5
+    },
+    {
+      "row": 1622,
+      "source": "Hitara hoyede hitara duka hail.",
+      "english": "There was a lot of yelling and making a lot of noise.",
+      "ms": 103.0
+    },
+    {
+      "row": 757,
+      "source": "Jack-e iiyaanor babute misa hota hoil.",
+      "english": "Jack-e Ianor babe gets hot with holler.",
+      "ms": 113.8
+    },
+    {
+      "row": 4881,
+      "source": "Beshir bhag mamelat, kaar eksidhen beshi oi takede gum hom oibar zoriya.",
+      "english": "And as I beheld, there fell upon me many beasts, and upon every creeping thing that is upon the earth, and great powers.",
+      "ms": 203.5
+    },
+    {
+      "row": 3050,
+      "source": "Ekdhilla o*lor thif-ola dui zon manush nai.",
+      "english": "And the two shall become one flesh: so that they are no longer two, but one flesh.",
+      "ms": 142.8
+    },
+    {
+      "row": 681,
+      "source": "Tua*ttun zendhilla goribar ash'shil tu*i hendhilla no'goror kiya?",
+      "english": "tua*ttun zendhilla goribar ash'shil tu*i hendhilla no'goor kiya?",
+      "ms": 227.1
+    },
+    {
+      "row": 3862,
+      "source": "Tu*i Jimsor hotar owre tuakkol gori no'fariba hite beggunore kushi goribolla kushish gorede hetolla.",
+      "english": "tu*i jimsor hotar owre tuakkol gori no'fariba hite beggunore kushi goribolla kushish gorde hetola.",
+      "ms": 296.2
+    },
+    {
+      "row": 4546,
+      "source": "Muhammad-e Marie're moshora derde hiba ze*tte fuain sar hetunot hite bazar goitto zar babute.",
+      "english": "Muhammed-e Marie're moshora derde hiba ze*te fuain as heunot het bazar goitto zar babute.",
+      "ms": 260.8
+    },
+    {
+      "row": 3135,
+      "source": "Karun borbad nodibolla hite laithgin bon gori diye.",
+      "english": "Karun borbad nodibola hit laithgin bon gori diye.",
+      "ms": 143.3
+    },
+    {
+      "row": 4508,
+      "source": "9'ttun 3 haRi zailegoi aar hodun taibo?",
+      "english": "9'tun 3 haRi zilegoi aar hodun taibo?",
+      "ms": 151.8
+    },
+    {
+      "row": 3321,
+      "source": "Caroline, aa*ra aziya ratiya fatol dil loyore gum zaiyum!",
+      "english": "Caroline, aa*ra aziya ratiya fatol dill loyore gum zaiyum!",
+      "ms": 208.0
+    },
+    {
+      "row": 226,
+      "source": "Tommy-e iiyan gorok aa*i sai.",
+      "english": "Tommy-e Iyan Gorok aa*i can.",
+      "ms": 125.4
+    },
+    {
+      "row": 2218,
+      "source": "Ma fuar dormiyanor kimoti talukatore tu*i hotom gori no'fariba.",
+      "english": "My fur dormiyanor kimoti taluktore tu*i hotom gori no’fariba.",
+      "ms": 222.2
+    },
+    {
+      "row": 947,
+      "source": "Jacob-ore iiyan goraito zaiyore aa*ttu moshkil oiye.",
+      "english": "Jacob-ore iyan goraito zaiiore a*ttu moshkil oiye.",
+      "ms": 172.7
+    },
+    {
+      "row": 1507,
+      "source": "Aa*rar torika mozin aa*ra iiyan faisala goriyum.",
+      "english": "aa*rar torika mozin aa*ra iian judgmentala goraiyam.",
+      "ms": 163.7
+    },
+    {
+      "row": 2194,
+      "source": "Aa*i gura-gara hodi no, mogor desh iyanor raza. Aa*re erido aar mago tu*i ki bokshish so.",
+      "english": "aa**i guara-gara hodi no, mogor desh yanor raza. aa*re erido aar mago tu*i ki bokshish so.",
+      "ms": 309.6
+    },
+    {
+      "row": 428,
+      "source": "Kiyolla tu*i ek fiyala kofi haito butore no'ayor?",
+      "english": "What are some of the funniest things you’ve ever done?",
+      "ms": 134.6
+    },
+    {
+      "row": 4865,
+      "source": "Buska gin Muhammad-e etim-hanat dil.",
+      "english": "Buska gin Muhammad-e etim-hanat Dil.",
+      "ms": 105.8
+    },
+    {
+      "row": 3403,
+      "source": "Jacob-e sef-gular maza gan thoinor hosorar ga*ddat felai diye.",
+      "english": "Jacob-e sef-gular maza gan tóinor hosorar ga*ddat felai diye.",
+      "ms": 212.0
+    },
+    {
+      "row": 1819,
+      "source": "Tu*i iiyan foson goriba.",
+      "english": "Tu**i iyan foson goriba.",
+      "ms": 83.6
+    },
+    {
+      "row": 3926,
+      "source": "Sainbuthot maze ghondhaye 55 (fonzaish-faa*s) mail solai faribo hoi leki dileyo, Jack'e aro beshi rahai solat ash'shil.",
+      "english": "And he had upon him an hundred and forty-four cubits, and his height was great, and his raiment was pale, and his raiment was pale, and he saw the sunrising, and the moon shone.",
+      "ms": 279.4
+    },
+    {
+      "row": 4175,
+      "source": "Alex-e hitar akheri ratiyar hanat mozar-mozar hota hoye aar hitar kissu fua*jja okkolottu gom no'lage.",
+      "english": "Alex-e-Hitar ekhir ratiyar hanat mozar-mozar hota hai aar hitar kissu fu*ja kokolottu gom no'lage.",
+      "ms": 284.4
+    },
+    {
+      "row": 4029,
+      "source": "Nasoiya ginore dhola fushakot saite komzuroddhoil lage, mogor hitara ghurad dhoil doro.",
+      "english": "Nasoiya ginore shoots phosphorous plants, moth-eaten shrubs, and drywall shrubs.",
+      "ms": 203.9
+    },
+    {
+      "row": 1099,
+      "source": "Aa*re ze*tte findhik haibola bair oilam, aa*rar ghoror thalawa sure bha*i felail.",
+      "english": "Now the sound of the trumpet is the sound of many waters, and the voice of one crying in the wilderness, even the voice of one crying in the wilderness,",
+      "ms": 263.6
+    },
+    {
+      "row": 3179,
+      "source": "President Lincoln'e fa*ssan habos in beggun leikkil.",
+      "english": "President Lincoln's fa*san habos in beggun lekkiil.",
+      "ms": 156.1
+    },
+    {
+      "row": 454,
+      "source": "Aa*r rel lot no'fai.",
+      "english": "Aa*r rel lot no'fai.",
+      "ms": 108.4
+    },
+    {
+      "row": 778,
+      "source": "Aa*ra kissu no'gorir.",
+      "english": "Aa*ra kissu no'gorir.",
+      "ms": 106.2
+    },
+    {
+      "row": 1446,
+      "source": "Jacob-e sebgulawa haRi dui bhag goijjil.",
+      "english": "Jacob-e sebgulawa hari two goijil.",
+      "ms": 130.3
+    },
+    {
+      "row": 2155,
+      "source": "Ze*tte ugga manush loi foilar shurur barot dola oiba, kiyal raiba tua*r aar manush hibar maza-mazi dure taibolla forai no'felaiyo.",
+      "english": "They will rise up like a great furnace, and like the sand by the shore of the sea, they will heap up for themselves mute. They will be far away from you, far away from you.",
+      "ms": 328.4
+    }
+  ]
+}

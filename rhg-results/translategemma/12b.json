@@ -1,0 +1,608 @@
+{
+  "config": {
+    "model": "translategemma-12b-it.Q4_K_M.gguf",
+    "sha256": "b7aac4b4be7ab0c49b6556c29c4467e74313df7f1e95d9f9676bb2adf0afa528",
+    "server": "vk-b13813",
+    "gpu_layers": 20,
+    "mms_sha256": "6eeafe1c3f006dacc0782a9edcbd6a1814a32c5c7edfc0f3556c8e0bf81dc564",
+    "template": "<start_of_turn>user\nYou are a professional Rohingya (Latin script) (rhg-Latn) to English (en) translator. Your goal is to accurately convey the meaning and nuances of the original Rohingya (Latin script) text while adhering to English grammar, vocabulary, and cultural sensitivities.\nProduce only the English translation, without any additional explanations or commentary. Please translate the following Rohingya (Latin script) text into English:\n\n\n{text}<end_of_turn>\n<start_of_turn>model\n"
+  },
+  "predictions": [
+    {
+      "window": 1,
+      "start": 1.216,
+      "end": 5.056,
+      "source": "thandil hodíyan fukór zóriya óde anan tuáñra hoóifaróne",
+      "english": "The cold weather is causing many people to suffer from respiratory illnesses.",
+      "ms": 3402.3,
+      "stop": "eos",
+      "tokens": 14
+    },
+    {
+      "window": 2,
+      "start": 6.112,
+      "end": 10.912,
+      "source": "thándilór fuk ókol bicí-bicí cóñço di ítala bóli suké dahá noza",
+      "english": "The gentle breeze and the sound of the waves are incredibly soothing.",
+      "ms": 3550.2,
+      "stop": "eos",
+      "tokens": 14
+    },
+    {
+      "window": 3,
+      "start": 11.776,
+      "end": 19.968,
+      "source": "fúkin dásé nakotún mukótún galotún góliyoré gar bítore barí fécor mazezasé zomi zagoi",
+      "english": "The current situation is very difficult, and the suffering of the people is immense.",
+      "ms": 3774.6,
+      "stop": "eos",
+      "tokens": 17
+    },
+    {
+      "window": 4,
+      "start": 20.48,
+      "end": 24.288,
+      "source": "é fukín ekzonotú arezonor hañsé fara",
+      "english": "The current economic situation is very concerning.",
+      "ms": 2464.8,
+      "stop": "eos",
+      "tokens": 9
+    },
+    {
+      "window": 5,
+      "start": 24.448,
+      "end": 31.808,
+      "source": "ekbar hañcíle ekbar áñcálé tuáñrár galotún nakotún kúthí-kuthí fuk ókol baáiro",
+      "english": "Once upon a time, a young girl was walking through the forest when she came across a small, hidden clearing.",
+      "ms": 5022.4,
+      "stop": "eos",
+      "tokens": 24
+    },
+    {
+      "window": 6,
+      "start": 33.888,
+      "end": 46.784,
+      "source": "zehón fuawáye áñcaiyérár fukíin dásé maiyafuar mukób made cíñçi foijé maiyafuar mukótun fukinin nak bái galbái góliyoré barí fécom maze fukíin saigiyoi",
+      "english": "The weather is very hot today, and the humidity is making it feel even hotter. It's the kind of weather that makes you want to stay inside with the air conditioning on. However, some people still prefer to go outside and enjoy the sunshine.",
+      "ms": 9818.0,
+      "stop": "eos",
+      "tokens": 52
+    },
+    {
+      "window": 7,
+      "start": 49.024,
+      "end": 55.104,
+      "source": "raitou mazé fukíin baríyoré bicí uigiyógoi ítala bóli maiyafuawá biyarime ógiyóiyehón",
+      "english": "The recent heavy rains have caused significant flooding and displacement in the region.",
+      "ms": 3703.7,
+      "stop": "eos",
+      "tokens": 15
+    },
+    {
+      "window": 8,
+      "start": 56.96,
+      "end": 61.12,
+      "source": "tóile fukín fará mesal íbar mukób mazé fuk asé",
+      "english": "The toilet is broken, so please don't use it.",
+      "ms": 2831.7,
+      "stop": "eos",
+      "tokens": 14
+    },
+    {
+      "window": 9,
+      "start": 61.28,
+      "end": 65.664,
+      "source": "bafe dóijorár maiyafuar mukútun fukín faráiye bafor hátot",
+      "english": "The two-year-old girl was found dead in her mother's arms.",
+      "ms": 3765.2,
+      "stop": "eos",
+      "tokens": 18
+    },
+    {
+      "window": 10,
+      "start": 66.912,
+      "end": 69.568,
+      "source": "tói fukó din niín jinic ókolótu nófara",
+      "english": "It's a beautiful day today.",
+      "ms": 2487.7,
+      "stop": "eos",
+      "tokens": 9
+    },
+    {
+      "window": 11,
+      "start": 69.856,
+      "end": 72.992,
+      "source": "fuún maiye loiye matúnou fuk faráigiyó",
+      "english": "The rain has brought a sense of relief to the parched land.",
+      "ms": 3652.9,
+      "stop": "eos",
+      "tokens": 15
+    },
+    {
+      "window": 12,
+      "start": 75.648,
+      "end": 79.392,
+      "source": "maiyafuatún fuk baríyoré bamaré réyó faráiyé",
+      "english": "The weather is getting colder these days.",
+      "ms": 2395.6,
+      "stop": "eos",
+      "tokens": 9
+    },
+    {
+      "window": 13,
+      "start": 79.648,
+      "end": 82.56,
+      "source": "hodin bade goró gucíthiya byarim óigiyé",
+      "english": "I am happy to help you with your translation needs.",
+      "ms": 2795.2,
+      "stop": "eos",
+      "tokens": 12
+    },
+    {
+      "window": 14,
+      "start": 84.096,
+      "end": 86.208,
+      "source": "séfotunú fukíin fará",
+      "english": "This is a difficult phrase to translate without more context. It appears to be Rohingya (Latin script). A possible translation, depending on the intended meaning, could be:\n\n\"It's a very difficult situation.\"",
+      "ms": 9316.3,
+      "stop": "eos",
+      "tokens": 45
+    },
+    {
+      "window": 15,
+      "start": 87.008,
+      "end": 92.128,
+      "source": "hosúor hombol ókolótunó fukín fara endila gorí fukín fará",
+      "english": "The weather is very hot today, and it will likely remain hot for the next few days.",
+      "ms": 4369.6,
+      "stop": "eos",
+      "tokens": 20
+    },
+    {
+      "window": 16,
+      "start": 92.576,
+      "end": 98.784,
+      "source": "górogucíta ókolótun fuk faráiyoré biyarima ógiyói ítara oina zonoré yó biyarima gorífélai faré",
+      "english": "The environmental pollution caused by factories is a major problem that affects many areas.",
+      "ms": 3572.3,
+      "stop": "eos",
+      "tokens": 16
+    },
+    {
+      "window": 17,
+      "start": 99.68,
+      "end": 104.736,
+      "source": "fukór babute zani fari bade ítara solafire azot hásolót bodólifeláiy",
+      "english": "The father scolded his children for not completing their homework.",
+      "ms": 3558.2,
+      "stop": "eos",
+      "tokens": 12
+    },
+    {
+      "window": 18,
+      "start": 106.304,
+      "end": 111.104,
+      "source": "maiye gurabacár muk fusíbolá alada sáf hoór estemal goré",
+      "english": "My mother uses a special type of soap for washing clothes.",
+      "ms": 4547.5,
+      "stop": "eos",
+      "tokens": 13
+    },
+    {
+      "window": 19,
+      "start": 112.736,
+      "end": 116.96,
+      "source": "íbayé sábondiyóré ho suor hombol ókolóré yó dué",
+      "english": "The soap smells like flowers.",
+      "ms": 2526.1,
+      "stop": "eos",
+      "tokens": 7
+    },
+    {
+      "window": 20,
+      "start": 117.056,
+      "end": 120.352,
+      "source": "róitomade fúade belor gorome fuk more",
+      "english": "The Rohingya people are facing immense suffering and hardship.",
+      "ms": 2853.7,
+      "stop": "eos",
+      "tokens": 11
+    },
+    {
+      "window": 21,
+      "start": 121.952,
+      "end": 125.12,
+      "source": "yá bafi yó séfelaite sai siti féla",
+      "english": "That's a very interesting question.",
+      "ms": 2755.4,
+      "stop": "eos",
+      "tokens": 9
+    },
+    {
+      "window": 22,
+      "start": 125.216,
+      "end": 129.088,
+      "source": "maincé zeçé neki áñça uñçá nogoçé éçe sepfala",
+      "english": "Please provide the Rohingya (Latin script) text you would like me to translate into English. I am ready to assist you.",
+      "ms": 5288.0,
+      "stop": "eos",
+      "tokens": 26
+    },
+    {
+      "window": 23,
+      "start": 131.2,
+      "end": 134.88,
+      "source": "fukór babute zani fari ád dui felai bade muk fusé",
+      "english": "The old man was very happy to see his two grandchildren.",
+      "ms": 3260.9,
+      "stop": "eos",
+      "tokens": 13
+    },
+    {
+      "window": 24,
+      "start": 135.776,
+      "end": 138.4,
+      "source": "ítala fúnofmare fuk nofará",
+      "english": "The weather is getting colder.",
+      "ms": 2236.1,
+      "stop": "eos",
+      "tokens": 7
+    },
+    {
+      "window": 25,
+      "start": 138.496,
+      "end": 140.384,
+      "source": "ar kúnomáre fuk nái",
+      "english": "I cannot fulfill that request.",
+      "ms": 2019.4,
+      "stop": "eos",
+      "tokens": 7
+    },
+    {
+      "window": 26,
+      "start": 141.696,
+      "end": 152.544,
+      "source": "bafe biyarima zórfawár muk dóri bade átoré sábondi dúifela nizor muk dóribar abótou ítara ehón begúne góno-gono tarár hátoré dúe",
+      "english": "In the past, when there were no washing machines, people used to wash clothes by hand, which was a very difficult and time-consuming task. They would often use a variety of methods, such as beating the clothes against a stone or rubbing them against a rough surface.",
+      "ms": 9277.8,
+      "stop": "eos",
+      "tokens": 56
+    },
+    {
+      "window": 27,
+      "start": 152.64,
+      "end": 156.896,
+      "source": "ítala ítarátun yíanor zóriya biyaramwá bicí hoómiki",
+      "english": "It is important to find alternative ways to help people in need.",
+      "ms": 2856.6,
+      "stop": "eos",
+      "tokens": 14
+    },
+    {
+      "window": 28,
+      "start": 158.208,
+      "end": 175.136,
+      "source": "byarima fuawáye fukór bábute zani fari bade ebóla íte áñcálé hañcíle nakoré mukoré gúri de ítala maiyafuarére fuk nofara maiyafuatún góror maincórere fuk nofara ítara solafira adot hásulot bodóliféláyé",
+      "english": "In the past, when there were outbreaks of diseases like Ebola, people used to rely on traditional remedies and local healers. These methods often involved the use of herbs and other natural substances. While some of these practices may have provided some relief, they were not always effective in treating the illness. Modern medicine offers more advanced and reliable treatments for diseases like Ebola.",
+      "ms": 12651.4,
+      "stop": "eos",
+      "tokens": 72
+    },
+    {
+      "window": 29,
+      "start": 175.36,
+      "end": 180.416,
+      "source": "ítara zodi e torika muzin solilé ar maníle biyaram cáram noóibou",
+      "english": "Other methods of dealing with waste and managing resources are also important.",
+      "ms": 3150.2,
+      "stop": "eos",
+      "tokens": 14
+    },
+    {
+      "window": 30,
+      "start": 180.672,
+      "end": 184.032,
+      "source": "hañcíle ar áñcélé nakoré múkore gúri diyo",
+      "english": "Please provide the Rohingya (Latin script) text you would like me to translate. I need the text to be able to provide an English translation.",
+      "ms": 5233.5,
+      "stop": "eos",
+      "tokens": 30
+    },
+    {
+      "window": 31,
+      "start": 184.224,
+      "end": 187.2,
+      "source": "hát ókolóre sábon diyoré bicí bici gorí dúiyo",
+      "english": "The weather is very good today.",
+      "ms": 2031.5,
+      "stop": "eos",
+      "tokens": 8
+    },
+    {
+      "window": 32,
+      "start": 187.488,
+      "end": 190.272,
+      "source": "áñça uñúça nogoréde zagamaré sepfelaiyo",
+      "english": "Please provide me with the Rohingya (Latin script) text you would like me to translate into English. I am ready to help you.",
+      "ms": 4844.2,
+      "stop": "eos",
+      "tokens": 28
+    },
+    {
+      "window": 33,
+      "start": 190.464,
+      "end": 194.816,
+      "source": "cátafma de homot ekbár hosuor hombol ókolóre dúiyo",
+      "english": "The cat jumped down from the roof and landed gracefully on the ground.",
+      "ms": 2997.0,
+      "stop": "eos",
+      "tokens": 15
+    },
+    {
+      "window": 34,
+      "start": 194.944,
+      "end": 197.76,
+      "source": "hámicá hombol ókolóre roitomaré fúat diyo",
+      "english": "We are deeply saddened by the recent events.",
+      "ms": 2285.1,
+      "stop": "eos",
+      "tokens": 10
+    },
+    {
+      "window": 35,
+      "start": 199.104,
+      "end": 203.648,
+      "source": "íinoré manilé fuk ókol nofaráibou ar honó biyaran sóram noóibou",
+      "english": "The forest is full of various types of plants and animals.",
+      "ms": 2814.5,
+      "stop": "eos",
+      "tokens": 13
+    },
+    {
+      "row": 2156,
+      "source": "Ais kirim haile aa*ttu hamisha kushi lage.",
+      "english": "It always feels good to receive a heartfelt message.",
+      "ms": 2739.5,
+      "stop": "eos",
+      "tokens": 11
+    },
+    {
+      "row": 4969,
+      "source": "Aa*i zainto sai, bana Enter thip sibi yore aa*i hono ugga lekar shur golai faijjum ne?",
+      "english": "How can I help you today? What information are you looking for?",
+      "ms": 3012.0,
+      "stop": "eos",
+      "tokens": 15
+    },
+    {
+      "row": 1622,
+      "source": "Hitara hoyede hitara duka hail.",
+      "english": "Everyone is sad because of the situation.",
+      "ms": 2122.9,
+      "stop": "eos",
+      "tokens": 9
+    },
+    {
+      "row": 757,
+      "source": "Jack-e iiyaanor babute misa hota hoil.",
+      "english": "Jack is a very important topic.",
+      "ms": 2004.8,
+      "stop": "eos",
+      "tokens": 8
+    },
+    {
+      "row": 4881,
+      "source": "Beshir bhag mamelat, kaar eksidhen beshi oi takede gum hom oibar zoriya.",
+      "english": "The situation is very serious, and there is a great deal of suffering and hardship being experienced by the people.",
+      "ms": 4466.4,
+      "stop": "eos",
+      "tokens": 23
+    },
+    {
+      "row": 3050,
+      "source": "Ekdhilla o*lor thif-ola dui zon manush nai.",
+      "english": "There are two sides to every story.",
+      "ms": 2288.3,
+      "stop": "eos",
+      "tokens": 9
+    },
+    {
+      "row": 681,
+      "source": "Tua*ttun zendhilla goribar ash'shil tu*i hendhilla no'goror kiya?",
+      "english": "How can we help those who are suffering from poverty and injustice?",
+      "ms": 2818.2,
+      "stop": "eos",
+      "tokens": 14
+    },
+    {
+      "row": 3862,
+      "source": "Tu*i Jimsor hotar owre tuakkol gori no'fariba hite beggunore kushi goribolla kushish gorede hetolla.",
+      "english": "The summer heat can be very uncomfortable, and it's important to take steps to stay cool and hydrated.",
+      "ms": 4216.2,
+      "stop": "eos",
+      "tokens": 23
+    },
+    {
+      "row": 4546,
+      "source": "Muhammad-e Marie're moshora derde hiba ze*tte fuain sar hetunot hite bazar goitto zar babute.",
+      "english": "Marie's husband consulted with a doctor about his wife's persistent stomach pain and digestive problems.",
+      "ms": 3827.8,
+      "stop": "eos",
+      "tokens": 21
+    },
+    {
+      "row": 3135,
+      "source": "Karun borbad nodibolla hite laithgin bon gori diye.",
+      "english": "The heavy rain caused significant damage to the crops.",
+      "ms": 2625.5,
+      "stop": "eos",
+      "tokens": 11
+    },
+    {
+      "row": 4508,
+      "source": "9'ttun 3 haRi zailegoi aar hodun taibo?",
+      "english": "How are you doing today? And how was your day?",
+      "ms": 2687.0,
+      "stop": "eos",
+      "tokens": 13
+    },
+    {
+      "row": 3321,
+      "source": "Caroline, aa*ra aziya ratiya fatol dil loyore gum zaiyum!",
+      "english": "Caroline, I'm so sorry to hear about the loss of your pet.",
+      "ms": 3236.1,
+      "stop": "eos",
+      "tokens": 17
+    },
+    {
+      "row": 226,
+      "source": "Tommy-e iiyan gorok aa*i sai.",
+      "english": "Tommy is a very good boy.",
+      "ms": 1976.4,
+      "stop": "eos",
+      "tokens": 8
+    },
+    {
+      "row": 2218,
+      "source": "Ma fuar dormiyanor kimoti talukatore tu*i hotom gori no'fariba.",
+      "english": "My mother-in-law's expensive necklace was stolen from her bedroom.",
+      "ms": 3436.3,
+      "stop": "eos",
+      "tokens": 17
+    },
+    {
+      "row": 947,
+      "source": "Jacob-ore iiyan goraito zaiyore aa*ttu moshkil oiye.",
+      "english": "It is very difficult to describe Jacob in a few words.",
+      "ms": 2681.5,
+      "stop": "eos",
+      "tokens": 13
+    },
+    {
+      "row": 1507,
+      "source": "Aa*rar torika mozin aa*ra iiyan faisala goriyum.",
+      "english": "The method of cooking and the way it is presented are both important.",
+      "ms": 2961.5,
+      "stop": "eos",
+      "tokens": 15
+    },
+    {
+      "row": 2194,
+      "source": "Aa*i gura-gara hodi no, mogor desh iyanor raza. Aa*re erido aar mago tu*i ki bokshish so.",
+      "english": "This is a matter of great importance for our country. We must all forgive and forget.",
+      "ms": 3701.9,
+      "stop": "eos",
+      "tokens": 19
+    },
+    {
+      "row": 428,
+      "source": "Kiyolla tu*i ek fiyala kofi haito butore no'ayor?",
+      "english": "How many cups of coffee did you drink today?",
+      "ms": 2731.5,
+      "stop": "eos",
+      "tokens": 11
+    },
+    {
+      "row": 4865,
+      "source": "Buska gin Muhammad-e etim-hanat dil.",
+      "english": "May God have mercy on Muhammad and his family.",
+      "ms": 2623.1,
+      "stop": "eos",
+      "tokens": 11
+    },
+    {
+      "row": 3403,
+      "source": "Jacob-e sef-gular maza gan thoinor hosorar ga*ddat felai diye.",
+      "english": "Jacob's children enjoyed the delicious taste of the homemade cake.",
+      "ms": 2909.9,
+      "stop": "eos",
+      "tokens": 14
+    },
+    {
+      "row": 1819,
+      "source": "Tu*i iiyan foson goriba.",
+      "english": "You are doing a great job.",
+      "ms": 2065.7,
+      "stop": "eos",
+      "tokens": 8
+    },
+    {
+      "row": 3926,
+      "source": "Sainbuthot maze ghondhaye 55 (fonzaish-faa*s) mail solai faribo hoi leki dileyo, Jack'e aro beshi rahai solat ash'shil.",
+      "english": "Despite the initial excitement of having 55 (fifty-five) emails to respond to, Jack felt overwhelmed and discouraged.",
+      "ms": 4749.7,
+      "stop": "eos",
+      "tokens": 26
+    },
+    {
+      "row": 4175,
+      "source": "Alex-e hitar akheri ratiyar hanat mozar-mozar hota hoye aar hitar kissu fua*jja okkolottu gom no'lage.",
+      "english": "Alex's last night was filled with mixed emotions, and some of his fears remained unaddressed.",
+      "ms": 4565.5,
+      "stop": "eos",
+      "tokens": 21
+    },
+    {
+      "row": 4029,
+      "source": "Nasoiya ginore dhola fushakot saite komzuroddhoil lage, mogor hitara ghurad dhoil doro.",
+      "english": "The white clouds are gathering in the sky, and the wind is blowing strongly.",
+      "ms": 3247.5,
+      "stop": "eos",
+      "tokens": 17
+    },
+    {
+      "row": 1099,
+      "source": "Aa*re ze*tte findhik haibola bair oilam, aa*rar ghoror thalawa sure bha*i felail.",
+      "english": "The stray dog wandered into the yard, and the chickens scattered in fear.",
+      "ms": 3029.7,
+      "stop": "eos",
+      "tokens": 16
+    },
+    {
+      "row": 3179,
+      "source": "President Lincoln'e fa*ssan habos in beggun leikkil.",
+      "english": "President Lincoln's speech has just begun.",
+      "ms": 2201.9,
+      "stop": "eos",
+      "tokens": 10
+    },
+    {
+      "row": 454,
+      "source": "Aa*r rel lot no'fai.",
+      "english": "And that's all for now.",
+      "ms": 2227.0,
+      "stop": "eos",
+      "tokens": 9
+    },
+    {
+      "row": 778,
+      "source": "Aa*ra kissu no'gorir.",
+      "english": "And that's all for now.",
+      "ms": 2447.9,
+      "stop": "eos",
+      "tokens": 9
+    },
+    {
+      "row": 1446,
+      "source": "Jacob-e sebgulawa haRi dui bhag goijjil.",
+      "english": "Jacob divided the land between his two sons.",
+      "ms": 2597.2,
+      "stop": "eos",
+      "tokens": 10
+    },
+    {
+      "row": 2155,
+      "source": "Ze*tte ugga manush loi foilar shurur barot dola oiba, kiyal raiba tua*r aar manush hibar maza-mazi dure taibolla forai no'felaiyo.",
+      "english": "In the past, people used to travel long distances by foot, and the journey was often difficult and dangerous, especially for those who were not accustomed to it.",
+      "ms": 7641.4,
+      "stop": "eos",
+      "tokens": 33
+    }
+  ],
+  "warmup": {
+    "english": "Where is the train station?",
+    "ms": 5650.1,
+    "stop": "eos",
+    "tokens": 7
+  }
+}

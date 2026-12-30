@@ -1,0 +1,16 @@
+{
+  "sentence_bank_sha256": "eb42307d6908efc0983231b9ff3f52c41a04722b5f87c6fe0d28a6df789da70a",
+  "lexicon_sha256": "0e4a9762d053dee2acca505ed5f7ab2f947c6494f0974897caeca2ae2bcb0eba",
+  "dictionary_rows": 15926,
+  "excluded": {
+    "multiple_english_glosses": 5401,
+    "format_or_length": 113,
+    "duplicate": 4,
+    "near_reserved_sentence": 1
+  },
+  "training_terms": 10407,
+  "training_sentences": 4000,
+  "validation": 500,
+  "test": 500,
+  "combined_sha256": "e9e188821617ae5bf7e5290e314155c24ea9a92ca626c155791c06403f2e2f8d"
+}

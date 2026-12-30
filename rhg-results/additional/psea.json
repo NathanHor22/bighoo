@@ -1,0 +1,798 @@
+{
+  "author": "Bengal Creative Media",
+  "source": {
+    "file": "rohingya-psea.webm",
+    "duration": 554.983,
+    "title": "Rohingya PSEA Animation (w. Subtitles)",
+    "license": "https://creativecommons.org/licenses/by/3.0/",
+    "page": "https://commons.wikimedia.org/wiki/File:Rohingya_PSEA_Animation_(w._Subtitles)_(1L_orFryEgM).webm",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/56/Rohingya_PSEA_Animation_%28w._Subtitles%29_%281L_orFryEgM%29.webm",
+    "sha256": "1a6d1a356106bf829e94b220a107a0bae6151ab5d3b0abbe87b87e0f4bbc2e8f"
+  },
+  "model": "MMS rhg",
+  "settings": "BF16 on CUDA, float32 on CPU, 18 second maximum",
+  "segments": [
+    {
+      "window": 1,
+      "start": 3.104,
+      "end": 6.432,
+      "mms": "e din kemfón mazé bicíroói tar gorom din acíl",
+      "candidate": "e din kemfón maze bicíroói tar gorom din acíl",
+      "raw_en": "This day is the highest level of heat.",
+      "spelling_en": "Today is the highest temperature in the world.",
+      "recognition_ms": 65.6
+    },
+    {
+      "window": 2,
+      "start": 6.592,
+      "end": 10.656,
+      "mms": "elbiji gézdede zagat mazé maincé lambá lain dóije",
+      "candidate": "elbiji gézdede zagat maze mainshe lamba lain dóije",
+      "raw_en": "The wreck was stolen in the area of the village.",
+      "spelling_en": "In the living area, the people took a lot of money.",
+      "recognition_ms": 82.4
+    },
+    {
+      "window": 3,
+      "start": 12.8,
+      "end": 20.864,
+      "mms": "raziyahóde maiyafua íba yó ére lainot gésolá tíai táike íba ére lainot tíai táike dé bicí deriyór",
+      "candidate": "raziyahóde maiyafua iba yó ere lainot gésolá tíai táike iba ere lainot tíai táike dé bishi deriyór",
+      "raw_en": "The wife of the king and the wife of the king and the wife of the king and the wife of the king and the wife of the king and the wife of the king and the wife of the king and the wife of the king and the wife of the king.",
+      "spelling_en": "The judge, who has been left behind the law here, has been left behind the law here.",
+      "recognition_ms": 105.4
+    },
+    {
+      "window": 4,
+      "start": 21.12,
+      "end": 30.4,
+      "mms": "íbatú ére roidot mazé dóribolá ekán sáti ónái íbayé íbar báibonére górot eri aicá détola íbatú bicí ferecan lager",
+      "candidate": "íbatú ere roidot maze dóribolá ekán sati ónái ibaye ibar báibonére gorot eri aicá détola íbatú bishi ferecan lager",
+      "raw_en": "There's a lot of chance to see a little bit of time in order to get rid of the roadside.",
+      "spelling_en": "There's a lot of money in the city that's like to spend a time in a row here.",
+      "recognition_ms": 114.8
+    },
+    {
+      "window": 5,
+      "start": 30.976,
+      "end": 39.328,
+      "mms": "akimali hoóde íba géezde dé zaga énanór ofísar íba bairé sa hái bade aiyede thaimot raziyaré diké",
+      "candidate": "akimali hoode iba géezde dé zaga énanór ofísar iba baire sa hai bade aiyede thaimot raziyaré diké",
+      "raw_en": "The secretary of state of emergency was sentenced to leave the secretary of state at the end of the day.",
+      "spelling_en": "This incident revealed that the officer's office was closed at the time of his death.",
+      "recognition_ms": 101.2
+    },
+    {
+      "window": 6,
+      "start": 41.152,
+      "end": 47.072,
+      "mms": "ó bóin asalá moelaikuúm gom asóne aija bicí goron diniya tuáñtu ekán sáti lón acíl",
+      "candidate": "ó boin asalá moelaikuúm gom asóne aija bishi goron diniya tuáñtu ekán sati lon acíl",
+      "raw_en": "Religion is better than religion is better than religion is better than religion is better.",
+      "spelling_en": "O boys, it's hard to take a little bit away from a religious spirit to a good spirit.",
+      "recognition_ms": 86.6
+    },
+    {
+      "window": 7,
+      "start": 47.36,
+      "end": 51.456,
+      "mms": "tuñí hondila cúndode ánan tuáñtu maincór deháita mot nohoón nekié",
+      "candidate": "tu*i hondila cúndode ánan tuáñtu mainshor deháita mot nohoón nekié",
+      "raw_en": "Through the murder of the wreck, the wreck was destroyed by the wreck.",
+      "spelling_en": "How long did you put the wicked wicked away from the people?",
+      "recognition_ms": 76.0
+    },
+    {
+      "window": 8,
+      "start": 51.648,
+      "end": 56.768,
+      "mms": "daziyaye hákimalir hotágin fúniyaré córme hola niyúrai felaiyé",
+      "candidate": "daziyaye hákimalir hotagin fúniyaré córme hola niyurai felaiye",
+      "raw_en": "The victim drove the court's lawsuit in a violent sense.",
+      "spelling_en": "The victim drove the police's statement to the police.",
+      "recognition_ms": 78.4
+    },
+    {
+      "window": 9,
+      "start": 57.088,
+      "end": 63.168,
+      "mms": "tuañtú córma foribóu néki tuáñár cúndoija eká tari goijí dirí tuáñra maiawaintóte én na gom noláge néki",
+      "candidate": "tuañtú córma foribóu neki tuáñár cúndoija eká tari goijí dirí tua*ra maiawaintóte én na gom no'lage neki",
+      "raw_en": "Should you be afraid whether the exhibition is better than the exhibition is better?",
+      "spelling_en": "Do you have to be ashamed when you've been told that you're not better than the woman?",
+      "recognition_ms": 87.3
+    },
+    {
+      "window": 10,
+      "start": 63.68,
+      "end": 66.144,
+      "mms": "raziyaye honó juab nóde",
+      "candidate": "raziyaye hono juab nóde",
+      "raw_en": "Who is the king?",
+      "spelling_en": "The king had no response.",
+      "recognition_ms": 51.1
+    },
+    {
+      "window": 11,
+      "start": 66.24,
+      "end": 69.856,
+      "mms": "hakimaliye íbaré lari bade ofisát giyói",
+      "candidate": "hakimaliye ibare lari bade ofisát giyoi",
+      "raw_en": "The judge left the court office.",
+      "spelling_en": "The judge brought her to the office.",
+      "recognition_ms": 73.1
+    },
+    {
+      "window": 12,
+      "start": 89.568,
+      "end": 90.56,
+      "mms": "gicé gorubalair",
+      "candidate": "gicé gorubalair",
+      "raw_en": "abuse",
+      "spelling_en": "abuse",
+      "recognition_ms": 54.7
+    },
+    {
+      "window": 13,
+      "start": 92.928,
+      "end": 98.144,
+      "mms": "esát bade ekán sáti loi wafet aáiyoré raziyaré sáti gan diyé",
+      "candidate": "esát bade ekán sati loi wafet aáiyoré raziyaré sati gan diye",
+      "raw_en": "The king sent the battle to the king when he returned with a battle.",
+      "spelling_en": "The king went back with a little bit of trouble.",
+      "recognition_ms": 83.5
+    },
+    {
+      "window": 14,
+      "start": 98.72,
+      "end": 101.44,
+      "mms": "tuñí e hón sátianáloói rodhyotú basi faribí",
+      "candidate": "tu*i e hon sátianáloói rodhyotú basi faribí",
+      "raw_en": "This month, you'll be able to get rid of the rainfall.",
+      "spelling_en": "You'll be able to find out what kind of safety is this.",
+      "recognition_ms": 70.2
+    },
+    {
+      "window": 15,
+      "start": 102.08,
+      "end": 106.24,
+      "mms": "bicí roit ar gorom de étola raziyaye sátigan loiyé",
+      "candidate": "bishi roit ar gorom de étola raziyaye sátigan loiye",
+      "raw_en": "The chairman, who spent a lot of time on the road, stopped.",
+      "spelling_en": "The chairman took the stand on the road.",
+      "recognition_ms": 76.5
+    },
+    {
+      "window": 16,
+      "start": 106.56,
+      "end": 107.52,
+      "mms": "cúkuriya",
+      "candidate": "shukuriya",
+      "raw_en": "thanks",
+      "spelling_en": "thankful",
+      "recognition_ms": 46.7
+    },
+    {
+      "window": 17,
+      "start": 107.616,
+      "end": 111.808,
+      "mms": "añá gés de de sandharitnárár boós añí tuár eká mozot gorí",
+      "candidate": "añá gés de de sandharitnárár boós a*i tuar eká mozot gori",
+      "raw_en": "The de-sandharitarian officer is a member of the department for the first time.",
+      "spelling_en": "I'm a friend of the Dean Sandyatrist.",
+      "recognition_ms": 76.7
+    },
+    {
+      "window": 18,
+      "start": 112.16,
+      "end": 116.544,
+      "mms": "añár fañtia yó tuátulainot tíanoforibóu añí tuáñre gés diyum",
+      "candidate": "añár fañtia yó tuátulainot tíanoforibóu a*i tua*re gés diyum",
+      "raw_en": "I'm going to go to the hole to find out what's going on in the hole and the hole.",
+      "spelling_en": "I'll leave you to see you in the middle of the sun and the sun.",
+      "recognition_ms": 74.4
+    },
+    {
+      "window": 19,
+      "start": 116.992,
+      "end": 129.856,
+      "mms": "raziyaye ki goríbou otnofar mogor íbatú layinot íai tási táite boló foijé ar duúñja bát háibóur thaimúu óiye íbar báibo nó górot mazé íbalá soi táika dé étola",
+      "candidate": "raziyaye ki goríbou otnofar mogor íbatú layinot íai tási taite boló foijé ar duúñja bat háibóur thaimúu oiye ibar báibo nó gorot maze íbalá soi táika dé étola",
+      "raw_en": "What would the king do if he could, but if he had to go on the plane, or if he had to go on the road, or if he had to go on the road, or if he had to go on the road, or if he had to go on the road, or if he had to go on the road?",
+      "spelling_en": "What will the king do if it is possible, but it will be possible that the time of the trip to the airport is closed or the time of the trip to the airport is closed or the time of the trip to the airport is closed.",
+      "recognition_ms": 129.2
+    },
+    {
+      "window": 20,
+      "start": 130.432,
+      "end": 132.992,
+      "mms": "iba hákimalir fúañti giyérar",
+      "candidate": "iba hákimalir fua*ti giyérar",
+      "raw_en": "This situation is in the middle of the conflict.",
+      "spelling_en": "This situation is going with us.",
+      "recognition_ms": 49.7
+    },
+    {
+      "window": 21,
+      "start": 141.536,
+      "end": 144.736,
+      "mms": "kímaliya añí ciyoré íbaré gésor thainkigúa diyé",
+      "candidate": "kímaliya a*i ciyoré ibare gésor thainkigúa diye",
+      "raw_en": "The aircraft had been charged with transportation.",
+      "spelling_en": "The chemistry sent it as a gas clock.",
+      "recognition_ms": 70.8
+    },
+    {
+      "window": 22,
+      "start": 145.152,
+      "end": 148.352,
+      "mms": "amóto gésdibar thaim ailé añí tuáñre koól diyum",
+      "candidate": "amóto gésdibar thaim aile a*i tua*re kool diyum",
+      "raw_en": "I'll call the truck after the time of expiry.",
+      "spelling_en": "I'll call you when the time of expiry is coming.",
+      "recognition_ms": 58.5
+    },
+    {
+      "window": 23,
+      "start": 148.544,
+      "end": 150.752,
+      "mms": "tuátu alainotí aitá noforibóu",
+      "candidate": "tuátu alainotí aita noforibóu",
+      "raw_en": "There shouldn't be anxiety.",
+      "spelling_en": "There shouldn't be an illness.",
+      "recognition_ms": 47.9
+    },
+    {
+      "window": 24,
+      "start": 150.976,
+      "end": 153.312,
+      "mms": "tuáñr fúnot nómborwá añáre doóna",
+      "candidate": "tua*r fúnot nómborwá añáre doóna",
+      "raw_en": "In the middle of the mountain, the nursery is divided.",
+      "spelling_en": "Give your mind to the nursery.",
+      "recognition_ms": 43.2
+    },
+    {
+      "window": 25,
+      "start": 153.728,
+      "end": 162.016,
+      "mms": "raziyaye ekená gorí íin báfi kúci óiyere hákim álire íbar fúnol lombórga diyóre géesór thaingiwá loi gorét giyoi",
+      "candidate": "raziyaye ekená gori iin bafi kushi óiyere hákim álire ibar fúnol lombórga diyore géesór thaingiwá loi gorét giyoi",
+      "raw_en": "The king, by the same time, made it clear that the judge was given the right date of the day with the time of the day.",
+      "spelling_en": "The king once made it very happy that the right man was given the right column to the day's hour.",
+      "recognition_ms": 103.4
+    },
+    {
+      "window": 26,
+      "start": 184.672,
+      "end": 185.312,
+      "mms": "ar raziyaiye",
+      "candidate": "ar raziyaiye",
+      "raw_en": "refined",
+      "spelling_en": "refined",
+      "recognition_ms": 44.2
+    },
+    {
+      "window": 27,
+      "start": 185.472,
+      "end": 196.48,
+      "mms": "íbar fuañijá súltana loi dola óiye súltanaye e din maiyafuaindór cánti hanáf mazé maiya ar morot fua ónot zoriya zulúm ónor egúa míthing goijé",
+      "candidate": "ibar fuañijá súltana loi dola oiye súltanaye e din maiyafuaindór shanti hanáf maze maiya ar morot fua ónot zoriya zulum onor egúa mithing goijé",
+      "raw_en": "The soldier, who was killed by this child's crime, committed the death of a child who had been killed this day as a victim of the death of a child.",
+      "spelling_en": "The soldier, who was killed by the child's wicked, held a meeting this day with the children who were killed and killed during the holidays' holidays.",
+      "recognition_ms": 102.1
+    },
+    {
+      "window": 28,
+      "start": 196.608,
+      "end": 198.88,
+      "mms": "sultanai eé raziyaré hoód dek",
+      "candidate": "sultanai eé raziyaré hood dek",
+      "raw_en": "Sultan",
+      "spelling_en": "Sultans have been killed.",
+      "recognition_ms": 48.4
+    },
+    {
+      "window": 29,
+      "start": 199.04,
+      "end": 201.792,
+      "mms": "tuñí mithíng ibá tuçíle boóut ki sú cíki faríba",
+      "candidate": "tu*i mithing iba tuçíle boóut ki sú shiki fariba",
+      "raw_en": "What can be found on the page by using a twin-twin machine?",
+      "spelling_en": "Can you find out what's going on this meeting?",
+      "recognition_ms": 67.3
+    },
+    {
+      "window": 30,
+      "start": 201.984,
+      "end": 205.376,
+      "mms": "éçeyaró gura fuain súainde kéledé zaga ó asé",
+      "candidate": "éçeyaró gura fuain súainde kéledé zaga ó ase",
+      "raw_en": "At the end of the day, the young children are in the classroom.",
+      "spelling_en": "Later, the young children are in the classroom.",
+      "recognition_ms": 71.8
+    },
+    {
+      "window": 31,
+      "start": 205.792,
+      "end": 211.36,
+      "mms": "e thaimot raziyar fúnat háki malir koór goilarár íba ki goríbou otonafa fanógiyoi",
+      "candidate": "e thaimot raziyar funat háki malir koór goilarár iba ki goríbou otonafa fanógiyoi",
+      "raw_en": "At this time, the government has decided to do what the manufacturer of goods will do.",
+      "spelling_en": "At this time, the king's opinion is about how to do this supplier.",
+      "recognition_ms": 83.3
+    },
+    {
+      "window": 32,
+      "start": 213.024,
+      "end": 215.456,
+      "mms": "seláf fúáñla ekum óbé uin keén aso",
+      "candidate": "seláf fúáñla ekum óbé uin keén aso",
+      "raw_en": "Give the self-determination toward the self-determination.",
+      "spelling_en": "Give the self-determination toward the self-determination.",
+      "recognition_ms": 48.8
+    },
+    {
+      "window": 33,
+      "start": 215.616,
+      "end": 218.496,
+      "mms": "tuñí gom asénená añí saibóla añí tuare koól diídiya",
+      "candidate": "tu*i gom asénená a*i saibola a*i tuare kool diídiya",
+      "raw_en": "To find a good knowledge, you'll be able to find a good knowledge.",
+      "spelling_en": "You're sure I'm going to call you.",
+      "recognition_ms": 71.9
+    },
+    {
+      "window": 34,
+      "start": 218.624,
+      "end": 223.808,
+      "mms": "géeset tánkilo honákán mockil óile aí tuáñr éçe aái modot gorí fariyó",
+      "candidate": "géeset tánkilo honákán mockil oile aí tua*r eRe aai modot gori fariyó",
+      "raw_en": "If someone has the right to use the device, it can be used aside.",
+      "spelling_en": "If someone has the right to travel, you can help you come here.",
+      "recognition_ms": 84.4
+    },
+    {
+      "window": 35,
+      "start": 224.48,
+      "end": 228.16,
+      "mms": "cúkuriya bai begín gom asé ar añí yó gom así",
+      "candidate": "shukuriya bai begín gom ase ar a*i yó gom asi",
+      "raw_en": "Thank you, everyone is good at the same time.",
+      "spelling_en": "Thank you, everything is good or I'm good.",
+      "recognition_ms": 75.8
+    },
+    {
+      "window": 36,
+      "start": 228.288,
+      "end": 230.464,
+      "mms": "añtu hoñnekán modot naláibou",
+      "candidate": "añtu hoñnekán modot naláibou",
+      "raw_en": "I'm going to get the help of the wicked.",
+      "spelling_en": "I'm going to get the help of the wicked.",
+      "recognition_ms": 49.0
+    },
+    {
+      "window": 37,
+      "start": 230.912,
+      "end": 233.792,
+      "mms": "fún rakí toile jolti dhahá óibou rakí",
+      "candidate": "fun raki toile jolti dhahá óibou raki",
+      "raw_en": "It's hard to make sure that you're happy.",
+      "spelling_en": "If you're talking, you'll be happy.",
+      "recognition_ms": 59.0
+    },
+    {
+      "window": 38,
+      "start": 234.976,
+      "end": 237.824,
+      "mms": "sultanaye ítarar hotá iín fúine",
+      "candidate": "sultanaye ítarar hota iin fúine",
+      "raw_en": "The Sultan heard their words.",
+      "spelling_en": "The sultans listen to their words.",
+      "recognition_ms": 70.0
+    },
+    {
+      "window": 39,
+      "start": 238.4,
+      "end": 240.832,
+      "mms": "raséyeáñtúnin gom nobó fan lager",
+      "candidate": "raséyeáñtúnin gom nobó fan lager",
+      "raw_en": "It seems to look good at the trail.",
+      "spelling_en": "It seems to look good at the trail.",
+      "recognition_ms": 37.8
+    },
+    {
+      "window": 40,
+      "start": 241.408,
+      "end": 247.584,
+      "mms": "íin kesúno íba bicí gom manúic añí íbaré gesde déçe lot faidé íba íçiyar boós",
+      "candidate": "iin kesúno iba bishi gom manúic a*i ibare gesde déçe lot faidé iba íçiyar boós",
+      "raw_en": "That kindness is a good man who can come to the end of the world.",
+      "spelling_en": "That kindness is a very good man, I've been able to see him in the middle of the street.",
+      "recognition_ms": 181.9
+    },
+    {
+      "window": 41,
+      "start": 247.872,
+      "end": 253.632,
+      "mms": "íbayé éçe gésalái modot goijéra átu éçe ar lainot taitha noforé",
+      "candidate": "ibaye eRe gésalái modot goijéra átu eRe ar lainot taitha no'fore",
+      "raw_en": "There is no need to be in the same way as the assistant of the entire process.",
+      "spelling_en": "Ibay doesn't have to stay here in the middle of the street because it's helped here.",
+      "recognition_ms": 79.5
+    },
+    {
+      "window": 42,
+      "start": 253.92,
+      "end": 256.288,
+      "mms": "óu báin añí bicác gorí iín sóiyino",
+      "candidate": "óu báin a*i bishash gori iin sóiyino",
+      "raw_en": "Oh my brother, let's wait for you.",
+      "spelling_en": "Oh my brother, I'm sure you'll see it.",
+      "recognition_ms": 50.2
+    },
+    {
+      "window": 43,
+      "start": 256.384,
+      "end": 263.52,
+      "mms": "íbatú begún lói bála talukot raká foribóu tuñí maincótu insáno yoti modot iín begín mana dé énan nófunós néki",
+      "candidate": "íbatú begún loi bala talukot raka foribóu tu*i maincótu insáno yoti modot iin begín mana dé énan nófunós neki",
+      "raw_en": "Everyone should be involved in the conflict, whether it's unfortunate for people to find all of them in the way of help.",
+      "spelling_en": "If you have to deal with everyone in a relationship, do you think people need to help them, or not?",
+      "recognition_ms": 98.3
+    },
+    {
+      "window": 44,
+      "start": 264.0,
+      "end": 269.344,
+      "mms": "mogor íba añtó kesú nóoku zé íbayé añáre ude modot goitéu sáñt de",
+      "candidate": "mogor iba añtó kesú nóoku zé ibaye añáre ude modot goitéu sáñt de",
+      "raw_en": "But she knows how to help her in the case.",
+      "spelling_en": "But this is the case that she knows how to help her.",
+      "recognition_ms": 82.4
+    },
+    {
+      "window": 45,
+      "start": 270.048,
+      "end": 274.144,
+      "mms": "íbayé totú ki sú k uijé íbatú tor fónor námbar asé",
+      "candidate": "ibaye totú ki sú k uijé íbatú tor fónor námbar ase",
+      "raw_en": "What is the name of the name of the name of the name of the name?",
+      "spelling_en": "What is the name of the name of the name of the name of the name of the name?",
+      "recognition_ms": 65.4
+    },
+    {
+      "window": 46,
+      "start": 274.496,
+      "end": 278.528,
+      "mms": "ar íbayé tor górot áiyoré toré gésor bábute modot goitóu sar",
+      "candidate": "ar ibaye tor gorot áiyoré toré gésor babute modot goitóu sar",
+      "raw_en": "I'd like to help the victim who's gone to the ground.",
+      "spelling_en": "The baby is looking to help with the treasury.",
+      "recognition_ms": 70.0
+    },
+    {
+      "window": 47,
+      "start": 279.136,
+      "end": 285.6,
+      "mms": "uitor góror gucílai bicí kisú goréde éna nái hoóifari mogor manúic íbayé úde toré mosibodot félaibóu dé",
+      "candidate": "uitor goror gucílai bishi kisu gorede éna nai hoóifari mogor manúic ibaye úde toré mosibodot félaibóu dé",
+      "raw_en": "There's a great deal of trouble with the mountains, but we're going to be able to get rid of human beings.",
+      "spelling_en": "The victims of this crime are not likely to be investigated, but the victims are likely to be able to get back.",
+      "recognition_ms": 98.8
+    },
+    {
+      "window": 48,
+      "start": 288.032,
+      "end": 292.928,
+      "mms": "ye hotá iín fúniyeré raziyaye báfiwabí ezon háliga aáigiyogoi",
+      "candidate": "ye hota iin fúniyeré raziyaye báfiwabí ezon haliga aáigiyogoi",
+      "raw_en": "The king, who heard these words, came to the church at the same time.",
+      "spelling_en": "The prince, who heard these words, came up to the courage of the father.",
+      "recognition_ms": 79.3
+    },
+    {
+      "window": 49,
+      "start": 304.576,
+      "end": 311.136,
+      "mms": "ade hoiyek din loti háki maliye íbar fúnot gonógonó koól biyare íbaloi dola óibolá saár",
+      "candidate": "ade hoiyek din loti háki maliye ibar fúnot gonógonó kool biyare íbaloi dola óibolá saar",
+      "raw_en": "From the day to the day, it is better to use the food to make sure that the food is safe.",
+      "spelling_en": "On the other hand, it is important to keep the money spent on a daily basis and to keep the money spent on a daily basis.",
+      "recognition_ms": 98.3
+    },
+    {
+      "window": 50,
+      "start": 311.232,
+      "end": 321.024,
+      "mms": "dhabiya ferecan ókdiyoi ar háki malitu duré táibolá honékán bahana nofar íte honó íbar górot áibou nohoói íba bicí ferecan goré",
+      "candidate": "dhabiya ferecan ókdiyoi ar háki malitu dure táibolá honékán bahana nofar íte hono ibar gorot áibou nohoói iba bishi ferecan gore",
+      "raw_en": "The company is able to make sure that there is no kind of money in order to save the property or the property, but it is more likely to make sure that there is no place where it will be.",
+      "spelling_en": "The company is very pleased to live in any business without any possibility of making any goods available in order to stay in goods or services.",
+      "recognition_ms": 115.9
+    },
+    {
+      "window": 51,
+      "start": 324.128,
+      "end": 331.104,
+      "mms": "raziyaye súltana loi amoto dola óiye ítara hotáhote thaimot raziyar fúnot toól góilé",
+      "candidate": "raziyaye súltana loi amoto dola oiye ítara hotáhote thaimot raziyar fúnot toól góilé",
+      "raw_en": "The king went out of mind and told them that they had gone away at the time of the kingdom.",
+      "spelling_en": "The king went on to be confident with the sheep and told them that they had gone away at the time of the kingdom.",
+      "recognition_ms": 103.1
+    },
+    {
+      "window": 52,
+      "start": 331.36,
+      "end": 336.768,
+      "mms": "ó amotá háikim ale kóol añí ar badac gorí nofaijúm ítaró gonógonó koól tiyat asé",
+      "candidate": "ó amotá háikim ale kool a*i ar badac gori nofaijúm ítaró gonógonó kool tiyat ase",
+      "raw_en": "Oh, the poor, the poor, the poor, the poor, the poor, the poor, the poor, the poor.",
+      "spelling_en": "Oh my friend, I'm still in the middle of the cave, unfortunately, I'm in the middle of the cave.",
+      "recognition_ms": 87.8
+    },
+    {
+      "window": 53,
+      "start": 337.92,
+      "end": 344.064,
+      "mms": "atór dholagede ki hoilé añí ítalói dola noóile añára gésór tháinki malsábana ínan nofaiyó",
+      "candidate": "ator dholagede ki hoile a*i ítalói dola noóile añára gésór tháinki malsábana ínan nofaiyó",
+      "raw_en": "What did the latter say that it wasn't the same as it was the same as it was the same as it was the same as it was the same as it was the same as it was the same?",
+      "spelling_en": "What did the owner say that I didn't buy goods from the gas or from the gas?",
+      "recognition_ms": 87.1
+    },
+    {
+      "window": 54,
+      "start": 344.544,
+      "end": 349.984,
+      "mms": "añár adoja fuaija intu bicí dhóror hotá añárátu kesú gorá foribóu",
+      "candidate": "añár adoja fuaija intu bishi dhoror hota añárátu kesú gora foribóu",
+      "raw_en": "The young woman must be investigated by the most horrible speech.",
+      "spelling_en": "The murderer must judge the murderer of the murderer.",
+      "recognition_ms": 81.5
+    },
+    {
+      "window": 55,
+      "start": 350.528,
+      "end": 355.072,
+      "mms": "maiyafuaindór cánti hánor mazé egúa maiyafua asé íbalói tutu hotá hoónsa",
+      "candidate": "maiyafuaindór shanti hanor maze egúa maiyafua ase íbalói tutu hota hoónsa",
+      "raw_en": "The gift of the child is the same as the gift of the child.",
+      "spelling_en": "There is only one woman in the house of the woman's church, and there is only one woman in the house of the woman's church.",
+      "recognition_ms": 70.2
+    },
+    {
+      "window": 56,
+      "start": 355.616,
+      "end": 359.712,
+      "mms": "ethaimot maze sultanaiyé raziyaré añár babute hoiyé dé",
+      "candidate": "ethaimot maze sultanaiyé raziyaré añár babute hoiye dé",
+      "raw_en": "At the same time, the rulers talked about the bullying.",
+      "spelling_en": "At the same time, the sultans talked about the kingdom.",
+      "recognition_ms": 65.7
+    },
+    {
+      "window": 57,
+      "start": 360.384,
+      "end": 365.824,
+      "mms": "atú dholager añí ínor babute hoóidele sómaijor maincé añár babute hóra fáta hoibóu",
+      "candidate": "atú dholager a*i inor babute hoóidele sómaijor mainshe añár babute hora fata hoibóu",
+      "raw_en": "How hard will the socialists talk about the money that comes out of the money market?",
+      "spelling_en": "If I talk about this, I'd like to talk about this, the people who are interested in this will talk about this.",
+      "recognition_ms": 75.3
+    },
+    {
+      "window": 58,
+      "start": 366.528,
+      "end": 370.656,
+      "mms": "totú ferecani gorá noforibóu maiyaf uóibá name óilde racída",
+      "candidate": "totú ferecani gora noforibóu maiyaf uóibá name óilde racída",
+      "raw_en": "The name of the death of the death of the death of the death of the death of the death of the death of the death of the death of the death of the death of the death.",
+      "spelling_en": "The name of the death of the death of the death of the death of the death of the death of the death of the death of the death of the death of the death of the death of the death of the death of the death.",
+      "recognition_ms": 77.3
+    },
+    {
+      "window": 59,
+      "start": 370.752,
+      "end": 374.496,
+      "mms": "íba bicí gom ar bicác gorí fara de lógom á afua",
+      "candidate": "iba bishi gom ar bishash gori fara de lógom á afua",
+      "raw_en": "I'm a very good friend who has a lot of experience.",
+      "spelling_en": "This is a very good example of the fact that I'm logged in.",
+      "recognition_ms": 73.0
+    },
+    {
+      "window": 60,
+      "start": 374.592,
+      "end": 377.792,
+      "mms": "íbayé tor hotá iín honíkáyáre nohoóibou",
+      "candidate": "ibaye tor hota iin honíkáyáre nohoóibou",
+      "raw_en": "I'm going to tell everyone that's wrong.",
+      "spelling_en": "She'd like to tell anyone that's going to talk.",
+      "recognition_ms": 60.3
+    },
+    {
+      "window": 61,
+      "start": 378.208,
+      "end": 384.192,
+      "mms": "íbayé toré totú ki gorá foribóu de ar tui keéngorí modot fabi de énan toré zanai dibou",
+      "candidate": "ibaye toré totú ki gora foribóu de ar tui keéngorí modot fabi de énan toré zanai dibou",
+      "raw_en": "So what should you do if you're helping you help you get to know if you're going to do it.",
+      "spelling_en": "What should you do if you want to help your baby, you'll know if you want to help him.",
+      "recognition_ms": 83.0
+    },
+    {
+      "window": 62,
+      "start": 384.512,
+      "end": 397.664,
+      "mms": "kemfór manúic begúnotú enán demakot raká foribóu dé insáneyoti modotor ham goréde maincé tuára honí kiyaloi hórab bébar góilé tuárátu bicác lagedé eéila egúa maincór éçe zaiyóré riport diya foribou",
+      "candidate": "kemfór manúic begúnotú enán demakot raka foribóu dé insáneyoti modotor ham gorede mainshe tuára honí kiyaloi hórab bébar góilé tuárátu bishash lagede eéila egúa mainshor eRe zaiyore riport diya foribou",
+      "raw_en": "The university needs to be involved in an independent state of affairs, and the humanity needs to report to those who have lost their lives because they have lost their lives because they have lost their lives.",
+      "spelling_en": "The humanity and the humanity who supports the humanity must report to the human being who has lost the health of the human being who has lost the health of the human being who has lost the health of the human being.",
+      "recognition_ms": 134.1
+    },
+    {
+      "window": 63,
+      "start": 398.176,
+      "end": 400.704,
+      "mms": "yayó añátu racídare bicí bicác lager",
+      "candidate": "yayó añátu racídare bishi bishash lager",
+      "raw_en": "It seems more likely to be a patient.",
+      "spelling_en": "A little bit of a little bit of a little bit of a little bit of a little bit of a little bit of a little bit of a little bit of a little bit.",
+      "recognition_ms": 46.6
+    },
+    {
+      "window": 64,
+      "start": 402.08,
+      "end": 407.2,
+      "mms": "añ raziyaré manaiyáre maiyafuaindár cántir hanát añáloi dhola óibolá ainé",
+      "candidate": "añ raziyaré manaiyáre maiyafuaindár shantir hanat añáloi dhola óibolá ainé",
+      "raw_en": "The royal managed to be ashamed by the death toll.",
+      "spelling_en": "The royal managed to be ashamed at the wedding room.",
+      "recognition_ms": 66.1
+    },
+    {
+      "window": 65,
+      "start": 410.848,
+      "end": 412.672,
+      "mms": "ahanigán cundor gori fuini",
+      "candidate": "ahanigán cundor gori fuini",
+      "raw_en": "beautifully discovered",
+      "spelling_en": "beautifully discovered",
+      "recognition_ms": 49.6
+    },
+    {
+      "window": 66,
+      "start": 412.992,
+      "end": 419.424,
+      "mms": "tuáñr kahánigán añáre buzáiyo dé enanolá cúkuríya añí tuáñr hotágin bicác gorí",
+      "candidate": "tua*r kahanigan añáre buzáiyo dé enanolá shukuriya a*i tua*r hotagin bishash gori",
+      "raw_en": "Explain the gift of the gift of the gift of the gift of the gift of the gift.",
+      "spelling_en": "Thank you for explaining your case, and I'm glad you're speaking.",
+      "recognition_ms": 90.7
+    },
+    {
+      "window": 67,
+      "start": 419.52,
+      "end": 432.48,
+      "mms": "e thaimot tuáñtú bicí ocántilaibou ar einla thaimot mazé tuáñtú dholá gibáu dé enan añí buzí fari egúa insániyoti modotor ham goróde manúic isafe e hotá iín bodac gorá noza",
+      "candidate": "e thaimot tuáñtú bishi ocántilaibou ar einla thaimot maze tuáñtú dholá gibáu dé enan a*i buzi fari egúa insániyoti modotor ham gorode manúic isafe e hota iin bodac gora noza",
+      "raw_en": "At this time, for the sake of increased humanity, it is possible that the humanity, the humanity, the humanity, the humanity, the humanity, the humanity, the humanity, the humanity, the humanity, the humanity, the humanity, the humanity, the humanity, the human",
+      "spelling_en": "At this time, when we're going to have a lot of money in the world, I know that humanity is the only one who works to help people, and that's not the only thing that can do this.",
+      "recognition_ms": 126.9
+    },
+    {
+      "window": 68,
+      "start": 432.768,
+      "end": 447.296,
+      "mms": "añátú hotá iín fiyasí ar hálot búzi buraham gorónotú basalo de manúic ítararé zana diya foribóu ar ítara yó ude ítarar ki ki óiye ki ki nó tahákik goróde dhaái bade ar honíkare tuáñr hotá iín nozan aibóu",
+      "candidate": "añátú hota iin fiyasí ar halot buzi buraham gorónotú basalo de manúic ítararé zana diya foribóu ar ítara yó ude ítarar ki ki oiye ki ki nó tahákik gorode dhaái bade ar honíkare tua*r hota iin nozan aibóu",
+      "raw_en": "As for the purposes of these transactions, it is necessary to identify people with knowledge, to identify people with knowledge, to identify people with knowledge, to identify people with knowledge, to identify people with knowledge, to identify people with knowledge.",
+      "spelling_en": "The situation of these speakers is the same as the situation of business, and the people have to know what has happened between them, or what has happened between them, or whoever has no knowledge of your speaking.",
+      "recognition_ms": 136.9
+    },
+    {
+      "window": 69,
+      "start": 447.744,
+      "end": 455.168,
+      "mms": "raziyaye bicí dhorai giyé-goi baiga bolá súltanaye raziyar fúañtí thíai tháki raziyaré hímot diyé",
+      "candidate": "raziyaye bishi dhorai giyé-goi baiga bolá súltanaye raziyar fua*ti thíai tháki raziyaré hímot diye",
+      "raw_en": "The king was very scared and sent the king to the king's host.",
+      "spelling_en": "The king was very scared, and the king sent the king to the king's friendship with the king.",
+      "recognition_ms": 97.4
+    },
+    {
+      "window": 70,
+      "start": 455.744,
+      "end": 461.408,
+      "mms": "raziya tuáñtú dhora noforibóu tuáñtú gom nolágile añára tuáñr nam nozonaiyúm",
+      "candidate": "raziya tuáñtú dhora noforibóu tuáñtú gom nolágile añára tua*r nam nozonaiyúm",
+      "raw_en": "I don't have to be afraid of the truth, but I don't know the name of the truth because of the truth.",
+      "spelling_en": "I don't have to be afraid of the truth, but I don't know your name if it's good to the truth.",
+      "recognition_ms": 85.6
+    },
+    {
+      "window": 71,
+      "start": 461.824,
+      "end": 466.912,
+      "mms": "mogor meéhér báni gorí añára tuáñre hondila modot gorí fariyum dé hoó",
+      "candidate": "mogor meéhér báni gori añára tua*re hondila modot gori fariyum dé hoo",
+      "raw_en": "But with the help of the owner, we can help the owner as well.",
+      "spelling_en": "But I'll be able to help you as well as you'll be able to help you as well.",
+      "recognition_ms": 77.5
+    },
+    {
+      "window": 72,
+      "start": 467.84,
+      "end": 472.736,
+      "mms": "dhaziyaye enantí kesú nóho mogor íbayé amoto dola óibou hoiyé",
+      "candidate": "dhaziyaye enantí kesú no'ho mogor ibaye amoto dola óibou hoiye",
+      "raw_en": "The lawyer said that the case was clear, but that he would wait.",
+      "spelling_en": "The lawyer didn't tell the case, but she said she'd wait.",
+      "recognition_ms": 67.0
+    },
+    {
+      "window": 73,
+      "start": 482.368,
+      "end": 483.584,
+      "mms": "bade íba añálo",
+      "candidate": "bade iba añálo",
+      "raw_en": "go away.",
+      "spelling_en": "see this.",
+      "recognition_ms": 41.7
+    },
+    {
+      "window": 74,
+      "start": 483.744,
+      "end": 485.504,
+      "mms": "ní amotoó dola óite aicé",
+      "candidate": "ní amotoó dola oite aicé",
+      "raw_en": "Nearly, she came away.",
+      "spelling_en": "I'm sure she's gone.",
+      "recognition_ms": 47.8
+    },
+    {
+      "window": 75,
+      "start": 490.752,
+      "end": 494.176,
+      "mms": "ci isáte hákimalir kól ar nuaiyér bóli hoiyé",
+      "candidate": "ci isáte hákimalir kol ar nuaiyér boli hoiye",
+      "raw_en": "C's claimed to have the right to go back.",
+      "spelling_en": "The authorities said that the heads of justice were opened.",
+      "recognition_ms": 73.9
+    },
+    {
+      "window": 76,
+      "start": 494.304,
+      "end": 498.944,
+      "mms": "íba geésde dé ére zalíyo háki maçiré nodeké bóli hoiyé",
+      "candidate": "iba geésde dé ere zalíyo háki maçiré no'deke boli hoiye",
+      "raw_en": "The wreck of the wreck of the wreck of the wreck of the wreck of the wreck",
+      "spelling_en": "It's been said that this night's night's night's night's night's night's night's night.",
+      "recognition_ms": 70.6
+    },
+    {
+      "window": 77,
+      "start": 500.704,
+      "end": 505.344,
+      "mms": "ákimalire hamotú nelai diyé íbayé aár kemfót ham nogoré",
+      "candidate": "ákimalire hamotú nelai diye ibaye aar kemfot ham no'gore",
+      "raw_en": "The possibility was dismissed by the authority and by the authority.",
+      "spelling_en": "The victim was sent to work and didn't work in the airport.",
+      "recognition_ms": 69.1
+    },
+    {
+      "window": 78,
+      "start": 510.432,
+      "end": 517.344,
+      "mms": "ziya ar íbar dhóila maiyafuaindóre héfazot ar modo gorí faridé énonolá añátu bicí kúcilager",
+      "candidate": "ziya ar ibar dhóila maiyafuaindóre hefazot ar modo gori faridé énonolá añátu bishi kúcilager",
+      "raw_en": "There's a lot of trouble in order to help the victims from the deaths of the victims.",
+      "spelling_en": "As a result of the death of the victims, the security of the victims can be removed from the death of the victims.",
+      "recognition_ms": 110.6
+    }
+  ],
+  "translation": "M2M100 adapter epoch 6, English, 4 beams. Unverified. No live use.",
+  "adapter_sha256": "5803f150acc708f5629ec623fb37a2dcaccfd0e6150dd77b3635a13a0bca6b2d"
+}

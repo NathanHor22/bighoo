@@ -1,0 +1,548 @@
+{
+  "author": "Bengal Creative Media",
+  "source": {
+    "file": "rohingya-fable.webm",
+    "duration": 335.09,
+    "title": "Fuwa edde bag (The Boy and the Tiger)",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "page": "https://commons.wikimedia.org/wiki/File:Fuwa_edde_bag_(The_Boy_and_the_Tiger).webm",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/23/Fuwa_edde_bag_%28The_Boy_and_the_Tiger%29.webm",
+    "sha256": "f6afc2ba9cf3f0263d4a9fa593e50a847d0484a930039083ba7e5723a01f85bb"
+  },
+  "model": "MMS rhg",
+  "settings": "BF16 on CUDA, float32 on CPU, 18 second maximum",
+  "segments": [
+    {
+      "window": 1,
+      "start": 6.848,
+      "end": 8.704,
+      "mms": "tua ede bagór kisá",
+      "candidate": "tua ede bagor kisá",
+      "raw_en": "you're a good guy.",
+      "spelling_en": "you're a good guy.",
+      "recognition_ms": 61.1
+    },
+    {
+      "window": 2,
+      "start": 19.072,
+      "end": 21.664,
+      "mms": "ethaimomazé egúa fua acíl de",
+      "candidate": "ethaimomazé egúa fua acíl de",
+      "raw_en": "A young woman is acting.",
+      "spelling_en": "A young woman is acting.",
+      "recognition_ms": 67.4
+    },
+    {
+      "window": 3,
+      "start": 23.168,
+      "end": 25.44,
+      "mms": "íte murát za de yíanoré bicí fosón gore",
+      "candidate": "íte murat za de yíanoré bishi foson gore",
+      "raw_en": "It's very pleasant when it comes to mouth.",
+      "spelling_en": "It's a pleasure to go to the wall.",
+      "recognition_ms": 57.8
+    },
+    {
+      "window": 4,
+      "start": 28.736,
+      "end": 32.0,
+      "mms": "edin murát diyé déeçe ítuegúa bagó lotfaiyé",
+      "candidate": "edin murat diye déeçe ítuegúa bagó lotfaiyé",
+      "raw_en": "The wreck was destroyed.",
+      "spelling_en": "The wreck of the murder broke out.",
+      "recognition_ms": 80.6
+    },
+    {
+      "window": 5,
+      "start": 35.104,
+      "end": 37.568,
+      "mms": "íte bak íba loi fuañjóigiyói",
+      "candidate": "íte bak iba loi fuañjóigiyói",
+      "raw_en": "That's when she's broken up.",
+      "spelling_en": "That brother was born with this boy.",
+      "recognition_ms": 50.1
+    },
+    {
+      "window": 6,
+      "start": 39.808,
+      "end": 45.12,
+      "mms": "muráfmazé ítara dunízon eçé oçé fúañti-fúañti áñitoi ar kúci gorí beçáifóu",
+      "candidate": "muráfmazé ítara dunizon eRe oçé fua*ti-fua*ti áñitoi ar kushi gori beçáifóu",
+      "raw_en": "The world's most famous cities are the world's most famous cities in the world.",
+      "spelling_en": "I'm happy to be here with all the world's friends and friends.",
+      "recognition_ms": 93.3
+    },
+    {
+      "window": 7,
+      "start": 51.232,
+      "end": 52.864,
+      "mms": "ar din íte núaiyé",
+      "candidate": "ar din íte núaiyé",
+      "raw_en": "disappeared",
+      "spelling_en": "disappeared",
+      "recognition_ms": 49.7
+    },
+    {
+      "window": 8,
+      "start": 53.216,
+      "end": 55.264,
+      "mms": "bagé bicí ferecan óiye",
+      "candidate": "bagé bishi ferecan oiye",
+      "raw_en": "overwhelmed",
+      "spelling_en": "Bade is overwhelmed",
+      "recognition_ms": 51.1
+    },
+    {
+      "window": 9,
+      "start": 57.824,
+      "end": 59.36,
+      "mms": "baigjáye báfir deé",
+      "candidate": "baigjáye bafir deé",
+      "raw_en": "defended",
+      "spelling_en": "defended",
+      "recognition_ms": 50.3
+    },
+    {
+      "window": 10,
+      "start": 59.68,
+      "end": 61.696,
+      "mms": "honó ite morigi óine",
+      "candidate": "hono ite morigi oine",
+      "raw_en": "Who's dead?",
+      "spelling_en": "Someone is dead.",
+      "recognition_ms": 39.1
+    },
+    {
+      "window": 11,
+      "start": 62.24,
+      "end": 64.064,
+      "mms": "bagótun aró sinta góli giyói",
+      "candidate": "bagótun aro sinta goli giyoi",
+      "raw_en": "The fool was removed.",
+      "spelling_en": "The boat became more sensitive.",
+      "recognition_ms": 40.6
+    },
+    {
+      "window": 12,
+      "start": 73.696,
+      "end": 77.696,
+      "mms": "ferecan óiye de baigáwáye ítar fúañjatu ki óidí an zainte sar",
+      "candidate": "ferecan oiye de baigáwáye ítar fúañjatu ki óidí an zainte sar",
+      "raw_en": "The lawyer knows what's happening to his friends.",
+      "spelling_en": "The suspect knows what's happening to his friends.",
+      "recognition_ms": 78.0
+    },
+    {
+      "window": 13,
+      "start": 79.616,
+      "end": 82.112,
+      "mms": "é bak íbayé fua itar faras zaiyó neé",
+      "candidate": "é bak ibaye fua itar faras zaiyó neé",
+      "raw_en": "At that time, the boy was able to go there.",
+      "spelling_en": "That baby was able to leave the boy.",
+      "recognition_ms": 56.3
+    },
+    {
+      "window": 14,
+      "start": 82.4,
+      "end": 83.616,
+      "mms": "ítar górot giyé",
+      "candidate": "ítar gorot giye",
+      "raw_en": "displaced",
+      "spelling_en": "entered",
+      "recognition_ms": 41.8
+    },
+    {
+      "window": 15,
+      "start": 89.376,
+      "end": 91.328,
+      "mms": "baikáye sólam diyoré hoód deé",
+      "candidate": "baikáye sólam diyore hood deé",
+      "raw_en": "The authority admitted",
+      "spelling_en": "Assassin's Creed confirmed",
+      "recognition_ms": 62.9
+    },
+    {
+      "window": 16,
+      "start": 91.84,
+      "end": 96.8,
+      "mms": "añí añár fuáñjare nodíkide boóut dinorotola bóli ki óiyi de añí saitóu aicí deyé",
+      "candidate": "a*i añár fuáñjare nodíkide boóut dinorotola boli ki oiyi de a*i saitóu aicí deyé",
+      "raw_en": "What happened during the day after the death of a young woman?",
+      "spelling_en": "What happened before the day in which I left my son, and I'm still dead.",
+      "recognition_ms": 82.1
+    },
+    {
+      "window": 17,
+      "start": 102.656,
+      "end": 104.544,
+      "mms": "bagí fua biyaram óiriyan deiké",
+      "candidate": "bagi fua biyaram óiriyan deiké",
+      "raw_en": "The young man was arrested.",
+      "spelling_en": "The young man was arrested.",
+      "recognition_ms": 60.5
+    },
+    {
+      "window": 18,
+      "start": 104.64,
+      "end": 106.24,
+      "mms": "arítar dhákutu zaiyúno boici",
+      "candidate": "arítar dhákutu zaiyúno boici",
+      "raw_en": "go to the airport.",
+      "spelling_en": "go to the airport.",
+      "recognition_ms": 56.2
+    },
+    {
+      "window": 19,
+      "start": 113.344,
+      "end": 114.784,
+      "mms": "fuaibayé tánfaiye",
+      "candidate": "fuaibayé tánfaiye",
+      "raw_en": "defeated",
+      "spelling_en": "defeated",
+      "recognition_ms": 45.7
+    },
+    {
+      "window": 20,
+      "start": 116.384,
+      "end": 118.88,
+      "mms": "baigjáye fua italoiyóné hotá batári hoiyé",
+      "candidate": "baigjáye fua italoiyóné hota batári hoiye",
+      "raw_en": "The boy spoke with the girlfriend.",
+      "spelling_en": "The boy spoke to the Italian girlfriend.",
+      "recognition_ms": 49.7
+    },
+    {
+      "window": 21,
+      "start": 119.968,
+      "end": 123.84,
+      "mms": "baigáye yarage moracír háiye galotú enua bacúç ede",
+      "candidate": "baigáye yarage moracír haiye galotú enua bacúç ede",
+      "raw_en": "The wreck of the wreck of the wreck of the wreck of the wreck of the wreck of the wreck of the wreck.",
+      "spelling_en": "The wreckage of the wreckage of the wreckage of the wreckage of the wreckage of the wreckage of the wreckage.",
+      "recognition_ms": 79.7
+    },
+    {
+      "window": 22,
+      "start": 124.704,
+      "end": 126.144,
+      "mms": "fuawáye hoódeé",
+      "candidate": "fuawaye hoódeé",
+      "raw_en": "said",
+      "spelling_en": "said",
+      "recognition_ms": 46.4
+    },
+    {
+      "window": 23,
+      "start": 126.336,
+      "end": 128.288,
+      "mms": "angariká maraciçé haiya s",
+      "candidate": "angariká maraciçé haiya s",
+      "raw_en": "Angry Birds",
+      "spelling_en": "Angry Birds",
+      "recognition_ms": 46.2
+    },
+    {
+      "window": 24,
+      "start": 128.416,
+      "end": 129.856,
+      "mms": "dorgol du bácoçé",
+      "candidate": "dorgol du bácoçé",
+      "raw_en": "twisted",
+      "spelling_en": "twisted",
+      "recognition_ms": 42.9
+    },
+    {
+      "window": 25,
+      "start": 133.632,
+      "end": 135.904,
+      "mms": "bagótu monof mazé bicí dukágiyum",
+      "candidate": "bagótu monof maze bishi dukágiyum",
+      "raw_en": "I'm going to have a lot of confidence.",
+      "spelling_en": "I'm going to be happy with my father's mind.",
+      "recognition_ms": 46.8
+    },
+    {
+      "window": 26,
+      "start": 150.944,
+      "end": 157.6,
+      "mms": "arek tháimot mazé biyaramotú gom ói bade íte ítar fúañja loi muráf mazé dola óitou gilí",
+      "candidate": "arek thaimot maze biyaramotú gom ói bade íte ítar fúañja loi muráf maze dola óitou gilí",
+      "raw_en": "At some time, a good relationship and a good relationship led to a peaceful relationship with the friends.",
+      "spelling_en": "Sometimes, there was a good relationship between friends and friends.",
+      "recognition_ms": 96.8
+    },
+    {
+      "window": 27,
+      "start": 160.416,
+      "end": 162.784,
+      "mms": "óui tuika aitoro aigala yó",
+      "candidate": "óui tuika aitoro aigala yó",
+      "raw_en": "Here's the hole, there's the hole.",
+      "spelling_en": "Here's the hole, there's the hole.",
+      "recognition_ms": 40.3
+    },
+    {
+      "window": 28,
+      "start": 165.984,
+      "end": 174.112,
+      "mms": "fuawá tajufóu giyói fuawáye hoóde boódin badé añí biyaramotú gom óiyi toloi dala bola bóli añí kosi gori aicí dé",
+      "candidate": "fuawa tajufóu giyoi fuawaye hoode boódin bade a*i biyaramotú gom oiyi toloi dala bola boli a*i kosi gori aicí dé",
+      "raw_en": "The boy, who was surprised, was able to try to play the best and better games in order to make sure that he's better.",
+      "spelling_en": "The boy was surprised, and the boy said, I'm sure I'd like to play as well as to play as well.",
+      "recognition_ms": 100.1
+    },
+    {
+      "window": 29,
+      "start": 174.784,
+      "end": 177.056,
+      "mms": "mugorute añáre kiyala hábi hode",
+      "candidate": "mugorute añáre kiyala hábi hode",
+      "raw_en": "What's the reason for the death of a woman?",
+      "spelling_en": "What's the reason for the death of a woman?",
+      "recognition_ms": 49.4
+    },
+    {
+      "window": 30,
+      "start": 177.888,
+      "end": 184.768,
+      "mms": "totú biyarabáóilde thaimon mozaitoré saitóu diílam mogor tui aáre becá bicí beéjoti goijór",
+      "candidate": "totú biyarabáóilde thaimon mozaitoré saitóu diílam mogor tui aáre becá bishi beéjoti goijór",
+      "raw_en": "It's time for you to make sure you're happy, but you're more happy.",
+      "spelling_en": "It's time for you to give us the opportunity to visit, but you've been able to make the opportunity to visit.",
+      "recognition_ms": 103.8
+    },
+    {
+      "window": 31,
+      "start": 185.12,
+      "end": 189.6,
+      "mms": "añí ugúa bak añí becisá gusu aáide totú yíónza nonsá",
+      "candidate": "a*i ugúa bak a*i becisá gusu aáide totú yíónza nonsá",
+      "raw_en": "That one hundred and a hundred and a hundred and a hundred and a hundred and a hundred and a hundred and a hundred and a hundred.",
+      "spelling_en": "I'm a little bit of a little bit of a little bit of a little bit of a little bit.",
+      "recognition_ms": 84.6
+    },
+    {
+      "window": 32,
+      "start": 190.976,
+      "end": 195.104,
+      "mms": "tui de yarage añáre galor bac loiyoré honódin beijoti nógoró",
+      "candidate": "tui de yarage añáre galor bac loiyore honodin beijoti no'goro",
+      "raw_en": "You're looking forward to everywhere you're putting the backs on your body.",
+      "spelling_en": "Don't bother the backs on your body at all times.",
+      "recognition_ms": 66.6
+    },
+    {
+      "window": 33,
+      "start": 195.392,
+      "end": 202.016,
+      "mms": "zetu neki tui aáre tuáñr góromba dé beézoti goijós oótu molofmazé becábici ocónti loige",
+      "candidate": "zetu neki tui aáre tua*r góromba dé beézoti goijós oótu molofmazé becábici ocónti loige",
+      "raw_en": "Are you and your brother in the middle of the cave, or are you and your brother in the middle of the cave in the middle of the cave?",
+      "spelling_en": "Are you and your family in the middle of the conflict, or are you in the middle of the conflict?",
+      "recognition_ms": 100.9
+    },
+    {
+      "window": 34,
+      "start": 203.744,
+      "end": 208.32,
+      "mms": "ebela añí toré hóifalá yó ar noóile totú nare mará foribóu",
+      "candidate": "ebela a*i toré hóifalá yó ar noóile totú nare mara foribóu",
+      "raw_en": "It's necessary to get rid of it or it's necessary to get rid of it.",
+      "spelling_en": "I'm not sure if I'm going to go out or go out.",
+      "recognition_ms": 78.5
+    },
+    {
+      "window": 35,
+      "start": 209.504,
+      "end": 212.288,
+      "mms": "fuawáye dhorar arki goríbou hoóinofáré",
+      "candidate": "fuawaye dhorar arki goríbou hoóinofáré",
+      "raw_en": "The boy was able to stop fear.",
+      "spelling_en": "The boy was able to stop fear.",
+      "recognition_ms": 66.4
+    },
+    {
+      "window": 36,
+      "start": 212.992,
+      "end": 217.216,
+      "mms": "ugúá muinasé cílotduolá heçáiloiye añáre háñdaimar",
+      "candidate": "ugúá muinasé cílotduolá heçáiloiye añáre háñdaimar",
+      "raw_en": "A woman who was killed by a police officer was killed.",
+      "spelling_en": "A woman who was killed by a police officer was killed.",
+      "recognition_ms": 77.1
+    },
+    {
+      "window": 37,
+      "start": 217.6,
+      "end": 219.904,
+      "mms": "maito nosá ade fuabátun",
+      "candidate": "maito no'sa ade fuabátun",
+      "raw_en": "death",
+      "spelling_en": "Mito isn't the same as the father's father.",
+      "recognition_ms": 54.6
+    },
+    {
+      "window": 38,
+      "start": 221.28,
+      "end": 222.656,
+      "mms": "bóla zuri mara hoijé",
+      "candidate": "bóla zuri mara hoijé",
+      "raw_en": "broken",
+      "spelling_en": "broken",
+      "recognition_ms": 44.1
+    },
+    {
+      "window": 39,
+      "start": 227.68,
+      "end": 231.776,
+      "mms": "fariyoré lou aicé dé yíanom ma zé dabair fata dhóli de",
+      "candidate": "fariyoré lou aicé dé yíanom ma zé dabair fata dhóli de",
+      "raw_en": "It's possible that it's the only way to get rid of the damage.",
+      "spelling_en": "It's possible that it's the only way to get rid of the damage.",
+      "recognition_ms": 65.0
+    },
+    {
+      "window": 40,
+      "start": 234.144,
+      "end": 236.448,
+      "mms": "bagáyi zendila hoiyé éndila goijé",
+      "candidate": "bagáyi zendila hoiye éndila goijé",
+      "raw_en": "The father did as he said.",
+      "spelling_en": "He did the same as he said.",
+      "recognition_ms": 36.9
+    },
+    {
+      "window": 41,
+      "start": 239.424,
+      "end": 242.88,
+      "mms": "efela zagói ek cóta bawode tui wafe sabi",
+      "candidate": "efela zagoi ek cóta bawode tui wafe sabi",
+      "raw_en": "You're going back when you're going to take the right place.",
+      "spelling_en": "You're going back when you're going to go back.",
+      "recognition_ms": 66.9
+    },
+    {
+      "window": 42,
+      "start": 243.296,
+      "end": 246.08,
+      "mms": "zodi nugáló añí toré zoinyoré tukayoré óifeláiyo",
+      "candidate": "zodi nugáló a*i toré zoinyoré tukayoré óifeláiyo",
+      "raw_en": "If you're able to find out if you're able to find out if you're able to find out if you're able to find out.",
+      "spelling_en": "If the nurses I'd like to get rid of, let's get rid of them.",
+      "recognition_ms": 59.6
+    },
+    {
+      "window": 43,
+      "start": 248.704,
+      "end": 250.528,
+      "mms": "tarfore fua áite giyói",
+      "candidate": "tarfore fua aite giyoi",
+      "raw_en": "The child went away.",
+      "spelling_en": "The boy went away.",
+      "recognition_ms": 44.5
+    },
+    {
+      "window": 44,
+      "start": 258.656,
+      "end": 259.968,
+      "mms": "ecáta baáde",
+      "candidate": "ecáta baade",
+      "raw_en": "later",
+      "spelling_en": "after",
+      "recognition_ms": 49.0
+    },
+    {
+      "window": 45,
+      "start": 260.096,
+      "end": 262.208,
+      "mms": "íte bagore saitóu aicé",
+      "candidate": "íte bagore saitóu aicé",
+      "raw_en": "It took the bag into a seat.",
+      "spelling_en": "It took the bag into a seat.",
+      "recognition_ms": 46.0
+    },
+    {
+      "window": 46,
+      "start": 264.096,
+      "end": 267.968,
+      "mms": "moinar cílor dalare tui añáre maijok zohám yian gobógiyúl",
+      "candidate": "moinar shilor dalare tui añáre maijok zohám yian gobógiyúl",
+      "raw_en": "You'd bear the gift from the mountain to the mountain.",
+      "spelling_en": "You'd bear the wreck of the mountains from the mountains.",
+      "recognition_ms": 65.7
+    },
+    {
+      "window": 47,
+      "start": 268.288,
+      "end": 271.232,
+      "mms": "moukotúiye óre zendila bejuti goijós",
+      "candidate": "moukotúiye ore zendila bejuti goijós",
+      "raw_en": "The victim was killed as he knew.",
+      "spelling_en": "After the victim was killed.",
+      "recognition_ms": 75.4
+    },
+    {
+      "window": 48,
+      "start": 271.68,
+      "end": 273.664,
+      "mms": "yiyonotú eijó ucónti loge",
+      "candidate": "yiyonotú eijó ucónti loge",
+      "raw_en": "It's already learned.",
+      "spelling_en": "It's already learned.",
+      "recognition_ms": 43.9
+    },
+    {
+      "window": 49,
+      "start": 273.856,
+      "end": 275.84,
+      "mms": "zuhómiyo ajú atu gom nó",
+      "candidate": "zuhómiyo ajú atu gom nó",
+      "raw_en": "Don't get better at the time of love.",
+      "spelling_en": "Don't get better at the same time.",
+      "recognition_ms": 39.4
+    },
+    {
+      "window": 50,
+      "start": 285.952,
+      "end": 287.968,
+      "mms": "thábadele dei yosé mótare",
+      "candidate": "thábadele dei yosé mótare",
+      "raw_en": "judgment",
+      "spelling_en": "judgment",
+      "recognition_ms": 47.4
+    },
+    {
+      "window": 51,
+      "start": 288.512,
+      "end": 289.152,
+      "mms": "tathi",
+      "candidate": "tathi",
+      "raw_en": "patch",
+      "spelling_en": "patch",
+      "recognition_ms": 35.6
+    },
+    {
+      "window": 52,
+      "start": 295.488,
+      "end": 296.256,
+      "mms": "a tu fúna",
+      "candidate": "a tu funa",
+      "raw_en": "A, you know.",
+      "spelling_en": "A, you know.",
+      "recognition_ms": 42.0
+    },
+    {
+      "window": 53,
+      "start": 300.544,
+      "end": 302.112,
+      "mms": "aára foóibou hoótar una",
+      "candidate": "aára foóibou hoótar una",
+      "raw_en": "I'm going to talk to you.",
+      "spelling_en": "I'm going to talk to you.",
+      "recognition_ms": 57.6
+    }
+  ],
+  "translation": "M2M100 adapter epoch 6, English, 4 beams. Unverified. No live use.",
+  "adapter_sha256": "5803f150acc708f5629ec623fb37a2dcaccfd0e6150dd77b3635a13a0bca6b2d"
+}

@@ -25,10 +25,10 @@ VIDEO = "bengal-creative-media.webm"
 VIDEO_HASH = "fd2ebfc180e420f9d1f07327f245544b8e7cd208b80d10bd0c5ff57a960fe407"
 
 
-def audio(path):
+def audio(path, expected=VIDEO_HASH):
     with path.open("rb") as f:
-        if hashlib.file_digest(f, "sha256").hexdigest() != VIDEO_HASH:
-            raise ValueError("Expected the public Bengal Creative Media test video")
+        if hashlib.file_digest(f, "sha256").hexdigest() != expected:
+            raise ValueError("Unexpected evaluation video")
     with av.open(path) as media:
         resampler = av.AudioResampler(format="fltp", layout="mono", rate=RATE)
         pieces = [y.to_ndarray()[0] for x in media.decode(audio=0)
@@ -84,7 +84,7 @@ def onnx_variants(lab, clips, stage):
         yield text, round((time.perf_counter() - start) * 1000, 1)
 
 
-def mms(lab, clips):
+def mms(lab, clips, compact=False):
     import torch
     from safetensors.torch import load_file
     from transformers import AutoProcessor, Wav2Vec2ForCTC
@@ -92,18 +92,21 @@ def mms(lab, clips):
     device = "cuda" if torch.cuda.is_available() else "cpu"
     print("Inference on", torch.cuda.get_device_name(0) if device == "cuda" else device)
     proc = AutoProcessor.from_pretrained(path, target_lang="rhg", local_files_only=True)
-    model = Wav2Vec2ForCTC.from_pretrained(path, local_files_only=True)
+    dtype = torch.bfloat16 if compact and device == "cuda" else torch.float32
+    model = Wav2Vec2ForCTC.from_pretrained(path, local_files_only=True, dtype=dtype)
     model.load_adapter("rhg", local_files_only=True)
     adapter = load_file(path / "adapter.rhg.safetensors")
     weights = model.state_dict()
-    assert adapter and all(torch.equal(t, weights[k]) for k, t in adapter.items())
+    assert adapter and all(torch.equal(t.to(weights[k].dtype), weights[k]) for k, t in adapter.items())
     assert proc.tokenizer.target_lang == "rhg" and model.lm_head.out_features == 38
-    model.to(device).eval()
+    model.to(device=device, dtype=dtype).eval()
 
     @torch.inference_mode()
     def predict(clip):
         features = proc(clip, sampling_rate=RATE, return_tensors="pt")
-        scores = model(**features.to(device)).logits[0]
+        features = {k:v.to(device, dtype=dtype if v.is_floating_point() else v.dtype)
+                    for k, v in features.items()}
+        scores = model(**features).logits[0]
         ids = scores.argmax(-1).cpu().tolist()
         return proc.decode(ids, skip_special_tokens=True)
 

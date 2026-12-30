@@ -21,6 +21,17 @@ FILES = {
 }
 LEX = ("https://huggingface.co/datasets/rohingyalanguage/rohingya-hanifi-rohingyalish-english/"
        "resolve/5cd3344bd0653835af3fc53ad759852aae94f058/data/")
+MMS = "https://huggingface.co/facebook/mms-1b-all/resolve/3d33597edbdaaba14a8e858e2c8caa76e3cec0cd/"
+SPEECH = {
+    "adapter.rhg.safetensors": "4a1909102d4c1c988a59174e587956444e1c154fc684d656ac81ef9068b5b57c",
+    "config.json": "ee172ef39a0e40c55403fb811fa0f56c6198c7ed21a2bdf5bd0e72e52c07a41c",
+    "preprocessor_config.json": "f724fdad65341e79bd9741888fe4e8ce1bb2e7b44fc8216c28c591afb1e202f4",
+    "README.md": "3c0f40d0b0087814e046376117fda9b1b10cc6fc395301a96218a6f954dde359",
+    "special_tokens_map.json": "9046da57c270c8e74d0f38832b4adce269c9d914ef21d2a0925e7772152dd793",
+    "tokenizer_config.json": "42a65547cf0654d12263ece7c909c4b0c574b660c78658f806c772cc223bc01b",
+    "vocab.json": "0375a07a977a599040a7ff333b6974996965cd93754020619518c15db7691f01",
+    "model.safetensors": "0f1d95ce43d27e03d5d8dd56c697c805460f967c793dd2cbec2e8e8012deda98",
+}
 
 
 def ensure(dest, urls, expected):
@@ -47,6 +58,20 @@ def ensure(dest, urls, expected):
 
 
 def setup(mode):
+    if mode == "speech":
+        from review_audio import CLIPS
+        from video_trial import VIDEO, VIDEO_HASH
+        flu = ("https://upload.wikimedia.org/wikipedia/commons/0/01/Tandil_beyaram_fuk_ki%EF%BC%9F_-_"
+               "Hygiene_Education_Against_the_Flu_%28Rohingya_w._English_Subtitles%29.webm")
+        ensure(LAB / VIDEO, [flu], VIDEO_HASH)
+        for meta in CLIPS.values():
+            ensure(LAB / meta["file"], [meta["url"]], meta["sha256"])
+        vad = ("https://huggingface.co/onnx-community/silero-vad/resolve/"
+               "e71cae966052b992a7eca6b17738916ce0eca4ec/onnx/model.onnx")
+        ensure(LAB / "vad.onnx", [vad], "a4a068cd6cf1ea8355b84327595838ca748ec29a25bc91fc82e6c299ccdc5808")
+        for file, sha in SPEECH.items():
+            ensure(LAB / "mms" / file, [MMS + file], sha)
+        return
     ensure(RUNTIME / "rhg.tsv", [DATA + "parallel/rhg-eng/kit5k.tsv"], DATA_HASH)
     if mode == "text":
         return
@@ -57,6 +82,6 @@ def setup(mode):
 
 if __name__ == "__main__":
     parser = argparse.ArgumentParser()
-    parser.add_argument("mode", choices=["text", "train"])
+    parser.add_argument("mode", choices=["text", "train", "speech"])
     setup(parser.parse_args().mode)
     print("Verified local experiment files.")

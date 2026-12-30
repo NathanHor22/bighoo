@@ -1,0 +1,111 @@
+{
+  "method": "Assistant review of a single English caption frame at the midpoint of every fifth audio window. Approximate timing, no bilingual reference. Partial matches count as misses.",
+  "predictions_sha256": "4cda69b8fde7ebe8ecf05cb3aafc0620a9263283142f64c56d3d11949c480bf7",
+  "checks": [
+    {
+      "window": 5,
+      "midpoint": 35.152,
+      "caption_paraphrase": "He spots Razia.",
+      "raw_pass": false,
+      "spelling_pass": false
+    },
+    {
+      "window": 10,
+      "midpoint": 64.912,
+      "caption_paraphrase": "Razia gives no reply.",
+      "raw_pass": false,
+      "spelling_pass": false
+    },
+    {
+      "window": 15,
+      "midpoint": 104.16,
+      "caption_paraphrase": "Tired from the heat, Razia takes the umbrella.",
+      "raw_pass": false,
+      "spelling_pass": false
+    },
+    {
+      "window": 20,
+      "midpoint": 131.712,
+      "caption_paraphrase": "She goes to the head of the queue behind Hakim Ali.",
+      "raw_pass": false,
+      "spelling_pass": false
+    },
+    {
+      "window": 25,
+      "midpoint": 157.872,
+      "caption_paraphrase": "Razia shares her number with Hakim Ali and takes the gas cylinder home.",
+      "raw_pass": false,
+      "spelling_pass": false
+    },
+    {
+      "window": 30,
+      "midpoint": 203.68,
+      "caption_paraphrase": "There is also room for childcare.",
+      "raw_pass": false,
+      "spelling_pass": false
+    },
+    {
+      "window": 35,
+      "midpoint": 226.32,
+      "caption_paraphrase": "The speaker thanks him and says everything is fine and they are safe.",
+      "raw_pass": false,
+      "spelling_pass": false
+    },
+    {
+      "window": 40,
+      "midpoint": 244.49599999999998,
+      "caption_paraphrase": "They met at the distribution point this morning and he runs it.",
+      "raw_pass": false,
+      "spelling_pass": false
+    },
+    {
+      "window": 45,
+      "midpoint": 272.096,
+      "caption_paraphrase": "He has her number and made a request.",
+      "raw_pass": false,
+      "spelling_pass": false
+    },
+    {
+      "window": 50,
+      "midpoint": 316.12800000000004,
+      "caption_paraphrase": "Razia worries that she can no longer avoid him.",
+      "raw_pass": false,
+      "spelling_pass": false
+    },
+    {
+      "window": 55,
+      "midpoint": 352.8,
+      "caption_paraphrase": "The listener is advised to speak with a woman at the safe space.",
+      "raw_pass": false,
+      "spelling_pass": false
+    },
+    {
+      "window": 60,
+      "midpoint": 376.192,
+      "caption_paraphrase": "She is discreet and has supported many women.",
+      "raw_pass": false,
+      "spelling_pass": false
+    },
+    {
+      "window": 65,
+      "midpoint": 411.76,
+      "caption_paraphrase": "The speaker listens attentively to her account.",
+      "raw_pass": false,
+      "spelling_pass": false
+    },
+    {
+      "window": 70,
+      "midpoint": 458.576,
+      "caption_paraphrase": "The speaker offers to withhold the name if that is preferred.",
+      "raw_pass": false,
+      "spelling_pass": false
+    },
+    {
+      "window": 75,
+      "midpoint": 492.464,
+      "caption_paraphrase": "She is glad the calls have ended.",
+      "raw_pass": false,
+      "spelling_pass": false
+    }
+  ]
+}

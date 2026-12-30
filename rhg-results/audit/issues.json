@@ -1,0 +1,169 @@
+{
+  "dataset_sha256": "eb42307d6908efc0983231b9ff3f52c41a04722b5f87c6fe0d28a6df789da70a",
+  "flagged": {
+    "train": [
+      {
+        "row": 2632,
+        "flags": [
+          "different_digits"
+        ]
+      },
+      {
+        "row": 2653,
+        "flags": [
+          "different_digits",
+          "digit_inside_word"
+        ]
+      },
+      {
+        "row": 2823,
+        "flags": [
+          "different_digits"
+        ]
+      },
+      {
+        "row": 3448,
+        "flags": [
+          "different_digits"
+        ]
+      },
+      {
+        "row": 4491,
+        "flags": [
+          "different_digits"
+        ]
+      }
+    ],
+    "dev": [
+      {
+        "row": 4300,
+        "flags": [
+          "different_digits"
+        ]
+      }
+    ],
+    "test": [
+      {
+        "row": 4508,
+        "flags": [
+          "different_small_numbers"
+        ]
+      }
+    ]
+  },
+  "kept_train": 3995,
+  "dev_unchanged": 500,
+  "test_unchanged": 500,
+  "vocabulary": 8431,
+  "top_forms": [
+    [
+      "aa*i",
+      796
+    ],
+    [
+      "aar",
+      479
+    ],
+    [
+      "iiyan",
+      416
+    ],
+    [
+      "tu*i",
+      375
+    ],
+    [
+      "gori",
+      340
+    ],
+    [
+      "beshi",
+      339
+    ],
+    [
+      "hite",
+      328
+    ],
+    [
+      "ekkan",
+      322
+    ],
+    [
+      "ugga",
+      318
+    ],
+    [
+      "loi",
+      244
+    ],
+    [
+      "aa*r",
+      232
+    ],
+    [
+      "ase",
+      207
+    ],
+    [
+      "hitar",
+      203
+    ],
+    [
+      "maze",
+      194
+    ],
+    [
+      "aa*ra",
+      182
+    ],
+    [
+      "hono",
+      180
+    ],
+    [
+      "aa*re",
+      158
+    ],
+    [
+      "hitara",
+      156
+    ],
+    [
+      "hota",
+      148
+    ],
+    [
+      "gora",
+      143
+    ],
+    [
+      "no",
+      142
+    ],
+    [
+      "ki",
+      142
+    ],
+    [
+      "tua*r",
+      141
+    ],
+    [
+      "aish'shil",
+      133
+    ],
+    [
+      "ham",
+      128
+    ]
+  ],
+  "sentence_features": {
+    "*": 2158,
+    "'": 1439,
+    "-": 1171,
+    "no'": 666,
+    "R": 471
+  },
+  "edited_windows": 32,
+  "edits": 73
+}

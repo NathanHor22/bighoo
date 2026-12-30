@@ -1,0 +1,536 @@
+[
+  {
+    "window": 1,
+    "original": "thandil hodíyan fukór zóriya óde anan tuáñra hoóifaróne",
+    "candidate": "thandil hodíyan fukor zoriya ode anan tua*ra hoóifaróne",
+    "edits": [
+      [
+        "fukór",
+        "fukor"
+      ],
+      [
+        "zóriya",
+        "zoriya"
+      ],
+      [
+        "óde",
+        "ode"
+      ],
+      [
+        "tuáñra",
+        "tua*ra"
+      ]
+    ]
+  },
+  {
+    "window": 2,
+    "original": "thándilór fuk ókol bicí-bicí cóñço di ítala bóli suké dahá noza",
+    "candidate": "thándilór fuk ókol bicí-bicí cóñço di ítala boli suke daha noza",
+    "edits": [
+      [
+        "bóli",
+        "boli"
+      ],
+      [
+        "suké",
+        "suke"
+      ],
+      [
+        "dahá",
+        "daha"
+      ]
+    ]
+  },
+  {
+    "window": 3,
+    "original": "fúkin dásé nakotún mukótún galotún góliyoré gar bítore barí fécor mazezasé zomi zagoi",
+    "candidate": "fúkin dásé nakotún mukótún galotún góliyoré gar bítore bari fécor mazezasé zomi zagoi",
+    "edits": [
+      [
+        "barí",
+        "bari"
+      ]
+    ]
+  },
+  {
+    "window": 4,
+    "original": "é fukín ekzonotú arezonor hañsé fara",
+    "candidate": "é fukín ekzonotú arezonor ha*se fara",
+    "edits": [
+      [
+        "hañsé",
+        "ha*se"
+      ]
+    ]
+  },
+  {
+    "window": 5,
+    "original": "ekbar hañcíle ekbar áñcálé tuáñrár galotún nakotún kúthí-kuthí fuk ókol baáiro",
+    "candidate": "ekbar ha*shile ekbar áñcálé tua*rar galotún nakotún kuthi-kuthi fuk ókol baáiro",
+    "edits": [
+      [
+        "hañcíle",
+        "ha*shile"
+      ],
+      [
+        "tuáñrár",
+        "tua*rar"
+      ],
+      [
+        "kúthí-kuthí",
+        "kuthi-kuthi"
+      ]
+    ]
+  },
+  {
+    "window": 6,
+    "original": "zehón fuawáye áñcaiyérár fukíin dásé maiyafuar mukób made cíñçi foijé maiyafuar mukótun fukinin nak bái galbái góliyoré barí fécom maze fukíin saigiyoi",
+    "candidate": "zehon fuawaye áñcaiyérár fukíin dásé maiyafuar mukób made shi*Ri foijé maiyafuar mukótun fukinin nak bai galbái góliyoré bari fécom maze fukíin saigiyoi",
+    "edits": [
+      [
+        "zehón",
+        "zehon"
+      ],
+      [
+        "fuawáye",
+        "fuawaye"
+      ],
+      [
+        "cíñçi",
+        "shi*Ri"
+      ],
+      [
+        "bái",
+        "bai"
+      ],
+      [
+        "barí",
+        "bari"
+      ]
+    ]
+  },
+  {
+    "window": 7,
+    "original": "raitou mazé fukíin baríyoré bicí uigiyógoi ítala bóli maiyafuawá biyarime ógiyóiyehón",
+    "candidate": "raitou maze fukíin baríyoré bishi uigiyógoi ítala boli maiyafuawá biyarime ógiyóiyehón",
+    "edits": [
+      [
+        "mazé",
+        "maze"
+      ],
+      [
+        "bicí",
+        "bishi"
+      ],
+      [
+        "bóli",
+        "boli"
+      ]
+    ]
+  },
+  {
+    "window": 8,
+    "original": "tóile fukín fará mesal íbar mukób mazé fuk asé",
+    "candidate": "toile fukín fara mesal ibar mukób maze fuk ase",
+    "edits": [
+      [
+        "tóile",
+        "toile"
+      ],
+      [
+        "fará",
+        "fara"
+      ],
+      [
+        "íbar",
+        "ibar"
+      ],
+      [
+        "mazé",
+        "maze"
+      ],
+      [
+        "asé",
+        "ase"
+      ]
+    ]
+  },
+  {
+    "window": 9,
+    "original": "bafe dóijorár maiyafuar mukútun fukín faráiye bafor hátot",
+    "candidate": "bafe dóijorár maiyafuar mukútun fukín faraiye bafor hatot",
+    "edits": [
+      [
+        "faráiye",
+        "faraiye"
+      ],
+      [
+        "hátot",
+        "hatot"
+      ]
+    ]
+  },
+  {
+    "window": 10,
+    "original": "tói fukó din niín jinic ókolótu nófara",
+    "candidate": "toi fukó din niín jinic ókolótu nófara",
+    "edits": [
+      [
+        "tói",
+        "toi"
+      ]
+    ]
+  },
+  {
+    "window": 11,
+    "original": "fuún maiye loiye matúnou fuk faráigiyó",
+    "candidate": "fuún maiye loiye matúnou fuk faráigiyó",
+    "edits": []
+  },
+  {
+    "window": 12,
+    "original": "maiyafuatún fuk baríyoré bamaré réyó faráiyé",
+    "candidate": "maiyafuatún fuk baríyoré bamaré réyó faraiye",
+    "edits": [
+      [
+        "faráiyé",
+        "faraiye"
+      ]
+    ]
+  },
+  {
+    "window": 13,
+    "original": "hodin bade goró gucíthiya byarim óigiyé",
+    "candidate": "hodin bade goro gucíthiya byarim oigiye",
+    "edits": [
+      [
+        "goró",
+        "goro"
+      ],
+      [
+        "óigiyé",
+        "oigiye"
+      ]
+    ]
+  },
+  {
+    "window": 14,
+    "original": "séfotunú fukíin fará",
+    "candidate": "séfotunú fukíin fara",
+    "edits": [
+      [
+        "fará",
+        "fara"
+      ]
+    ]
+  },
+  {
+    "window": 15,
+    "original": "hosúor hombol ókolótunó fukín fara endila gorí fukín fará",
+    "candidate": "hosúor hombol ókolótunó fukín fara endila gori fukín fara",
+    "edits": [
+      [
+        "gorí",
+        "gori"
+      ],
+      [
+        "fará",
+        "fara"
+      ]
+    ]
+  },
+  {
+    "window": 16,
+    "original": "górogucíta ókolótun fuk faráiyoré biyarima ógiyói ítara oina zonoré yó biyarima gorífélai faré",
+    "candidate": "górogucíta ókolótun fuk faráiyoré biyarima ógiyói ítara oina zonore yó biyarima gorífélai fare",
+    "edits": [
+      [
+        "zonoré",
+        "zonore"
+      ],
+      [
+        "faré",
+        "fare"
+      ]
+    ]
+  },
+  {
+    "window": 17,
+    "original": "fukór babute zani fari bade ítara solafire azot hásolót bodólifeláiy",
+    "candidate": "fukor babute zani fari bade ítara solafire azot hasolot bodólifeláiy",
+    "edits": [
+      [
+        "fukór",
+        "fukor"
+      ],
+      [
+        "hásolót",
+        "hasolot"
+      ]
+    ]
+  },
+  {
+    "window": 18,
+    "original": "maiye gurabacár muk fusíbolá alada sáf hoór estemal goré",
+    "candidate": "maiye gurabacár muk fusíbolá alada saf hoor estemal gore",
+    "edits": [
+      [
+        "sáf",
+        "saf"
+      ],
+      [
+        "hoór",
+        "hoor"
+      ],
+      [
+        "goré",
+        "gore"
+      ]
+    ]
+  },
+  {
+    "window": 19,
+    "original": "íbayé sábondiyóré ho suor hombol ókolóré yó dué",
+    "candidate": "ibaye sábondiyóré ho suor hombol ókolóré yó dué",
+    "edits": [
+      [
+        "íbayé",
+        "ibaye"
+      ]
+    ]
+  },
+  {
+    "window": 20,
+    "original": "róitomade fúade belor gorome fuk more",
+    "candidate": "róitomade fúade belor gorome fuk more",
+    "edits": []
+  },
+  {
+    "window": 21,
+    "original": "yá bafi yó séfelaite sai siti féla",
+    "candidate": "yá bafi yó séfelaite sai siti fela",
+    "edits": [
+      [
+        "féla",
+        "fela"
+      ]
+    ]
+  },
+  {
+    "window": 22,
+    "original": "maincé zeçé neki áñça uñçá nogoçé éçe sepfala",
+    "candidate": "mainshe zeRe neki áñça uñçá nogoçé eRe sepfala",
+    "edits": [
+      [
+        "maincé",
+        "mainshe"
+      ],
+      [
+        "zeçé",
+        "zeRe"
+      ],
+      [
+        "éçe",
+        "eRe"
+      ]
+    ]
+  },
+  {
+    "window": 23,
+    "original": "fukór babute zani fari ád dui felai bade muk fusé",
+    "candidate": "fukor babute zani fari ád dui felai bade muk fusé",
+    "edits": [
+      [
+        "fukór",
+        "fukor"
+      ]
+    ]
+  },
+  {
+    "window": 24,
+    "original": "ítala fúnofmare fuk nofará",
+    "candidate": "ítala fúnofmare fuk nofará",
+    "edits": []
+  },
+  {
+    "window": 25,
+    "original": "ar kúnomáre fuk nái",
+    "candidate": "ar kúnomáre fuk nai",
+    "edits": [
+      [
+        "nái",
+        "nai"
+      ]
+    ]
+  },
+  {
+    "window": 26,
+    "original": "bafe biyarima zórfawár muk dóri bade átoré sábondi dúifela nizor muk dóribar abótou ítara ehón begúne góno-gono tarár hátoré dúe",
+    "candidate": "bafe biyarima zórfawár muk dori bade átoré sábondi dúifela nizor muk dóribar abótou ítara ehon begúne góno-gono tarar hátoré dúe",
+    "edits": [
+      [
+        "dóri",
+        "dori"
+      ],
+      [
+        "ehón",
+        "ehon"
+      ],
+      [
+        "tarár",
+        "tarar"
+      ]
+    ]
+  },
+  {
+    "window": 27,
+    "original": "ítala ítarátun yíanor zóriya biyaramwá bicí hoómiki",
+    "candidate": "ítala ítarátun yíanor zoriya biyaramwá bishi hoómiki",
+    "edits": [
+      [
+        "zóriya",
+        "zoriya"
+      ],
+      [
+        "bicí",
+        "bishi"
+      ]
+    ]
+  },
+  {
+    "window": 28,
+    "original": "byarima fuawáye fukór bábute zani fari bade ebóla íte áñcálé hañcíle nakoré mukoré gúri de ítala maiyafuarére fuk nofara maiyafuatún góror maincórere fuk nofara ítara solafira adot hásulot bodóliféláyé",
+    "candidate": "byarima fuawaye fukor babute zani fari bade ebóla íte áñcálé ha*shile nakoré mukore guri de ítala maiyafuarére fuk nofara maiyafuatún goror maincórere fuk nofara ítara solafira adot hásulot bodóliféláyé",
+    "edits": [
+      [
+        "fuawáye",
+        "fuawaye"
+      ],
+      [
+        "fukór",
+        "fukor"
+      ],
+      [
+        "bábute",
+        "babute"
+      ],
+      [
+        "hañcíle",
+        "ha*shile"
+      ],
+      [
+        "mukoré",
+        "mukore"
+      ],
+      [
+        "gúri",
+        "guri"
+      ],
+      [
+        "góror",
+        "goror"
+      ]
+    ]
+  },
+  {
+    "window": 29,
+    "original": "ítara zodi e torika muzin solilé ar maníle biyaram cáram noóibou",
+    "candidate": "ítara zodi e torika muzin solile ar maníle biyaram cáram noóibou",
+    "edits": [
+      [
+        "solilé",
+        "solile"
+      ]
+    ]
+  },
+  {
+    "window": 30,
+    "original": "hañcíle ar áñcélé nakoré múkore gúri diyo",
+    "candidate": "ha*shile ar áñcélé nakoré mukore guri diyo",
+    "edits": [
+      [
+        "hañcíle",
+        "ha*shile"
+      ],
+      [
+        "múkore",
+        "mukore"
+      ],
+      [
+        "gúri",
+        "guri"
+      ]
+    ]
+  },
+  {
+    "window": 31,
+    "original": "hát ókolóre sábon diyoré bicí bici gorí dúiyo",
+    "candidate": "hat ókolóre sábon diyore bishi bici gori dúiyo",
+    "edits": [
+      [
+        "hát",
+        "hat"
+      ],
+      [
+        "diyoré",
+        "diyore"
+      ],
+      [
+        "bicí",
+        "bishi"
+      ],
+      [
+        "gorí",
+        "gori"
+      ]
+    ]
+  },
+  {
+    "window": 32,
+    "original": "áñça uñúça nogoréde zagamaré sepfelaiyo",
+    "candidate": "áñça uñúça no'gorede zagamaré sepfelaiyo",
+    "edits": [
+      [
+        "nogoréde",
+        "no'gorede"
+      ]
+    ]
+  },
+  {
+    "window": 33,
+    "original": "cátafma de homot ekbár hosuor hombol ókolóre dúiyo",
+    "candidate": "cátafma de homot ekbar hosuor hombol ókolóre dúiyo",
+    "edits": [
+      [
+        "ekbár",
+        "ekbar"
+      ]
+    ]
+  },
+  {
+    "window": 34,
+    "original": "hámicá hombol ókolóre roitomaré fúat diyo",
+    "candidate": "hamisha hombol ókolóre roitomaré fúat diyo",
+    "edits": [
+      [
+        "hámicá",
+        "hamisha"
+      ]
+    ]
+  },
+  {
+    "window": 35,
+    "original": "íinoré manilé fuk ókol nofaráibou ar honó biyaran sóram noóibou",
+    "candidate": "iinore manilé fuk ókol nofaráibou ar hono biyaran sóram noóibou",
+    "edits": [
+      [
+        "íinoré",
+        "iinore"
+      ],
+      [
+        "honó",
+        "hono"
+      ]
+    ]
+  }
+]

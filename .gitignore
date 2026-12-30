@@ -30,3 +30,6 @@ recordings/
 replay/
 checkpoints/
 private/
+listening-review*/
+listening-review*.zip
+bighoo-review-*.json

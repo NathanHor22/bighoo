@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; media-src 'self' file:; style-src 'unsafe-inline'; script-src 'unsafe-inline'; connect-src 'none'; base-uri 'none'; form-action 'none'">
+<title>Bighoo · Rohingya listening review</title>
+<style>
+*{box-sizing:border-box}body{background:#f3f4ef;color:#172f30;font:16px/1.5 "Segoe UI",sans-serif;margin:0}
+main{max-width:800px;margin:auto;padding:28px 20px}header,nav,.row{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+header,nav{justify-content:space-between}header strong,small{font-size:12px;letter-spacing:.09em;text-transform:uppercase;color:#46625d}
+h1{font-size:clamp(23px,4vw,32px);letter-spacing:-.035em;margin:14px 0 4px}p{margin:4px 0 16px;color:#445b5a;font-size:14px}
+section{background:#fff;border:1px solid #cfdad5;border-radius:16px;padding:clamp(14px,3vw,26px);margin:17px 0}
+button,.open,input,textarea,select{border:1px solid #b5c7c1;border-radius:8px;background:white;color:inherit;font:inherit;padding:9px 12px}
+input{max-width:155px}button,.open{font-weight:600;cursor:pointer;font-size:14px}button:disabled{opacity:.5;cursor:default}
+button:not(:disabled):hover,.open:hover{box-shadow:0 0 0 2px #88b6a6}.fill{background:#115e54;color:white;border-color:#115e54}
+label{font-size:14px;font-weight:600}textarea,audio,progress{display:block;width:100%}textarea{margin:4px 0 14px;font-size:16px;font-weight:400;resize:vertical}
+audio{margin:16px 0}progress{height:8px;accent-color:#087260}a{color:#075d56}select{max-width:100%}#note{font-size:14px;font-weight:600}
+:focus-visible{outline:3px solid #df943d;outline-offset:2px}
+</style>
+<main>
+<header><strong>Bighoo · Listening review</strong><div class="row"><button id="open">Resume file</button><input type="file" id="file" accept=".json" hidden><button class="fill" id="save">Export work</button></div></header>
+<h1>Rohingya speech review</h1>
+<p>Work independently. Write what you hear in Latin script, then translate the meaning. Keep names, numbers and denials. Mark unclear or cut speech instead of guessing. Some clips discuss exploitation and abuse.</p>
+<nav><label>Reviewer code <input id="code" maxlength="32" placeholder="No real names"></label><span id="count"></span></nav>
+<progress id="progress" value="0"></progress>
+<section>
+<nav><button id="prev">← Previous</button><select id="clip" aria-label="Clip"></select><button id="next">Next →</button></nav>
+<audio id="audio" controls preload="metadata"></audio>
+<label>Rohingya transcript<textarea rows="2" id="rhg" spellcheck="false" lang="rhg"></textarea></label>
+<label>English translation<textarea rows="2" id="en"></textarea></label>
+<label>Bahasa Melayu · optional<textarea rows="2" id="ms" lang="ms"></textarea></label>
+<nav><select id="status" aria-label="Review decision"><option value="draft">Draft</option><option value="ok">Transcribed and translated</option><option value="unclear">Unclear or overlapping</option><option value="cut">Incomplete clip</option><option value="no_speech">No speech</option></select>
+<button id="todo">Next unfinished</button></nav>
+</section>
+<span id="note" role="status"></span>
+<p>Files stay on this computer. Export before closing this page. To continue, open the most recent export using Resume file. <a href="CREDITS.txt">Audio credits</a></p>
+</main>
+<script>
+"use strict";
+const manifest=/*CLIP_MANIFEST*/null;
+const byId=id=>document.getElementById(id), clips=manifest.clips, fields=["rhg","en","ms","status"];
+let pos=0, dirty=false, rows={};
+const blank=id=>({id,rhg:"",en:"",ms:"",status:"draft"});
+const done=r=>r && r.status!=="draft" && (r.status!=="ok" || Boolean(r.rhg.trim() && r.en.trim()));
+const say=message=>byId("note").textContent=message;
+for(const clip of clips) byId("clip").add(new Option(clip.id,clip.id));
+function refresh(){
+ const n=clips.filter(c=>done(rows[c.id])).length;
+ byId("count").textContent=n+" of "+clips.length+" reviewed";
+ byId("progress").max=clips.length;
+ byId("progress").value=n;
+}
+function change(){
+ const id=clips[pos].id,r=blank(id);
+ for(const field of fields) r[field]=byId(field).value;
+ rows[id]=r;dirty=true;refresh();
+ say(r.status==="ok"&&!done(r)?"Complete the transcript and English fields to finish this clip.":"You have unexported changes.");
+}
+function show(i){
+ pos=i;
+ const id=clips[i].id,r=rows[id]||blank(id);
+ byId("clip").selectedIndex=i;byId("prev").disabled=i===0;byId("next").disabled=i===clips.length-1;
+ byId("audio").src="clips/"+id+".wav";
+ for(const field of fields) byId(field).value=r[field];
+ refresh();
+}
+for(const field of fields) byId(field).oninput=change;
+byId("code").oninput=()=>{dirty=true;};
+byId("prev").onclick=()=>show(Math.max(0,pos-1));
+byId("next").onclick=()=>show(Math.min(clips.length-1,pos+1));
+byId("clip").onchange=e=>show(e.target.selectedIndex);
+byId("todo").onclick=()=>{
+ for(let i=1;i<=clips.length;i++){const j=(pos+i)%clips.length;if(!done(rows[clips[j].id]))return show(j);}
+ say("All clips reviewed. Export your work.");
+};
+byId("save").onclick=()=>{
+ const reviewer=byId("code").value.trim();
+ if(!reviewer)return say("Enter a reviewer code first.");
+ const entries=Object.values(rows).map(r=>r.status==="ok"&&!done(r)?{...r,status:"draft"}:r);
+ const data=JSON.stringify({set:manifest.set,reviewer,entries},null,2);
+ const a=document.createElement("a");
+ a.href=URL.createObjectURL(new Blob([data],{type:"application/json"}));
+ a.download="bighoo-review-"+Date.now()+".json";a.click();
+ setTimeout(()=>URL.revokeObjectURL(a.href),5000);
+ dirty=false;say("Check your downloads for the review file before closing.");
+};
+byId("open").onclick=()=>byId("file").click();
+byId("file").onchange=async e=>{
+ const file=e.target.files[0];e.target.value="";
+ if(!file || (dirty&&!confirm("Replace unexported work with this file?")))return;
+ try{
+  const data=JSON.parse(await file.text()),next={};
+  if(data.set!==manifest.set||typeof data.reviewer!=="string"||!Array.isArray(data.entries))throw Error();
+  for(const r of data.entries){
+   if(!clips.some(c=>c.id===r.id)||next[r.id]||fields.some(f=>typeof r[f]!=="string")||
+       !["draft","ok","unclear","cut","no_speech"].includes(r.status))throw Error();
+   next[r.id]=r;
+  }
+  rows=next;byId("code").value=data.reviewer;dirty=false;show(Math.max(0,clips.findIndex(c=>!done(rows[c.id]))));say("Export loaded.");
+ }catch{say("This file could not be loaded for this set of clips.");}
+};
+window.onbeforeunload=e=>{if(dirty){e.preventDefault();e.returnValue="";}};
+show(0);
+</script></html>

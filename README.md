@@ -1,4 +1,17 @@
-﻿# Bighoo desktop translation trial
+# Bighoo desktop translation trial
+
+**Research status** · The Rohingya models still invent events on recorded speech. The desktop application withholds unknown Rohingya text. No experimental model is connected to live audio.
+
+## Latest experiment
+
+1. The [data audit](rhg-results/audit/README.md) flagged five training pairs and produced a separate spelling experiment.
+2. The [M2M100 adapter](rhg-results/adapter/README.md) trained on 3,995 screened sentence pairs and 10,407 dictionary entries. The earlier model performed better on held-out text. Neither version of the adapter replay recovered a complete meaning in the original 34 caption groups.
+3. [Two additional public videos](rhg-results/additional/README.md) supplied 131 speech segments. One has 15 subtitle spot checks. The other has no verified English reference.
+4. The [offline review packet](REVIEW.md) prepares 166 clips from all three videos. It hides model predictions so two independent reviewers can prepare references. Audio, weights, checkpoints and completed reviews stay outside the public repository.
+
+For a source-only checkout, run `python setup_research.py text` to fetch the pinned sentence bank, then `python -m unittest`. Model training and audio replay have separate dependencies and local assets documented above.
+
+## Desktop app
 
 Double-click **Start desktop.cmd** on this Windows computer. The local models are installed. Choose Rohingya, Bangla or English. The English setting isolates the English-to-Malay step. Press **Translate** or Ctrl+Enter. Uncheck **Include Malay** to stop at English.
 
